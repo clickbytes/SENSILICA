@@ -36,7 +36,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-20 claims stand: 1 assumed, 12 computed, 7 open.
+22 claims stand: 1 assumed, 14 computed, 7 open.
 
 No claim is derived yet.
 
@@ -60,6 +60,8 @@ No claim is derived yet.
 - [C-0019](claims/C-0019.md) · computation, computed · At threshold 1, with the forced rotating block and selection by magnitude, the cap n/2 left a mean relative output error of at most 0.003 of the event response on audio, vision and touch (the same MACs as exact delta, 0.36 to 0.39 of dense…
 - [C-0020](claims/C-0020.md) · computation, computed · At the cap n/8 and threshold 1, selecting pending changes by magnitude times (1 + age/16) gave a mean relative output error 1.38, 1.30 and 1.37 times that of selecting by magnitude alone on audio, vision and touch (0.131, 0.101 and 0.138 a…
 - [C-0021](claims/C-0021.md) · computation, computed · With the initialisation step 0 left out of the worst step, exact delta on int4 weights (threshold 1, no cap, no refresh) had a worst step of 0.60, 0.89 and 0.71 of a dense step in MACs on audio, vision and touch (mean of five seeds) and 1.…
+- [C-0022](claims/C-0022.md) · computation, computed · On quantised log-mel frames of real speech, exact delta (threshold 1) was bit-identical to dense int4 on 3000 clips and executed 0.957 of its MACs and moved 1.257 of its bytes; thresholded delta with a refresh every 64 steps (threshold 2)…
+- [C-0023](claims/C-0023.md) · computation, computed · On the same task the six capped operators lost 2.1 to 17.1 percentage points of top-1 accuracy against dense int4 (upper end of the interval 3.2 to 19.0), none within the 1.0-point tolerance: cap 4 of 64 at threshold 2 lost 17.1 points at…
 
 ## What is open, and who has to move it
 
