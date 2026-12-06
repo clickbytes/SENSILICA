@@ -225,7 +225,7 @@ def main(data):
             "bytes_rel0", "worst_macs_frac", "worst_bytes_rel0", "drop_pp", "drop_hi_pp", "within_tol", "wins",
             "bit_exact", "same_pred", "spearman_err_vs_drop"]
     with open(OUT, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=cols)
+        w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         for r in rows:
             w.writerow({k: (("%.6g" % v) if isinstance(v, float) else v) for k, v in r.items() if k in cols})

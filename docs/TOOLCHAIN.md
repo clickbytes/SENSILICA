@@ -77,9 +77,12 @@ The open EDA tools above are under open licences, but PDKs and vendor tools have
 | nextpnr-ice40, nextpnr-ecp5 | 0.7-1 (Debian apt) | none yet |
 | pandoc | 3.1.11.1+ds-2 (Debian apt) | none yet |
 | cocotb | 2.1.0 (`.venv`) | `hardware/test/run.py` (simulation only, no result recorded) |
-| pandas, ruff, uv | 3.1.2, 0.17.6, 0.13.13 (`.venv`) | none yet |
+| pandas | 3.1.2 (`.venv`) | I-0010 (`analysis/i0010_hoi_touch.py`, reading the force files) |
+| Pillow | 11.1.0 (`.venv`) | I-0011 (`analysis/i0011_hoi_digit.py`, decoding the DIGIT frames) |
+| ruff, uv | 0.17.6, 0.13.13 (`.venv`) | none yet |
 | numpy, scipy, matplotlib | 2.2.4, 1.15.3, 3.10.1 (system) | I-0002 (`analysis/i0002_delta_bench.py`) |
-| torch, onnx | 2.15.0+cpu, 1.23.2 (`.venv`) | none yet |
+| torch | 2.15.0+cpu (`.venv`) | I-0007 (`analysis/i0007_speech_commands.py`, the classifier), I-0015 and I-0016 (training) |
+| onnx | 1.23.2 (`.venv`) | none yet |
 | sby | v0.71, built from the git tag into `~/.local`, with z3 4.x from apt | `hardware/rtl/safety_supervisor.sby` (formal run, no result recorded) |
 | magic | 8.3.710, built from the git tag into `~/.local` | none yet |
 | openroad | `openroad/orfs@sha256:3f81fd68d5041cdd5d61b70b7f2ced9f48952f2b33d0061f8e6cc56c769f6090`, OpenROAD 26Q4-2853-g93e80ffb10 | none yet |
