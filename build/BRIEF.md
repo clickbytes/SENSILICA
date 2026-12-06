@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.11.0** · a research programme, not peer reviewed
+**Version 0.12.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 27: 1 assumed, 18 computed, 7 open, 1 refuted |
+| Claims | 28: 1 assumed, 19 computed, 7 open, 1 refuted |
 | Questions | 11 open or proposed, of 16 |
-| Decisions | 7 in force, 0 superseded |
-| Iterations | 11: 11 closed |
+| Decisions | 9 in force, 0 superseded |
+| Iterations | 12: 12 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 7 against, 4 for, 8 neutral |
+| Changes, by the way each cut | 7 against, 4 for, 9 neutral |
 
 ## What has been overturned
 
@@ -48,6 +48,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0025](../claims/C-0025.md) · computation, computed · On the same task the capped operators with one or two updates of six per step lost 6.7 and 3.3 percentage points of accuracy (mean relative output error 0.041 and 0.020; the upper end of the interval 14.6 and 9.9), the cap of three lost none (accuracy 0.967 a…
 - [C-0026](../claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.416 of the bytes at an…
 - [C-0027](../claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MACs (0.33 to 0.51 in b…
+- [C-0028](../claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3, threshold 1 or 2,…
 
 ## Open questions
 
@@ -77,6 +78,6 @@ None.
 
 ## Latest released changes
 
-**0.11.0 (2026-12-06)**
+**0.12.0 (2026-12-06)**
 
-- [for] On a real 256-input tactile image stream (Hoi! DIGIT) exact and thresholded delta save MACs (0.38, 0.16) and bytes (0.64, 0.42) without measurable loss, with an unbounded worst step; capped delta costs 0.05 to 0.23 of the MACs and its tolerance is not established on 60 windows (C-0026, C-0027, I-0011).
+- [neutral] Specify the appraisal core's interface (D-0008) with a bounded reference and property tests (C-0028, I-0012, level L0); record provisional toolchain choices (D-0009) and a draft threat model (docs/THREAT_MODEL.md).
