@@ -1,0 +1,2 @@
+operator,n_windows,acc_dense,acc,err_mean,macs_rel0,bytes_rel0,worst_macs_frac,drop_pp,drop_hi_pp,within_tol,chosen_k,outputs_in_sets
+CORE_TUNED,323,0.653251,0.643963,0.0103281,0.272618,0.417479,1,0.928793,2.28398,1,64 64 64 64 64,1
