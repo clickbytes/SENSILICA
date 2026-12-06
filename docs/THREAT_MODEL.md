@@ -1,6 +1,6 @@
 # Threat model of the ASIC form: a draft (T-0010)
 
-Status: a draft written on 2026-12-06 in version 0.12. It is not a decision and not a security claim. It lists what a statement "resists the stated attacker" would have to name, so that the requirement is never "cannot be hacked" (D-0006 item 4, SAFETY.md). The author fixes the attacker classes that are in scope; until then nothing below is a requirement.
+Status: a draft written on 2026-12-06 in version 0.12; the author chose classes A0 and A1 the same day and D-0011 records the requirement for them. This document remains the list of classes and surfaces, not a security claim. It lists what a statement "resists the stated attacker" would have to name, so that the requirement is never "cannot be hacked" (D-0006 item 4, SAFETY.md). The author fixes the attacker classes that are in scope; until then nothing below is a requirement.
 
 ## What is protected
 

@@ -45,3 +45,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0037](../claims/C-0037.md) | On real DIGIT streams with injected faults the appraisal core kept its safety floor in every step | computation | computed | unknown | not compared |
 | [C-0038](../claims/C-0038.md) | The appraisal core as RTL equals its reference on 20,000 steps and keeps its safety floor for every fault sequence | computation | computed | unknown | not compared |
 | [C-0039](../claims/C-0039.md) | After a reset the appraisal core started at the coarsest setting; with the reset state of D-0010 it starts at the finest, and every earlier property still holds | computation | computed | unknown | not compared |
+| [C-0040](../claims/C-0040.md) | The appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement against attacker classes A0 and A1 is a checked property | computation | computed | unknown | not compared |

@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 39: 1 assumed, 30 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 25 |
-| Decisions | 9 in force, 1 superseded |
-| Iterations | 22: 1 running, 21 closed |
+| Claims | 40: 1 assumed, 31 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 25 |
+| Decisions | 10 in force, 1 superseded |
+| Iterations | 22: 22 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
-| Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 12 against, 7 for, 10 neutral |
+| Open tasks | 8, of which 2 wait for a decision or for someone outside |
+| Changes, by the way each cut | 12 against, 7 for, 11 neutral |
 
 ## What has been overturned
 
@@ -61,6 +61,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0037](../claims/C-0037.md) · computation, computed · The appraisal core of D-0008 (reference `analysis/appraisal_core_ref.py`, one safety group and one non-safety group) was driven by the inputs of 323 real left-DIGIT windows (Hoi!, S-0025; 66,622 steps) with a supervisor fault flag injected at 5 per cent of th…
 - [C-0038](../claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors (inputs uniform in 0…
 - [C-0039](../claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, threshold 1, refresh 32) fa…
+- [C-0040](../claims/C-0040.md) · computation, computed · Read from Yosys and from the source, `hardware/rtl/appraisal_core.sv` has exactly the inputs clk, rst, fault and three 10-bit counters, and six 2-bit outputs; it is one module with no submodule, no memory, no tri-state or inout, no system task or initial bloc…
 
 ## Open questions
 
@@ -76,17 +77,15 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0025](../questions/Q-0025.md) | For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it? | proposed | data | It closes when the exposed interface and state of the RTL are stated from the source and a tool, the requirement is written as a decision for A0 and A1 with what it does not cover, and any surface the RTL does not meet… |
 
 ## Iterations under way
 
-- [I-0022](../iterations/I-0022.md) · running · What the appraisal core exposes to attacker classes A0 and A1 · on Q-0025
+None.
 
 ## What waits for a decision or for someone outside
 
 - [T-0007](../tasks/T-0007.md) · work · needs laboratory · Prepare physical sensor integration
 - [T-0009](../tasks/T-0009.md) · decide · needs data · Choose PDK, FPGA bench and tool packaging
-- [T-0010](../tasks/T-0010.md) · decide · needs data · Threat model of the ASIC against tampering, side channels and supply chain
 
 ## Latest released changes
 
