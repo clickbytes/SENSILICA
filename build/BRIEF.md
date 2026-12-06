@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.11.0** · a research programme, not peer reviewed
+**Version 0.12.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -10,8 +10,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- |
 | Claims | 27: 1 assumed, 18 computed, 7 open, 1 refuted |
 | Questions | 11 open or proposed, of 16 |
-| Decisions | 7 in force, 0 superseded |
-| Iterations | 11: 11 closed |
+| Decisions | 9 in force, 0 superseded |
+| Iterations | 12: 1 running, 11 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 7 against, 4 for, 8 neutral |
@@ -67,7 +67,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0012](../iterations/I-0012.md) · running · Can the internal-state and appraisal core be specified so that its outputs are bounded and cannot reduce a required safety observation? · on Q-0011
 
 ## What waits for a decision or for someone outside
 

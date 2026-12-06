@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.11.0** · a research programme, not peer reviewed
+**Version 0.12.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -25,6 +25,8 @@ The formulation is in [HYPOTHESIS.md](../HYPOTHESIS.md). The design space and pr
 | [D-0005](../decisions/D-0005.md) | Pin the toolchain and defer the choice of PDK and FPGA | 2026-12-06 |
 | [D-0006](../decisions/D-0006.md) | Human protection is a criterion that does not weaken with complexity | 2026-12-06 |
 | [D-0007](../decisions/D-0007.md) | A dataset is used only with a licence read from a primary page | 2026-12-06 |
+| [D-0008](../decisions/D-0008.md) | The appraisal core: states, inputs and permitted outputs | 2026-12-06 |
+| [D-0009](../decisions/D-0009.md) | Provisional toolchain choices: container, SKY130, open-toolchain FPGA | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
