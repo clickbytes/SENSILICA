@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.24.0** · a research programme, not peer reviewed
+**Version 0.25.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -78,6 +78,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0041](../claims/C-0041.md) | The appraisal core and a small delta engine fit the open-toolchain FPGAs; a delta engine of 32 by 64 fits none, and 64 by 1024 did not synthesise | computation | computed | unknown | not compared |
 | [C-0042](../claims/C-0042.md) | The real inputs of the Speech Commands and Hoi! analyses are fixed by SHA-256 in data/inputs.tsv | computation | computed | unknown | not compared |
 | [C-0043](../claims/C-0043.md) | On real recordings thresholded delta cuts MACs 6 times on DIGIT only, moves more bytes than dense int4 on audio and touch, and exact delta moves fewer bytes than dense int4 only on DIGIT | computation | computed | unknown | not compared |
+| [C-0044](../claims/C-0044.md) | On real audio, touch and DIGIT int4 weights and three dropped input bits are enough, and an 18 to 21 bit accumulator holds the exact output | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

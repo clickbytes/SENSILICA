@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.24.0** · a research programme, not peer reviewed
+**Version 0.25.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 43: 1 assumed, 34 computed, 7 open, 1 refuted |
+| Claims | 44: 1 assumed, 35 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 24: 24 closed |
+| Iterations | 25: 25 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 13 against, 7 for, 12 neutral |
+| Changes, by the way each cut | 13 against, 7 for, 13 neutral |
 
 ## What has been overturned
 
@@ -66,6 +66,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0041](../claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F. The delta engine with 8 lanes and 16 columns uses 4,334 LUT4 and 1,280 flip-flops on i…
 - [C-0042](../claims/C-0042.md) · computation, computed · The real inputs of the analyses of I-0007 to I-0023 are fixed in `data/inputs.tsv`: the Speech Commands v0.02 archive (2,428,923,189 bytes), whose SHA-256 recomputed on the local copy equals the value recorded in S-0017, and the 218 files of the local Hoi! co…
 - [C-0043](../claims/C-0043.md) · computation, computed · On the real recordings of I-0007 and I-0013, relative to the dense int4 operator (1.0), thresholded delta (threshold 2, refresh 64) executed 0.905, 0.438 and 0.156 of the MACs and moved 1.207, 1.302 and 0.411 of the bytes on audio (Speech Commands, 64 inputs)…
+- [C-0044](../claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi! touch and left DIGIT 16 by 16, leave-locations-out five-fold over 323 windows each) with the accuracy drop against the int4 baseline:…
 
 ## Open questions
 
@@ -93,6 +94,6 @@ None.
 
 ## Latest released changes
 
-**0.24.0 (2026-12-07)**
+**0.25.0 (2026-12-07)**
 
-- [against] On real recordings the large cuts of C-0009 do not carry over: thresholded delta executes 0.91, 0.44 and 0.16 of the MACs on audio, touch and DIGIT and moves more bytes than dense int4 on audio and touch; the real inputs are fixed by SHA-256 in data/inputs.tsv; T-0011 done (C-0042, C-0043, I-0024).
+- [neutral] On real audio, touch and DIGIT, int4 weights and three dropped input bits stay within tolerance (audio is the tight task) and the exact accumulator needs 18 to 21 bits, against 32 in the RTL; Q-0008's arithmetic part answered for these tasks (C-0044, I-0025).

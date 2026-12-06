@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.24.0**, released 2026-12-07.
+**Version 0.25.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0024](iterations/I-0024.md) Which of C-0009, C-0011 and C-0012 hold on the real recordings, and the inputs fixed by checksum
-  - Question: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
-  - Decision: C-0042 and C-0043 recorded as computed.
-  - Direction of its changes: against
+- Last closed iteration: [I-0025](iterations/I-0025.md) How narrow can the weights and the input be on real audio, touch and DIGIT
+  - Question: [Q-0008](questions/Q-0008.md) Which integer arithmetic and memory architecture are sufficient?
+  - Decision: C-0044 recorded as computed.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.25`
+  - To be worked on the branch `version/0.26`
 
 ## What has been overturned
 
@@ -37,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-42 claims stand: 1 assumed, 34 computed, 7 open.
+43 claims stand: 1 assumed, 35 computed, 7 open.
 
 No claim is derived yet.
 
@@ -83,6 +83,7 @@ No claim is derived yet.
 - [C-0041](claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F.
 - [C-0042](claims/C-0042.md) · computation, computed · The real inputs of the analyses of I-0007 to I-0023 are fixed in `data/inputs.tsv`: the Speech Commands v0.02 archive (2,428,923,189 bytes), whose SHA-256 recomputed on the local copy equals the value recorded in S-0017, and the 218 files…
 - [C-0043](claims/C-0043.md) · computation, computed · On the real recordings of I-0007 and I-0013, relative to the dense int4 operator (1.0), thresholded delta (threshold 2, refresh 64) executed 0.905, 0.438 and 0.156 of the MACs and moved 1.207, 1.302 and 0.411 of the bytes on audio (Speech…
+- [C-0044](claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi!
 
 ## What is open, and who has to move it
 
@@ -95,13 +96,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.25.0 | 2026-12-07 | [I-0025](iterations/I-0025.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0044 recorded as computed. | no | neutral | [v0.25.0](https://github.com/clickbytes/SENSILICA/tree/v0.25.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.25.0) |
 | 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0042 and C-0043 recorded as computed. | no | against | [v0.24.0](https://github.com/clickbytes/SENSILICA/tree/v0.24.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.24.0) |
 | 0.23.0 | 2026-12-06 | [I-0023](iterations/I-0023.md) | Q-0026 Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | C-0041 recorded as computed. | no | neutral | [v0.23.0](https://github.com/clickbytes/SENSILICA/tree/v0.23.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.23.0) |
 | 0.22.0 | 2026-12-06 | [I-0022](iterations/I-0022.md) | Q-0025 For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it? | D-0011 recorded (attacker classes A0 and A1; A2 to A4 named as not covered); T-0010 done by it. | no | neutral | [v0.22.0](https://github.com/clickbytes/SENSILICA/tree/v0.22.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.22.0) |
 | 0.21.0 | 2026-12-06 | [I-0021](iterations/I-0021.md) | Q-0024 Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties? | D-0010 recorded (it supersedes D-0008 and repeats its floor); D-0008 is marked superseded. | no | neutral | [v0.21.0](https://github.com/clickbytes/SENSILICA/tree/v0.21.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.21.0) |
-| 0.20.0 | 2026-12-06 | [I-0020](iterations/I-0020.md) | Q-0023 Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included? | C-0038 recorded as computed. | no | for | [v0.20.0](https://github.com/clickbytes/SENSILICA/tree/v0.20.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.20.0) |
 
-The 5 newest of 24. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 25. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
