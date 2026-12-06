@@ -67,7 +67,7 @@ The open EDA tools above are under open licences, but PDKs and vendor tools have
 
 | Tool | Pin | Used for (iteration or record) |
 | --- | --- | --- |
-| verilator | 5.032-1 (Debian apt) | none yet |
+| verilator | 5.032-1 (Debian apt) | `hardware/test/run.py` (simulation only, no result recorded) |
 | iverilog | 12.0-2 (Debian apt) | none yet |
 | yosys | 0.52-2 (Debian apt) | none yet |
 | gtkwave | 3.3.121-1 (Debian apt) | none yet |
@@ -76,7 +76,7 @@ The open EDA tools above are under open licences, but PDKs and vendor tools have
 | netgen | 6.2.2501+dfsg1-12 (Debian apt) | none yet |
 | nextpnr-ice40, nextpnr-ecp5 | 0.7-1 (Debian apt) | none yet |
 | pandoc | 3.1.11.1+ds-2 (Debian apt) | none yet |
-| cocotb | 2.1.0 (`.venv`) | none yet |
+| cocotb | 2.1.0 (`.venv`) | `hardware/test/run.py` (simulation only, no result recorded) |
 | pandas, ruff, uv | 3.1.2, 0.17.6, 0.13.13 (`.venv`) | none yet |
 | numpy, scipy, matplotlib | 2.2.4, 1.15.3, 3.10.1 (system) | I-0002 (`analysis/i0002_delta_bench.py`) |
 | torch, onnx | 2.15.0+cpu, 1.23.2 (`.venv`) | none yet |
