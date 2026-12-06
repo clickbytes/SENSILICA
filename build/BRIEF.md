@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 12: 1 assumed, 4 computed, 7 open |
 | Questions | 11 open or proposed, of 12 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 2: 2 closed |
+| Iterations | 3: 1 running, 2 closed |
 | Sources | 16: 1 abstract, 5 extract, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 1 against, 1 for, 5 neutral |
@@ -53,7 +53,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0003](../iterations/I-0003.md) · running · Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? · on Q-0012
 
 ## What waits for a decision or for someone outside
 
