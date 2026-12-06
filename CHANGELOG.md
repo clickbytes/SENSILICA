@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.9.0 (2026-12-06)
+
+- [for] Hoi! is reachable without an account and has labelled windows and a 100 Hz force and torque signal, so the touch part of Q-0015 can be run (I-0009, S-0025).
+
 ## 0.8.0 (2026-12-06)
 
 - [neutral] Read the licences of the last four candidates (MLPerf Tiny, ObjectFolder Real, Hoi!, AV-HuBERT); Hoi! is eligible by licence (CC BY 4.0); Q-0016 answered (I-0008).
