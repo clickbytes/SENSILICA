@@ -68,6 +68,7 @@ async def matches_reference(dut):
                     xref[j] = x[j]
                     macs += m
         await RisingEdge(dut.clk)           # let the last accumulation settle
-        got = [dut.y[k].value.to_signed() for k in range(m)]
+        flat = int(dut.y.value)                 # y is a packed array: lane k is bits [32k+31:32k]
+        got = [((flat >> (32 * k)) & 0xFFFFFFFF) - (1 << 32) * (((flat >> (32 * k + 31)) & 1)) for k in range(m)]
         assert got == ref[t], "step %d: RTL and C reference differ at lane %d" % (t, next(k for k in range(m) if got[k] != ref[t][k]))
     assert macs == ref_macs, "counted MACs differ: RTL %d, C %d" % (macs, ref_macs)

@@ -1,0 +1,19 @@
+[tasks]
+bmc
+prove
+
+[options]
+bmc: mode bmc
+bmc: depth 40
+prove: mode prove
+prove: depth 40
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv safety_supervisor.sv
+prep -top safety_supervisor
+
+[files]
+safety_supervisor.sv

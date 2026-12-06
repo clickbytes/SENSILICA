@@ -17,9 +17,9 @@ module delta_engine #(
     input  logic                         upd_valid,
     input  logic [$clog2(N)-1:0]         upd_col,
     input  logic signed [17:0]           upd_delta,
-    output logic signed [31:0]           y [M]
+    output logic signed [M-1:0][31:0] y
 );
-    logic signed [7:0] w [M][N];
+    logic signed [7:0] w [0:M-1][0:N-1];
 
     always_ff @(posedge clk) begin
         if (w_we) w[w_row][w_col] <= w_data;
