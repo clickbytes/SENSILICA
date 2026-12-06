@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0009](iterations/I-0009.md) Can the touch part of Q-0015 be run on Hoi!: is the data reachable, labelled and aligned?
+- Last closed iteration: [I-0010](iterations/I-0010.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
   - Question: [Q-0015](questions/Q-0015.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
-  - Decision: Q-0015 touch part is feasible on the force signal.
-  - Direction of its changes: for
-- Under way: [I-0010](iterations/I-0010.md) What output error does a downstream task on real recorded data tolerate from a delta operator? · running · on the branch `version/0.10`
+  - Decision: C-0024 and C-0025 recorded as computed.
+  - Direction of its changes: against
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.11`
@@ -36,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-22 claims stand: 1 assumed, 14 computed, 7 open.
+24 claims stand: 1 assumed, 16 computed, 7 open.
 
 No claim is derived yet.
 
@@ -62,6 +61,8 @@ No claim is derived yet.
 - [C-0021](claims/C-0021.md) · computation, computed · With the initialisation step 0 left out of the worst step, exact delta on int4 weights (threshold 1, no cap, no refresh) had a worst step of 0.60, 0.89 and 0.71 of a dense step in MACs on audio, vision and touch (mean of five seeds) and 1.…
 - [C-0022](claims/C-0022.md) · computation, computed · On quantised log-mel frames of real speech, exact delta (threshold 1) was bit-identical to dense int4 on 3000 clips and executed 0.957 of its MACs and moved 1.257 of its bytes; thresholded delta with a refresh every 64 steps (threshold 2)…
 - [C-0023](claims/C-0023.md) · computation, computed · On the same task the six capped operators lost 2.1 to 17.1 percentage points of top-1 accuracy against dense int4 (upper end of the interval 3.2 to 19.0), none within the 1.0-point tolerance: cap 4 of 64 at threshold 2 lost 17.1 points at…
+- [C-0024](claims/C-0024.md) · computation, computed · On the six-input force and torque stream of Hoi!
+- [C-0025](claims/C-0025.md) · computation, computed · On the same task the capped operators with one or two updates of six per step lost 6.7 and 3.3 percentage points of accuracy (mean relative output error 0.041 and 0.020; the upper end of the interval 14.6 and 9.9), the cap of three lost no…
 
 ## What is open, and who has to move it
 

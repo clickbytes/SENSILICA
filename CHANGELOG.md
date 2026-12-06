@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [against] On real force and torque (Hoi!, six inputs) every delta operator moves more bytes than dense int4 though MACs fall; the cap of three of six updates loses no accuracy, one or two lose 3 to 7 points (C-0024, C-0025, I-0010).
+
 ## 0.9.0 (2026-12-06)
 
 - [for] Hoi! is reachable without an account and has labelled windows and a 100 Hz force and torque signal, so the touch part of Q-0015 can be run (I-0009, S-0025).
