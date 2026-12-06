@@ -12,6 +12,7 @@ The list below and the table in docs/TOOLCHAIN.md state the same thing; change t
 
 import importlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -52,18 +53,30 @@ TOOLS = [
 ]
 
 
+VENV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".venv", "bin")
+
+
 def probe(tool):
     name, kind, how, stage, why = tool
     row = {"tool": name, "stage": stage, "why": why, "present": False, "version": ""}
     if kind == "py":
         try:
             mod = importlib.import_module(how)
-        except Exception:
+            row["present"], row["version"] = True, str(getattr(mod, "__version__", "") or "")
             return row
-        row["present"], row["version"] = True, str(getattr(mod, "__version__", "") or "")
+        except Exception:
+            pass
+        py = os.path.join(VENV, "python")          # the project's own environment, if there is one
+        if os.path.isfile(py):
+            r = subprocess.run([py, "-c", "import %s as m; print(getattr(m, '__version__', ''))" % how],
+                               capture_output=True, text=True, timeout=30, stdin=subprocess.DEVNULL)
+            if r.returncode == 0:
+                row["present"], row["version"] = True, (r.stdout.strip() + " (.venv)").strip()
         return row
-    if shutil.which(how[0]) is None:
+    found = shutil.which(how[0]) or shutil.which(how[0], path=VENV)
+    if found is None:
         return row
+    how = [found] + list(how[1:])
     row["present"] = True
     try:
         r = subprocess.run(how, capture_output=True, text=True, timeout=10, stdin=subprocess.DEVNULL)
