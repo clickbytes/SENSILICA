@@ -9,3 +9,4 @@ external/
 build/*.html
 build/*.pdf
 build/hello.md
+hardware/build/
