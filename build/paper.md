@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.10.0** · a research programme, not peer reviewed
+**Version 0.11.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -57,6 +57,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0023](../claims/C-0023.md) | On real speech the accuracy drop follows the output error and the tolerable error lies between 0.001 and 0.023 of the output range | computation | computed | unknown | not compared |
 | [C-0024](../claims/C-0024.md) | On six force and torque inputs every delta operator moves more bytes than dense, though it saves MACs | computation | computed | unknown | not compared |
 | [C-0025](../claims/C-0025.md) | On Hoi! open versus close, capped delta with three of six updates per step loses no accuracy and one or two lose 3 to 7 points | computation | computed | unknown | not compared |
+| [C-0026](../claims/C-0026.md) | On 256 tactile-image inputs uncapped delta saves MACs and bytes without losing accuracy but its worst step is a full dense step | computation | computed | unknown | not compared |
+| [C-0027](../claims/C-0027.md) | On 256 tactile-image inputs capped delta executes at most 0.23 of the MACs and 0.49 of the bytes with a worst step of at most a quarter, and its tolerance is not established | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -75,4 +77,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0015](../questions/Q-0015.md) | What output error does a downstream task on real recorded data tolerate from a delta operator? | proposed | data | Choose a downstream task per modality with a graded metric (for example keyword error rate, a detection score, a force regression error), run it on dense int4 and on the delta operators of I-0003 to I-0005 on real held-… |

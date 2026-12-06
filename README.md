@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.10.0**, released 2026-12-06.
+**Version 0.11.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0010](iterations/I-0010.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
+- Last closed iteration: [I-0011](iterations/I-0011.md) What output error does open-versus-close recognition on real DIGIT tactile images tolerate from a delta operator?
   - Question: [Q-0015](questions/Q-0015.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
-  - Decision: C-0024 and C-0025 recorded as computed.
-  - Direction of its changes: against
+  - Decision: C-0026 and C-0027 recorded as computed.
+  - Direction of its changes: for
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.11`
+  - To be worked on the branch `version/0.12`
 
 ## What has been overturned
 
@@ -35,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-24 claims stand: 1 assumed, 16 computed, 7 open.
+26 claims stand: 1 assumed, 18 computed, 7 open.
 
 No claim is derived yet.
 
@@ -63,25 +63,27 @@ No claim is derived yet.
 - [C-0023](claims/C-0023.md) · computation, computed · On the same task the six capped operators lost 2.1 to 17.1 percentage points of top-1 accuracy against dense int4 (upper end of the interval 3.2 to 19.0), none within the 1.0-point tolerance: cap 4 of 64 at threshold 2 lost 17.1 points at…
 - [C-0024](claims/C-0024.md) · computation, computed · On the six-input force and torque stream of Hoi!
 - [C-0025](claims/C-0025.md) · computation, computed · On the same task the capped operators with one or two updates of six per step lost 6.7 and 3.3 percentage points of accuracy (mean relative output error 0.041 and 0.020; the upper end of the interval 14.6 and 9.9), the cap of three lost no…
+- [C-0026](claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.41…
+- [C-0027](claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MAC…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.11.0 | 2026-12-06 | [I-0011](iterations/I-0011.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0026 and C-0027 recorded as computed. | no | for | [v0.11.0](https://github.com/clickbytes/SENSILICA/tree/v0.11.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-06 | [I-0010](iterations/I-0010.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0024 and C-0025 recorded as computed. | no | against | [v0.10.0](https://github.com/clickbytes/SENSILICA/tree/v0.10.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-06 | [I-0009](iterations/I-0009.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | Q-0015 touch part is feasible on the force signal. | no | for | [v0.9.0](https://github.com/clickbytes/SENSILICA/tree/v0.9.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-06 | [I-0008](iterations/I-0008.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 applied unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/SENSILICA/tree/v0.8.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0022 and C-0023 are recorded as computed. | no | against | [v0.7.0](https://github.com/clickbytes/SENSILICA/tree/v0.7.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.7.0) |
-| 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 adopts the rule that a dataset is used only with a licence read from a primary page. | no | neutral | [v0.6.0](https://github.com/clickbytes/SENSILICA/tree/v0.6.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.6.0) |
 
-The 5 newest of 10. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 11. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

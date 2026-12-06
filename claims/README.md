@@ -31,3 +31,5 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0023](../claims/C-0023.md) | On real speech the accuracy drop follows the output error and the tolerable error lies between 0.001 and 0.023 of the output range | computation | computed | unknown | not compared |
 | [C-0024](../claims/C-0024.md) | On six force and torque inputs every delta operator moves more bytes than dense, though it saves MACs | computation | computed | unknown | not compared |
 | [C-0025](../claims/C-0025.md) | On Hoi! open versus close, capped delta with three of six updates per step loses no accuracy and one or two lose 3 to 7 points | computation | computed | unknown | not compared |
+| [C-0026](../claims/C-0026.md) | On 256 tactile-image inputs uncapped delta saves MACs and bytes without losing accuracy but its worst step is a full dense step | computation | computed | unknown | not compared |
+| [C-0027](../claims/C-0027.md) | On 256 tactile-image inputs capped delta executes at most 0.23 of the MACs and 0.49 of the bytes with a worst step of at most a quarter, and its tolerance is not established | computation | computed | unknown | not compared |

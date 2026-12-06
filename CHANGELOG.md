@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.11.0 (2026-12-06)
+
+- [for] On a real 256-input tactile image stream (Hoi! DIGIT) exact and thresholded delta save MACs (0.38, 0.16) and bytes (0.64, 0.42) without measurable loss, with an unbounded worst step; capped delta costs 0.05 to 0.23 of the MACs and its tolerance is not established on 60 windows (C-0026, C-0027, I-0011).
+
 ## 0.10.0 (2026-12-06)
 
 - [against] On real force and torque (Hoi!, six inputs) every delta operator moves more bytes than dense int4 though MACs fall; the cap of three of six updates loses no accuracy, one or two lose 3 to 7 points (C-0024, C-0025, I-0010).
