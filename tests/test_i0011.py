@@ -12,6 +12,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "analysis"))
 import i0011_hoi_digit as A  # noqa: E402
 
+try:
+    import PIL  # noqa: F401
+    HAVE_PIL = True
+except ImportError:
+    HAVE_PIL = False
+
 TABLE = os.path.join(ROOT, "analysis", "results", "i0011_summary.csv")
 
 
@@ -21,6 +27,7 @@ def rows():
 
 
 class I0011(unittest.TestCase):
+    @unittest.skipUnless(HAVE_PIL, "needs Pillow")
     def test_selftest(self):
         A.selftest()
 
@@ -50,7 +57,7 @@ class I0011(unittest.TestCase):
             self.assertEqual(v["wins"], "0", k)
         self.assertLess(float(r["X_exact"]["spearman_err_vs_drop"]), 0.7)
 
-    @unittest.skipUnless(os.environ.get("SENSILICA_HOI_DATA"), "needs the Hoi! DIGIT files (S-0025)")
+    @unittest.skipUnless(os.environ.get("SENSILICA_HOI_DATA") and HAVE_PIL, "needs the Hoi! DIGIT files (S-0025) and Pillow")
     def test_saved_table_is_regenerated(self):
         saved = open(TABLE, encoding="utf-8").read()
         tmp = tempfile.mkdtemp()
