@@ -71,6 +71,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0035](../claims/C-0035.md) | The appraisal core lowers no cost at equal quality on the DIGIT network: it matches a static setting and is not within tolerance | computation | computed | unknown | not compared |
 | [C-0036](../claims/C-0036.md) | A core with a divisor chosen on training windows is within tolerance on the DIGIT network but costs more than the cheapest static setting | computation | computed | unknown | not compared |
 | [C-0037](../claims/C-0037.md) | On real DIGIT streams with injected faults the appraisal core kept its safety floor in every step | computation | computed | unknown | not compared |
+| [C-0038](../claims/C-0038.md) | The appraisal core as RTL equals its reference on 20,000 steps and keeps its safety floor for every fault sequence | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -88,4 +89,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0023](../questions/Q-0023.md) | Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included? | proposed | data | It closes when the counts of mismatches against the reference, the result of the formal run and the result of the mutation check are stated. It concerns the interface of D-0008 as written in RTL, not area, timing or ene… |
