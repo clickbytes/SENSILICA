@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.3.0**, released 2026-12-06.
+**Version 0.4.0**, in progress, draft: this is not a release. The last released version is 0.3.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0012](questions/Q-0012.md) Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?
   - Decision: C-0013 to C-0015 are recorded, all `computed` at level L1.
   - Direction of its changes: neutral
+- Under way: [I-0004](iterations/I-0004.md) Which bound on output error makes a capped delta operator's eligibility meaningful? · running · on the branch `version/0.4`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.4`
+  - To be worked on the branch `version/0.5`
 
 ## What has been overturned
 
