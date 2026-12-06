@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.8.0**, released 2026-12-06.
+**Version 0.9.0**, in progress, draft: this is not a release. The last released version is 0.8.0, on 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0008](iterations/I-0008.md) Which candidate datasets may the project use, and on what terms? (second pass)
-  - Question: [Q-0016](questions/Q-0016.md) Which candidate datasets may the project use, and on what terms?
-  - Decision: D-0007 applied unchanged.
-  - Direction of its changes: neutral
+- Last closed iteration: [I-0009](iterations/I-0009.md) Can the touch part of Q-0015 be run on Hoi!: is the data reachable, labelled and aligned?
+  - Question: [Q-0015](questions/Q-0015.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
+  - Decision: Q-0015 touch part is feasible on the force signal.
+  - Direction of its changes: for
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.9`
+  - To be worked on the branch `version/0.10`
 
 ## What has been overturned
 
