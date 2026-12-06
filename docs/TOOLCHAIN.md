@@ -57,7 +57,7 @@ Until T-0009 decides, a result produced with a natively installed tool records i
 
 ## Python environment
 
-`pyproject.toml` lists no dependencies today, because no analysis exists yet. When the first analysis needs a package: add it to `pyproject.toml`, create the lockfile (`uv lock`, then `uv sync --locked`; where `uv` is not installed, `python3 -m venv .venv && .venv/bin/pip install -e .` with the versions quoted in the iteration), and commit the lockfile. The framework itself must stay on the standard library.
+`pyproject.toml` lists `numpy>=2.0`, which the I-0002 analysis needs, and the CI installs it; nothing else is declared yet, and nothing is locked. When an analysis needs another package: add it to `pyproject.toml`, create the lockfile (`uv lock`, then `uv sync --locked`; where `uv` is not installed, `python3 -m venv .venv && .venv/bin/pip install -e .` with the versions quoted in the iteration), and commit the lockfile. The framework itself must stay on the standard library.
 
 ## Licences
 
