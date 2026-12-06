@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.21.0** · a research programme, not peer reviewed
+**Version 0.22.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -90,3 +90,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
+| [Q-0025](../questions/Q-0025.md) | For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it? | proposed | data | It closes when the exposed interface and state of the RTL are stated from the source and a tool, the requirement is written as a decision for A0 and A1 with what it does not cover, and any surface the RTL does not meet… |

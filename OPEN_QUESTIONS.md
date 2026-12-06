@@ -64,6 +64,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the run, and report worst case, mean, recall and missed events. It closes negatively if the combined operator is within 10 per cent of quantised dense on counted bytes and MACs under the worst-case bound, and positively otherwise, on synthetic streams; real data decides whether it stands (T-0011).
 
+## Q-0025 · For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0025.md)
+
+**What would close it.** It closes when the exposed interface and state of the RTL are stated from the source and a tool, the requirement is written as a decision for A0 and A1 with what it does not cover, and any surface the RTL does not meet is named.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002
