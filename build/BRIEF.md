@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.9.0** · a research programme, not peer reviewed
+**Version 0.10.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 23: 1 assumed, 14 computed, 7 open, 1 refuted |
+| Claims | 25: 1 assumed, 16 computed, 7 open, 1 refuted |
 | Questions | 12 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 9: 9 closed |
+| Iterations | 10: 10 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 6 against, 3 for, 8 neutral |
+| Changes, by the way each cut | 7 against, 3 for, 8 neutral |
 
 ## What has been overturned
 
@@ -44,6 +44,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0021](../claims/C-0021.md) · computation, computed · With the initialisation step 0 left out of the worst step, exact delta on int4 weights (threshold 1, no cap, no refresh) had a worst step of 0.60, 0.89 and 0.71 of a dense step in MACs on audio, vision and touch (mean of five seeds) and 1.00 on burst; its tot…
 - [C-0022](../claims/C-0022.md) · computation, computed · On quantised log-mel frames of real speech, exact delta (threshold 1) was bit-identical to dense int4 on 3000 clips and executed 0.957 of its MACs and moved 1.257 of its bytes; thresholded delta with a refresh every 64 steps (threshold 2) executed 0.905 of th…
 - [C-0023](../claims/C-0023.md) · computation, computed · On the same task the six capped operators lost 2.1 to 17.1 percentage points of top-1 accuracy against dense int4 (upper end of the interval 3.2 to 19.0), none within the 1.0-point tolerance: cap 4 of 64 at threshold 2 lost 17.1 points at a mean relative outp…
+- [C-0024](../claims/C-0024.md) · computation, computed · On the six-input force and torque stream of Hoi! (100 Hz) every delta operator moved more bytes than dense int4 (1.26 to 1.50 times) although it executed fewer MACs: exact delta 0.75 of the MACs and 1.50 of the bytes, thresholded delta with refresh 0.53 and 1…
+- [C-0025](../claims/C-0025.md) · computation, computed · On the same task the capped operators with one or two updates of six per step lost 6.7 and 3.3 percentage points of accuracy (mean relative output error 0.041 and 0.020; the upper end of the interval 14.6 and 9.9), the cap of three lost none (accuracy 0.967 a…
 
 ## Open questions
 
@@ -74,6 +76,6 @@ None.
 
 ## Latest released changes
 
-**0.9.0 (2026-12-06)**
+**0.10.0 (2026-12-06)**
 
-- [for] Hoi! is reachable without an account and has labelled windows and a 100 Hz force and torque signal, so the touch part of Q-0015 can be run (I-0009, S-0025).
+- [against] On real force and torque (Hoi!, six inputs) every delta operator moves more bytes than dense int4 though MACs fall; the cap of three of six updates loses no accuracy, one or two lose 3 to 7 points (C-0024, C-0025, I-0010).

@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.9.0** · a research programme, not peer reviewed
+**Version 0.10.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -55,6 +55,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0021](../claims/C-0021.md) | With the initialisation step left out, exact delta has a worst step of 60 to 90 per cent of a dense step on audio, vision and touch | computation | computed | unknown | not compared |
 | [C-0022](../claims/C-0022.md) | On real speech exact and thresholded delta save little and do not reduce bytes; no delta operator wins | computation | computed | unknown | not compared |
 | [C-0023](../claims/C-0023.md) | On real speech the accuracy drop follows the output error and the tolerable error lies between 0.001 and 0.023 of the output range | computation | computed | unknown | not compared |
+| [C-0024](../claims/C-0024.md) | On six force and torque inputs every delta operator moves more bytes than dense, though it saves MACs | computation | computed | unknown | not compared |
+| [C-0025](../claims/C-0025.md) | On Hoi! open versus close, capped delta with three of six updates per step loses no accuracy and one or two lose 3 to 7 points | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
