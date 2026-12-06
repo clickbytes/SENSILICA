@@ -84,6 +84,6 @@ None.
 
 ## Latest released changes
 
-**0.15.0 (2026-12-06)**
+**0.16.0 (2026-12-06)**
 
-- [against] A trained, int4-quantised linear operator on 32 by 32 DIGIT frames reaches a dense accuracy of 0.610 on open versus close, below the 0.65 bar and no better than a random one (C-0032, I-0015).
+- [for] A trained int4 and int8 two-layer network on DIGIT frames reaches a dense accuracy of 0.653; delta on its first layer executes 0.48 (exact) and 0.19 (thresholded) of the network's MACs with a full worst step and wins; no capped operator is within 3 points (C-0033, C-0034, I-0016).

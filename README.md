@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.16.0**, in progress, draft: this is not a release. The last released version is 0.15.0, on 2026-12-06.
+**Version 0.16.0**, released 2026-12-06.
 
 ## What is happening now
 
@@ -84,13 +84,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.16.0 | 2026-12-06 | [I-0016](iterations/I-0016.md) | Q-0020 With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? | C-0033 and C-0034 recorded as computed. | no | for | [v0.16.0](https://github.com/clickbytes/SENSILICA/tree/v0.16.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.16.0) |
 | 0.15.0 | 2026-12-06 | [I-0015](iterations/I-0015.md) | Q-0019 Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? | C-0032 recorded as computed. | no | against | [v0.15.0](https://github.com/clickbytes/SENSILICA/tree/v0.15.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.15.0) |
 | 0.14.0 | 2026-12-06 | [I-0014](iterations/I-0014.md) | Q-0018 Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? | C-0031 recorded as computed. | no | against | [v0.14.0](https://github.com/clickbytes/SENSILICA/tree/v0.14.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.14.0) |
 | 0.13.0 | 2026-12-06 | [I-0013](iterations/I-0013.md) | Q-0017 With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? | C-0029 and C-0030 recorded as computed. | no | against | [v0.13.0](https://github.com/clickbytes/SENSILICA/tree/v0.13.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.13.0) |
 | 0.12.0 | 2026-12-06 | [I-0012](iterations/I-0012.md) | Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | C-0028 recorded as computed at L0. | no | neutral | [v0.12.0](https://github.com/clickbytes/SENSILICA/tree/v0.12.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.12.0) |
-| 0.11.0 | 2026-12-06 | [I-0011](iterations/I-0011.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0026 and C-0027 recorded as computed. | no | for | [v0.11.0](https://github.com/clickbytes/SENSILICA/tree/v0.11.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.11.0) |
 
-The 5 newest of 15. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 16. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
