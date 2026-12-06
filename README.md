@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.17.0**, released 2026-12-06.
+**Version 0.18.0**, in progress, draft: this is not a release. The last released version is 0.17.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0011](questions/Q-0011.md) Does a bounded internal-state and appraisal core lower task cost without raising risk to people?
   - Decision: C-0035 recorded as computed.
   - Direction of its changes: against
+- Under way: [I-0018](iterations/I-0018.md) A core whose sensing divisor is chosen on training windows, on the DIGIT network · running · on the branch `version/0.18`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.18`
+  - To be worked on the branch `version/0.19`
 
 ## What has been overturned
 

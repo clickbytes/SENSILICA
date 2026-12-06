@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.17.0** · a research programme, not peer reviewed
+**Version 0.18.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 35: 1 assumed, 26 computed, 7 open, 1 refuted |
 | Questions | 11 open or proposed, of 21 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 17: 17 closed |
+| Iterations | 18: 1 running, 17 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 11 against, 5 for, 9 neutral |
@@ -75,7 +75,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0018](../iterations/I-0018.md) · running · A core whose sensing divisor is chosen on training windows, on the DIGIT network · on Q-0021
 
 ## What waits for a decision or for someone outside
 
