@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 15: 1 assumed, 7 computed, 7 open |
-| Questions | 12 open or proposed, of 13 |
+| Claims | 18: 1 assumed, 10 computed, 7 open |
+| Questions | 12 open or proposed, of 14 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 3: 3 closed |
+| Iterations | 4: 4 closed |
 | Sources | 16: 1 abstract, 5 extract, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 2 against, 2 for, 5 neutral |
+| Changes, by the way each cut | 3 against, 2 for, 5 neutral |
 
 ## What has been overturned
 
@@ -37,6 +37,9 @@ Nothing yet.
 - [C-0013](../claims/C-0013.md) · computation, computed · R2, int4 weights with threshold 2, at most n/8 accepted updates per step and a rotating forced block instead of a full recompute, executed 2.9 to 12.5 per cent of the MACs and moved 31 to 56 per cent of the bytes of dense int4 on audio, vision, touch and burs…
 - [C-0014](../claims/C-0014.md) · computation, computed · Uncapped int4 delta (R1: threshold 2, full recompute every 64 steps) had a worst step costing exactly as many MACs as dense int4 on every stream, was not eligible on touch (recall 2.7 points below dense int4, 0.4 labelled events per stream detected by dense i…
 - [C-0015](../claims/C-0015.md) · computation, computed · The largest output error of R2 against dense int4 (largest absolute difference of an output over steps, mean over five seeds) was 6862 on the burst stream against 629 for uncapped R1 (11 times), and on audio rose from 792 at the cap n/8 to 4891 at the cap n/1…
+- [C-0016](../claims/C-0016.md) · computation, computed · Under the bound fixed in I-0004 (mean relative output error at most 0.05 and 99th percentile at most 0.25, both averaged over five seeds), none of the five delta operators (uncapped; caps n/16, n/8, n/4 at threshold 2; cap n/8 at threshold 1) met the bound on…
+- [C-0017](../claims/C-0017.md) · computation, computed · On audio, vision and touch the mean relative output error of the delta operator at threshold 2 was 0.09 to 0.13 of the event response whether or not it was capped (uncapped 0.113, 0.089, 0.115; cap n/8 0.115, 0.090, 0.116), and at threshold 1 with the cap n/8…
+- [C-0018](../claims/C-0018.md) · computation, computed · On the burst stream, where nearly every input changes at every step, the mean relative output error was 0.057 for the uncapped delta operator and 0.888, 0.601 and 0.329 of the event response for the caps n/16, n/8 and n/4, falling as the cap rises, and the ca…
 
 ## Open questions
 
@@ -53,7 +56,7 @@ Nothing yet.
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0013](../questions/Q-0013.md) | Which bound on output error makes a capped delta operator's eligibility meaningful? | proposed | data | Pre-register a bound (for example a fraction of the typical event response, or the error of dense int4 against dense int8), add a graded task (a force or spectral regression) to the streams, and rerun R1 and R2 with the… |
+| [Q-0014](../questions/Q-0014.md) | Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? | proposed | data | Pre-register the rules and the error bound again (the bound of I-0004 stays, unless a decision moves it before the result), add the new operators to the same streams and seeds, count their extra cost (state, comparisons… |
 
 ## Iterations under way
 
@@ -67,7 +70,6 @@ None.
 
 ## Latest released changes
 
-**0.3.0 (2026-12-06)**
+**0.4.0 (2026-12-06)**
 
-- [for] On four synthetic streams, int4 delta with a cap on updates per step beats dense int4 in counted MACs and bytes under a stated worst-step bound (C-0013, I-0003); level L1, not energy.
-- [against] The test that said so is recall only, and the output error of the capped operator is several times larger than the uncapped one's (C-0015); three of the four predictions of I-0003 failed in part.
+- [against] Under a bound of 0.05 of the event response on the mean output error, no delta operator of the I-0003 family is eligible on any synthetic stream, capped or not; the floor comes from the threshold (C-0016, C-0017, I-0004). The gain of C-0013 stands under its own rules and is not accompanied by that accuracy.

@@ -70,12 +70,13 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the run, and report worst case, mean, recall and missed events. It closes negatively if the combined operator is within 10 per cent of quantised dense on counted bytes and MACs under the worst-case bound, and positively otherwise, on synthetic streams; real data decides whether it stands (T-0011).
 
-## Q-0013 · Which bound on output error makes a capped delta operator's eligibility meaningful?
+## Q-0014 · Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain?
 
-**Status:** proposed · **Needs:** data · [record](questions/Q-0013.md)
+**Status:** proposed · **Needs:** data · [record](questions/Q-0014.md)
 
-**What would close it.** Pre-register a bound (for example a fraction of the typical event response, or the error of dense int4 against dense int8), add a graded task (a force or spectral regression) to the streams, and rerun R1 and R2 with the same caps. It closes negatively if no cap with the worst step under 25 per cent of dense MACs meets the bound on at least two of audio, vision and touch, and positively if one does with the gain rules of I-0003 unchanged.
+**What would close it.** Pre-register the rules and the error bound again (the bound of I-0004 stays, unless a decision moves it before the result), add the new operators to the same streams and seeds, count their extra cost (state, comparisons, selection), and compare with dense int4. It closes positively if some operator meets the I-0004 rules on at least two of audio, vision and touch and negatively if none does; either closes it for these synthetic streams only.
 
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002
+- [Q-0013](questions/Q-0013.md) · Which bound on output error makes a capped delta operator's eligibility meaningful? · answered by I-0004
