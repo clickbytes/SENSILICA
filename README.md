@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.5.0**, in progress, draft: this is not a release. The last released version is 0.4.0, on 2026-12-06.
+**Version 0.5.0**, released 2026-12-06.
 
 ## What is happening now
 
@@ -71,6 +71,7 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.5.0 | 2026-12-06 | [I-0005](iterations/I-0005.md) | Q-0014 Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? | C-0019 to C-0021 are recorded, all `computed` at level L1, and C-0010 is `refuted` with the counterexample as evidence. | no | against | [v0.5.0](https://github.com/clickbytes/SENSILICA/tree/v0.5.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-06 | [I-0004](iterations/I-0004.md) | Q-0013 Which bound on output error makes a capped delta operator's eligibility meaningful? | C-0016 to C-0018 are recorded, all `computed` at level L1. | no | against | [v0.4.0](https://github.com/clickbytes/SENSILICA/tree/v0.4.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | C-0013 to C-0015 are recorded, all `computed` at level L1. | no | neutral | [v0.3.0](https://github.com/clickbytes/SENSILICA/tree/v0.3.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |

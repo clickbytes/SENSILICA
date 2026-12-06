@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.5.0 (2026-12-06)
+
 - [against] The worst-case reading of I-0002 (C-0010) is refuted: it counted the initialisation step; exact delta's worst step is 0.6 to 0.9 of a dense step on audio, vision and touch (C-0021, I-0005).
 - [against] No capped delta operator meets the output error bound and the worst-step bound together on any stream: the cap n/4 leaves 1.05 to 1.3 times the bound; selecting by age raises the error (C-0019, C-0020).
 
