@@ -25,9 +25,9 @@ The formulation is in [HYPOTHESIS.md](../HYPOTHESIS.md). The design space and pr
 | [D-0005](../decisions/D-0005.md) | Pin the toolchain and defer the choice of PDK and FPGA | 2026-12-06 |
 | [D-0006](../decisions/D-0006.md) | Human protection is a criterion that does not weaken with complexity | 2026-12-06 |
 | [D-0007](../decisions/D-0007.md) | A dataset is used only with a licence read from a primary page | 2026-12-06 |
-| [D-0009](../decisions/D-0009.md) | Provisional toolchain choices: container, SKY130, open-toolchain FPGA | 2026-12-06 |
 | [D-0010](../decisions/D-0010.md) | The appraisal core starts at the finest setting after reset | 2026-12-06 |
 | [D-0011](../decisions/D-0011.md) | Threat model: the requirement 'resists the stated attacker' covers attacker classes A0 and A1 | 2026-12-06 |
+| [D-0012](../decisions/D-0012.md) | FPGA and PDK choices of D-0009 refined by measured utilisation, provisional | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
@@ -75,6 +75,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0038](../claims/C-0038.md) | The appraisal core as RTL equals its reference on 20,000 steps and keeps its safety floor for every fault sequence | computation | computed | unknown | not compared |
 | [C-0039](../claims/C-0039.md) | After a reset the appraisal core started at the coarsest setting; with the reset state of D-0010 it starts at the finest, and every earlier property still holds | computation | computed | unknown | not compared |
 | [C-0040](../claims/C-0040.md) | The appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement against attacker classes A0 and A1 is a checked property | computation | computed | unknown | not compared |
+| [C-0041](../claims/C-0041.md) | The appraisal core and a small delta engine fit the open-toolchain FPGAs; a delta engine of 32 by 64 fits none, and 64 by 1024 did not synthesise | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -92,4 +93,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0026](../questions/Q-0026.md) | Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | proposed | data | It closes when the resource counts are stated for the appraisal core and for three sizes of the delta engine against the capacities of named devices. It concerns utilisation only: no timing, no power, no place-and-route… |

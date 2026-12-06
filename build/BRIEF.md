@@ -8,18 +8,19 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 40: 1 assumed, 31 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 26 |
-| Decisions | 10 in force, 1 superseded |
-| Iterations | 23: 1 running, 22 closed |
+| Claims | 41: 1 assumed, 32 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 26 |
+| Decisions | 10 in force, 2 superseded |
+| Iterations | 23: 23 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 8, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 12 against, 7 for, 11 neutral |
+| Changes, by the way each cut | 12 against, 7 for, 12 neutral |
 
 ## What has been overturned
 
 - [C-0010](../claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
 - [D-0008](../decisions/D-0008.md) · superseded by D-0010 · The appraisal core: states, inputs and permitted outputs
+- [D-0009](../decisions/D-0009.md) · superseded by D-0012 · Provisional toolchain choices: container, SKY130, open-toolchain FPGA
 
 ## What stands
 
@@ -62,6 +63,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0038](../claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors (inputs uniform in 0…
 - [C-0039](../claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, threshold 1, refresh 32) fa…
 - [C-0040](../claims/C-0040.md) · computation, computed · Read from Yosys and from the source, `hardware/rtl/appraisal_core.sv` has exactly the inputs clk, rst, fault and three 10-bit counters, and six 2-bit outputs; it is one module with no submodule, no memory, no tri-state or inout, no system task or initial bloc…
+- [C-0041](../claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F. The delta engine with 8 lanes and 16 columns uses 4,334 LUT4 and 1,280 flip-flops on i…
 
 ## Open questions
 
@@ -77,11 +79,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0026](../questions/Q-0026.md) | Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | proposed | data | It closes when the resource counts are stated for the appraisal core and for three sizes of the delta engine against the capacities of named devices. It concerns utilisation only: no timing, no power, no place-and-route… |
 
 ## Iterations under way
 
-- [I-0023](../iterations/I-0023.md) · running · Resource use of the appraisal core and the delta engine on iCE40 and ECP5 · on Q-0026
+None.
 
 ## What waits for a decision or for someone outside
 

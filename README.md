@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0022](iterations/I-0022.md) What the appraisal core exposes to attacker classes A0 and A1
-  - Question: [Q-0025](questions/Q-0025.md) For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it?
-  - Decision: D-0011 recorded (attacker classes A0 and A1; A2 to A4 named as not covered); T-0010 done by it.
+- Last closed iteration: [I-0023](iterations/I-0023.md) Resource use of the appraisal core and the delta engine on iCE40 and ECP5
+  - Question: [Q-0026](questions/Q-0026.md) Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both?
+  - Decision: C-0041 recorded as computed.
   - Direction of its changes: neutral
-- Under way: [I-0023](iterations/I-0023.md) Resource use of the appraisal core and the delta engine on iCE40 and ECP5 · running · on the branch `version/0.23`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.24`
@@ -34,10 +33,11 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 - [C-0010](claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
 - [D-0008](decisions/D-0008.md) · superseded by D-0010 · The appraisal core: states, inputs and permitted outputs
+- [D-0009](decisions/D-0009.md) · superseded by D-0012 · Provisional toolchain choices: container, SKY130, open-toolchain FPGA
 
 ## What stands
 
-39 claims stand: 1 assumed, 31 computed, 7 open.
+40 claims stand: 1 assumed, 32 computed, 7 open.
 
 No claim is derived yet.
 
@@ -80,12 +80,13 @@ No claim is derived yet.
 - [C-0038](claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors…
 - [C-0039](claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, thresho…
 - [C-0040](claims/C-0040.md) · computation, computed · Read from Yosys and from the source, `hardware/rtl/appraisal_core.sv` has exactly the inputs clk, rst, fault and three 10-bit counters, and six 2-bit outputs; it is one module with no submodule, no memory, no tri-state or inout, no system…
+- [C-0041](claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>Q-0026 Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions
