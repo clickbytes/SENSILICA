@@ -58,12 +58,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope.
 
-## Q-0011 · Does a bounded internal-state and appraisal core lower task cost without raising risk to people?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0011.md)
-
-**What would close it.** First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting cost, latency, missed transients and every case where the core changed a safety-relevant decision. It closes negatively if cost is not lower, or if the core can be made to suppress a required safety observation or to hold the supervisor's response beyond its deadline in any fault-injected run. It closes positively only if neither happens and the protective layer's verification is unchanged in size.
-
 ## Q-0012 · Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0012.md)
@@ -73,6 +67,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002
+- [Q-0011](questions/Q-0011.md) · Does a bounded internal-state and appraisal core lower task cost without raising risk to people? · answered by I-0012, I-0017
 - [Q-0013](questions/Q-0013.md) · Which bound on output error makes a capped delta operator's eligibility meaningful? · answered by I-0004
 - [Q-0014](questions/Q-0014.md) · Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? · answered by I-0005
 - [Q-0015](questions/Q-0015.md) · What output error does a downstream task on real recorded data tolerate from a delta operator? · answered by I-0007, I-0010, I-0011

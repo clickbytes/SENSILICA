@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 34: 1 assumed, 25 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 20 |
+| Claims | 35: 1 assumed, 26 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 20 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 17: 1 running, 16 closed |
+| Iterations | 17: 17 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 10 against, 5 for, 9 neutral |
+| Changes, by the way each cut | 11 against, 5 for, 9 neutral |
 
 ## What has been overturned
 
@@ -55,6 +55,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0032](../claims/C-0032.md) · computation, computed · On the 323 open or close windows of the Hoi! gripper (17 locations, leave-locations-out five-fold cross-validation), a 32 x 1024 linear operator on the left DIGIT frame (32 x 32 grayscale) trained in each fold on the training windows (end-to-end with a 96 to…
 - [C-0033](../claims/C-0033.md) · computation, computed · The trained, quantised two-layer network classified 0.653 of the 323 windows (chance 0.5: 5.5 standard errors above it; the bar 0.65 was cleared narrowly). Delta on its first layer: exact delta (bit-exact) executed 0.48 of the dense network's MACs and moved 0…
 - [C-0034](../claims/C-0034.md) · computation, computed · On the same network the five capped operators (threshold 2 with caps n/16, n/8, n/4 of 1024; threshold 1 with n/8 and n/4) executed 0.08 to 0.28 of the network's MACs and moved 0.24 to 0.42 of its bytes, lost 2.8 to 4.0 points of accuracy (upper ends of the i…
+- [C-0035](../claims/C-0035.md) · computation, computed · On the DIGIT network of I-0016 (dense accuracy 0.653 on 323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008, choosing cap, threshold and refresh at every step, executed 0.147 of the dense network's MACs and moved 0.297 of i…
 
 ## Open questions
 
@@ -69,12 +70,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0008](../questions/Q-0008.md) | Which integer arithmetic and memory architecture are sufficient? | open | data | Bit-exact reference vectors and bounded worst-case resource use; verify RTL against C. |
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
-| [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
 
 ## Iterations under way
 
-- [I-0017](../iterations/I-0017.md) · running · Does a bounded internal-state and appraisal core lower task cost without raising risk to people? · on Q-0011
+None.
 
 ## What waits for a decision or for someone outside
 
