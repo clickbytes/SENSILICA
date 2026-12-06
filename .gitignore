@@ -10,3 +10,5 @@ build/*.html
 build/*.pdf
 build/hello.md
 hardware/build/
+hardware/test/results.xml
+hardware/test/__pycache__/
