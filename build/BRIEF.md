@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 23: 1 assumed, 14 computed, 7 open, 1 refuted |
-| Questions | 13 open or proposed, of 16 |
+| Questions | 12 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 8: 1 running, 7 closed |
+| Iterations | 8: 8 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 6 against, 2 for, 7 neutral |
+| Changes, by the way each cut | 6 against, 2 for, 8 neutral |
 
 ## What has been overturned
 
@@ -61,11 +61,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
 | [Q-0015](../questions/Q-0015.md) | What output error does a downstream task on real recorded data tolerate from a delta operator? | proposed | data | Choose a downstream task per modality with a graded metric (for example keyword error rate, a detection score, a force regression error), run it on dense int4 and on the delta operators of I-0003 to I-0005 on real held-… |
-| [Q-0016](../questions/Q-0016.md) | Which candidate datasets may the project use, and on what terms? | proposed | data | For each candidate, a source record that quotes the licence from a primary page (reading level extract or better) and says what was not read. It closes when every candidate listed has such a record or is marked not read… |
 
 ## Iterations under way
 
-- [I-0008](../iterations/I-0008.md) · running · Which candidate datasets may the project use, and on what terms? (second pass) · on Q-0016
+None.
 
 ## What waits for a decision or for someone outside
 

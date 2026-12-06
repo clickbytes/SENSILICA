@@ -76,14 +76,9 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Choose a downstream task per modality with a graded metric (for example keyword error rate, a detection score, a force regression error), run it on dense int4 and on the delta operators of I-0003 to I-0005 on real held-out recordings (T-0011, after the licence audit T-0004), and report the error that costs one percentage point or one tolerance unit of the task. It closes by a decision that sets the bound, or by a finding that no single bound serves the three modalities.
 
-## Q-0016 · Which candidate datasets may the project use, and on what terms?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0016.md)
-
-**What would close it.** For each candidate, a source record that quotes the licence from a primary page (reading level extract or better) and says what was not read. It closes when every candidate listed has such a record or is marked not read, and a table says which are eligible for T-0011. Two candidates (Hoi!, AV-HuBERT) and the MLPerf Tiny and ObjectFolder licences were not read in I-0006, so the question stays open for them.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002
 - [Q-0013](questions/Q-0013.md) · Which bound on output error makes a capped delta operator's eligibility meaningful? · answered by I-0004
 - [Q-0014](questions/Q-0014.md) · Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? · answered by I-0005
+- [Q-0016](questions/Q-0016.md) · Which candidate datasets may the project use, and on what terms? · answered by I-0006, I-0008
