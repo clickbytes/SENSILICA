@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 18: 1 assumed, 10 computed, 7 open |
 | Questions | 12 open or proposed, of 14 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 1 running, 4 closed |
 | Sources | 16: 1 abstract, 5 extract, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 3 against, 2 for, 5 neutral |
@@ -60,7 +60,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0005](../iterations/I-0005.md) · running · Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? · on Q-0014
 
 ## What waits for a decision or for someone outside
 

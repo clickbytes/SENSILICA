@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.4.0**, released 2026-12-06.
+**Version 0.5.0**, in progress, draft: this is not a release. The last released version is 0.4.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0013](questions/Q-0013.md) Which bound on output error makes a capped delta operator's eligibility meaningful?
   - Decision: C-0016 to C-0018 are recorded, all `computed` at level L1.
   - Direction of its changes: against
+- Under way: [I-0005](iterations/I-0005.md) Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? · running · on the branch `version/0.5`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.5`
+  - To be worked on the branch `version/0.6`
 
 ## What has been overturned
 
