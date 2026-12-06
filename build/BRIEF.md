@@ -63,8 +63,9 @@ None.
 
 ## Latest released changes
 
-**0.1.0 (2026-12-06)**
+**0.2.0 (2026-12-06)**
 
-- [neutral] Adopt the architecture-neutral hypothesis and research programme (D-0002).
-- [neutral] Adopt LIFE, independent safety supervision and incident non-replication (D-0003).
-- [neutral] Establish fidelity levels, benchmark plan and research queue (D-0004).
+- [for] On synthetic streams, delta operators cut counted MACs by large factors against dense (C-0009, C-0011); a level L1 count, not energy (I-0002).
+- [against] The worst-case step of delta operators equals dense (C-0010), and quantised dense moves as few bytes as exact delta on two of three streams (C-0012); the gain of C-0002 is narrower than it looked (I-0002).
+- [neutral] Name the toolchain by roadmap stage, require pins before results, and add `tools/doctor.py` (D-0005).
+- [neutral] Make protection of people a gate that does not weaken with complexity, and open the internal-state core question (D-0006, Q-0011).

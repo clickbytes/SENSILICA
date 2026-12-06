@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.2.0 (2026-12-06)
+
 - [for] On synthetic streams, delta operators cut counted MACs by large factors against dense (C-0009, C-0011); a level L1 count, not energy (I-0002).
 - [against] The worst-case step of delta operators equals dense (C-0010), and quantised dense moves as few bytes as exact delta on two of three streams (C-0012); the gain of C-0002 is narrower than it looked (I-0002).
 
