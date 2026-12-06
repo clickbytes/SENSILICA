@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Read the licence of Speech Commands v0.02 from its own archive (CC BY 4.0, eligible); VisTouch is eligible by licence but its data sit on Baidu Netdisk (S-0017, S-0023, Q-0016).
+
 ## 0.6.0 (2026-12-06)
 
 - [neutral] Audit the licences of eight candidate datasets: VisTouch is eligible, three are provisional, four are not; adopt the rule that a dataset is used only with a licence read from a primary page (D-0007, I-0006).

@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,10 +11,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 21: 1 assumed, 12 computed, 7 open, 1 refuted |
 | Questions | 13 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 6: 6 closed |
-| Sources | 24: 1 abstract, 9 extract, 4 secondary, 10 not read |
+| Iterations | 7: 1 running, 6 closed |
+| Sources | 24: 1 abstract, 10 extract, 3 secondary, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 5 against, 2 for, 6 neutral |
+| Changes, by the way each cut | 5 against, 2 for, 7 neutral |
 
 ## What has been overturned
 
@@ -63,7 +63,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0007](../iterations/I-0007.md) · running · What output error does a downstream task on real recorded data tolerate from a delta operator? · on Q-0015
 
 ## What waits for a decision or for someone outside
 

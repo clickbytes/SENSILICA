@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.6.0**, released 2026-12-06.
+**Version 0.7.0**, in progress, draft: this is not a release. The last released version is 0.6.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0016](questions/Q-0016.md) Which candidate datasets may the project use, and on what terms?
   - Decision: D-0007 adopts the rule that a dataset is used only with a licence read from a primary page.
   - Direction of its changes: neutral
+- Under way: [I-0007](iterations/I-0007.md) What output error does a downstream task on real recorded data tolerate from a delta operator? · running · on the branch `version/0.7`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.7`
+  - To be worked on the branch `version/0.8`
 
 ## What has been overturned
 

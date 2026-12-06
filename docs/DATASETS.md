@@ -4,8 +4,8 @@ Result of I-0006 under D-0007, 2026-12-06. This is the project's own record of w
 
 | Dataset | Modality | Licence found | Where read | Status | Source |
 | --- | --- | --- | --- | --- | --- |
-| VisTouch | vision, touch, audio, synchronised | CC BY 4.0 on the data files, MIT on the code | README and `DATA_LICENSE` | **eligible** (host, size, synchronisation not checked) | [S-0023](../sources/S-0023.md) |
-| Speech Commands v0.01, v0.02 | audio | CC BY 4.0; no attempt to identify speakers | launch blog, paper, Hugging Face card (search summaries) | provisional | [S-0017](../sources/S-0017.md) |
+| VisTouch | vision, touch, audio, synchronised | CC BY 4.0 on the data files, MIT on the code | README and `DATA_LICENSE` | **eligible by licence; access not established**: data on Baidu Netdisk, which needs an account | [S-0023](../sources/S-0023.md) |
+| Speech Commands v0.02 | audio | CC BY 4.0 (README and LICENSE inside the archive); no attempt to identify speakers (Hugging Face card) | the archive itself, sha256 `af14739e...ff58` | **eligible** | [S-0017](../sources/S-0017.md) |
 | Common Phone 1.0 | audio, six languages | CC0 on the Zenodo record; also the Common Voice Legal Terms; no identification of speakers | Zenodo record | provisional (Legal Terms unread) | [S-0019](../sources/S-0019.md) |
 | VoxPopuli | audio | CC0 per a mirror card; raw audio under the European Parliament notice; code reported non-commercial | search summaries | provisional | [S-0020](../sources/S-0020.md) |
 | Touch and Go | vision, touch | CC BY 4.0 attached to the paper; none stated for the data files | project page | not eligible until the data licence is read | [S-0021](../sources/S-0021.md) |
@@ -16,6 +16,6 @@ Result of I-0006 under D-0007, 2026-12-06. This is the project's own record of w
 | ObjectFolder Real | vision, audio, touch (not simultaneous) | not found | none | not read | [S-0009](../sources/S-0009.md) |
 | Hoi!, AV-HuBERT | | not searched | none | not read | none |
 
-The minimal set that could serve [Q-0015](../questions/Q-0015.md) without a further decision: Speech Commands for audio (after its dataset record is read) and VisTouch for synchronised vision, touch and audio. Whether either has the labels, the splits by speaker, object and session, and the synchronisation that BENCHMARKS.md requires is not established.
+The set that serves [Q-0015](../questions/Q-0015.md) now: Speech Commands v0.02 for audio, downloaded and read. VisTouch for synchronised vision, touch and audio is eligible by licence but its data sit on Baidu Netdisk and have not been obtained; vision and touch wait for that or for another dataset. Whether either has the labels, the splits by speaker, object and session, and the synchronisation that BENCHMARKS.md requires is not established.
 
 Patents, freedom to operate and competing systems are not covered and are not asserted here (T-0004).
