@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.14.0** · a research programme, not peer reviewed
+**Version 0.15.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -83,3 +83,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
+| [Q-0019](../questions/Q-0019.md) | Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? | proposed | data | It closes when the trained operator's dense cross-validated accuracy is stated against the 0.65 bar and, if it reaches it, the operators of I-0013 are evaluated on it with the same rules. It does not test a deeper encod… |
