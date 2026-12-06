@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.24.0**, in progress, draft: this is not a release. The last released version is 0.23.0, on 2026-12-06.
+**Version 0.24.0**, released 2026-12-07.
 
 ## What is happening now
 
@@ -95,13 +95,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0042 and C-0043 recorded as computed. | no | against | [v0.24.0](https://github.com/clickbytes/SENSILICA/tree/v0.24.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.24.0) |
 | 0.23.0 | 2026-12-06 | [I-0023](iterations/I-0023.md) | Q-0026 Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | C-0041 recorded as computed. | no | neutral | [v0.23.0](https://github.com/clickbytes/SENSILICA/tree/v0.23.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.23.0) |
 | 0.22.0 | 2026-12-06 | [I-0022](iterations/I-0022.md) | Q-0025 For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it? | D-0011 recorded (attacker classes A0 and A1; A2 to A4 named as not covered); T-0010 done by it. | no | neutral | [v0.22.0](https://github.com/clickbytes/SENSILICA/tree/v0.22.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.22.0) |
 | 0.21.0 | 2026-12-06 | [I-0021](iterations/I-0021.md) | Q-0024 Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties? | D-0010 recorded (it supersedes D-0008 and repeats its floor); D-0008 is marked superseded. | no | neutral | [v0.21.0](https://github.com/clickbytes/SENSILICA/tree/v0.21.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.21.0) |
 | 0.20.0 | 2026-12-06 | [I-0020](iterations/I-0020.md) | Q-0023 Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included? | C-0038 recorded as computed. | no | for | [v0.20.0](https://github.com/clickbytes/SENSILICA/tree/v0.20.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.20.0) |
-| 0.19.0 | 2026-12-06 | [I-0019](iterations/I-0019.md) | Q-0022 On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? | C-0037 recorded as computed. | no | for | [v0.19.0](https://github.com/clickbytes/SENSILICA/tree/v0.19.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.19.0) |
 
-The 5 newest of 23. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 24. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
