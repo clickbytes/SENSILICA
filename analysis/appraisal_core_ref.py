@@ -36,9 +36,12 @@ class AppraisalCore:
     """Inputs per step, integers in [0, Q]: changed (fraction of inputs changed), delta_out (proxy of output change),
     mac_used (fraction of the MAC budget used) and the supervisor's read-only flag `fault` (0 or 1)."""
 
-    def __init__(self, groups):
+    def __init__(self, groups, start_fine=False):
+        """start_fine=True starts U and N at Q (maximum demand), so the first settings are the finest (D-0010); the default 0 is
+        the state of D-0008 as first written and keeps the tables of I-0017 to I-0019 reproducible."""
         self.groups = tuple(groups)
-        self.U = self.N = self.E = 0
+        self.U = self.N = Q if start_fine else 0
+        self.E = 0
         self.H = 0
 
     def step(self, changed, delta_out, mac_used, fault):

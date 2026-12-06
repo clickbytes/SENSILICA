@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.21.0 (2026-12-06)
+
+- [neutral] The appraisal core started at the coarsest setting after reset; D-0010 (superseding D-0008) starts it at the finest, the RTL proves this for every input and still equals the reference started the same way (C-0039, I-0021).
+
 ## 0.20.0 (2026-12-06)
 
 - [for] The appraisal core as RTL equals its Python reference on 20,000 vectors, keeps the safety group at its finest setting and the frame group at its finest cap during a fault for every fault sequence (k-induction), three mutants refuted, 509 generic cells; not a claim against attack (C-0038, I-0020).

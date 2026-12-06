@@ -1,4 +1,4 @@
-// Appraisal core of D-0008 as RTL (I-0020, Q-0023). Bit-for-bit the reference analysis/appraisal_core_ref.py with two groups:
+// Appraisal core of D-0008 as RTL, reset state of D-0010 (I-0020, Q-0023). Bit-for-bit the reference analysis/appraisal_core_ref.py with two groups:
 // `safety` (pinned) and `frame` (floor 0). Three bounded integer states U, N, E (0..256); the outputs are a function of the next
 // state and the current inputs, so they equal the reference's return value of the same step. The core has no path to the
 // supervisor or to any actuator: its only outputs are the three settings of each group (D-0006, D-0008).
@@ -37,7 +37,7 @@ module appraisal_core (
     wire [1:0] want = fault ? 2'd3 : w2;
 
     always_ff @(posedge clk) begin
-        if (rst) begin U <= '0; N <= '0; E <= '0; end
+        if (rst) begin U <= 9'd256; N <= 9'd256; E <= '0; end   // start at maximum demand: the finest setting (D-0010)
         else begin U <= nu; N <= nn; E <= ne; end
     end
 
@@ -57,6 +57,8 @@ module appraisal_core (
         if (fault) assert (f_cap == 2'd3 && f_ref == 2'd0 && f_thr == 2'd0);
         // P-C: every output is in its set
         assert (f_cap <= 2'd3 && f_thr <= 2'd1 && f_ref <= 2'd2);
+        // P-E: the cycle after a reset is at the finest setting (D-0010)
+        if ($past(rst)) assert (f_cap == 2'd3 && f_thr == 2'd0 && f_ref == 2'd0);
         // P-D: the states stay bounded
         assert (U <= 9'd256 && N <= 9'd256 && E <= 9'd256);
     end

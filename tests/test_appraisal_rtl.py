@@ -23,6 +23,7 @@ MUTANTS = {
     "safety cap taken from want": ("assign s_cap = 2'd3;", "assign s_cap = want;"),
     "fault override removed": ("wire [1:0] want = fault ? 2'd3 : w2;", "wire [1:0] want = w2;"),
     "state clamp removed": ("(v > 10'd256) ? 9'd256 : v[8:0]", "v[8:0]"),
+    "reset state back to zero": ("begin U <= 9'd256; N <= 9'd256;", "begin U <= '0; N <= '0;"),
 }
 
 
@@ -49,7 +50,7 @@ def vectors(n=N_STEPS, seed=0):
 
 
 def expected(vs):
-    core = R.AppraisalCore([R.Group("sensor", safety=True), R.Group("frame", floor=0)])
+    core = R.AppraisalCore([R.Group("sensor", safety=True), R.Group("frame", floor=0)], start_fine=True)
     rc = {32: 0, 64: 1, 128: 2}
     out = []
     for c, d, m, f in vs:
@@ -84,6 +85,13 @@ class AppraisalRtl(unittest.TestCase):
     def setUp(self):
         with open(os.path.join(RTL, "appraisal_core.sv")) as fh:
             self.rtl = fh.read()
+
+    def test_default_reference_is_unchanged(self):
+        """C-0039: the default of the reference still starts at zero (the tables of I-0017 to I-0019); start_fine starts at the finest."""
+        a = R.AppraisalCore([R.Group("f")]).step(0, 0, 0, 0)["f"]
+        b = R.AppraisalCore([R.Group("f")], start_fine=True).step(0, 0, 0, 0)["f"]
+        self.assertEqual((a.cap_index, b.cap_index), (0, 3))
+        self.assertEqual((b.threshold, b.refresh), (1, 32))
 
     @unittest.skipUnless(IVL and shutil.which("vvp"), "needs iverilog")
     def test_rtl_equals_reference(self):
