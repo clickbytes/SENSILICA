@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 25: 1 assumed, 16 computed, 7 open, 1 refuted |
-| Questions | 12 open or proposed, of 16 |
+| Claims | 27: 1 assumed, 18 computed, 7 open, 1 refuted |
+| Questions | 11 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 11: 1 running, 10 closed |
+| Iterations | 11: 11 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 7 against, 3 for, 8 neutral |
+| Changes, by the way each cut | 7 against, 4 for, 8 neutral |
 
 ## What has been overturned
 
@@ -46,6 +46,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0023](../claims/C-0023.md) · computation, computed · On the same task the six capped operators lost 2.1 to 17.1 percentage points of top-1 accuracy against dense int4 (upper end of the interval 3.2 to 19.0), none within the 1.0-point tolerance: cap 4 of 64 at threshold 2 lost 17.1 points at a mean relative outp…
 - [C-0024](../claims/C-0024.md) · computation, computed · On the six-input force and torque stream of Hoi! (100 Hz) every delta operator moved more bytes than dense int4 (1.26 to 1.50 times) although it executed fewer MACs: exact delta 0.75 of the MACs and 1.50 of the bytes, thresholded delta with refresh 0.53 and 1…
 - [C-0025](../claims/C-0025.md) · computation, computed · On the same task the capped operators with one or two updates of six per step lost 6.7 and 3.3 percentage points of accuracy (mean relative output error 0.041 and 0.020; the upper end of the interval 14.6 and 9.9), the cap of three lost none (accuracy 0.967 a…
+- [C-0026](../claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.416 of the bytes at an…
+- [C-0027](../claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MACs (0.33 to 0.51 in b…
 
 ## Open questions
 
@@ -62,11 +64,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0015](../questions/Q-0015.md) | What output error does a downstream task on real recorded data tolerate from a delta operator? | proposed | data | Choose a downstream task per modality with a graded metric (for example keyword error rate, a detection score, a force regression error), run it on dense int4 and on the delta operators of I-0003 to I-0005 on real held-… |
 
 ## Iterations under way
 
-- [I-0011](../iterations/I-0011.md) · running · What output error does open-versus-close recognition on real DIGIT tactile images tolerate from a delta operator? · on Q-0015
+None.
 
 ## What waits for a decision or for someone outside
 
