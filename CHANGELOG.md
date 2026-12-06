@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.12.0 (2026-12-06)
+
 - [neutral] Specify the appraisal core's interface (D-0008) with a bounded reference and property tests (C-0028, I-0012, level L0); record provisional toolchain choices (D-0009) and a draft threat model (docs/THREAT_MODEL.md).
 
 ## 0.11.0 (2026-12-06)
