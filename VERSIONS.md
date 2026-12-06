@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.19.0 | 2026-12-06 | [I-0019](iterations/I-0019.md) | Q-0022 On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? | C-0037 recorded as computed. | no | for | [v0.19.0](https://github.com/clickbytes/SENSILICA/tree/v0.19.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.19.0) |
 | 0.18.0 | 2026-12-06 | [I-0018](iterations/I-0018.md) | Q-0021 Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? | C-0036 recorded as computed. | no | against | [v0.18.0](https://github.com/clickbytes/SENSILICA/tree/v0.18.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.18.0) |
 | 0.17.0 | 2026-12-06 | [I-0017](iterations/I-0017.md) | Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | C-0035 recorded as computed. | no | against | [v0.17.0](https://github.com/clickbytes/SENSILICA/tree/v0.17.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.17.0) |
 | 0.16.0 | 2026-12-06 | [I-0016](iterations/I-0016.md) | Q-0020 With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? | C-0033 and C-0034 recorded as computed. | no | for | [v0.16.0](https://github.com/clickbytes/SENSILICA/tree/v0.16.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.16.0) |
@@ -25,4 +26,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0001 What is the initial falsifiable hypothesis? | D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity. | yes | neutral | [v0.1.0](https://github.com/clickbytes/SENSILICA/tree/v0.1.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.1.0) |
 
-In progress: version 0.19.0, on the branch `version/0.19`; not released.
+No version is in progress.

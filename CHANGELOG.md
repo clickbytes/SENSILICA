@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.19.0 (2026-12-06)
+
 - [for] On 323 real DIGIT windows with faults injected at 5 per cent, the appraisal core's safety floor held in every one of 66,622 steps; a property of the reference, not of hardware or against attack (C-0037, I-0019).
 
 ## 0.18.0 (2026-12-06)
