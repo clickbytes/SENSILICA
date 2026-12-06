@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.18.0** · a research programme, not peer reviewed
+**Version 0.19.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -87,3 +87,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
+| [Q-0022](../questions/Q-0022.md) | On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? | proposed | data | It closes when, over every step of every window, the counts of violations of the two properties are stated. It does not concern accuracy or cost. |

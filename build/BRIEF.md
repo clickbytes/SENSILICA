@@ -2,16 +2,16 @@
 
 # Brief
 
-**Version 0.18.0** · a research programme, not peer reviewed
+**Version 0.19.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 36: 1 assumed, 27 computed, 7 open, 1 refuted |
-| Questions | 10 open or proposed, of 21 |
+| Questions | 11 open or proposed, of 22 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 18: 18 closed |
+| Iterations | 19: 1 running, 18 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 12 against, 5 for, 9 neutral |
@@ -72,10 +72,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
+| [Q-0022](../questions/Q-0022.md) | On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? | proposed | data | It closes when, over every step of every window, the counts of violations of the two properties are stated. It does not concern accuracy or cost. |
 
 ## Iterations under way
 
-None.
+- [I-0019](../iterations/I-0019.md) · running · The safety floor of the appraisal core on real DIGIT streams with injected faults · on Q-0022
 
 ## What waits for a decision or for someone outside
 
