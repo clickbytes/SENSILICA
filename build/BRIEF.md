@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.18.0** · a research programme, not peer reviewed
+**Version 0.19.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 36: 1 assumed, 27 computed, 7 open, 1 refuted |
-| Questions | 10 open or proposed, of 21 |
+| Claims | 37: 1 assumed, 28 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 22 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 18: 18 closed |
+| Iterations | 19: 19 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 12 against, 5 for, 9 neutral |
+| Changes, by the way each cut | 12 against, 6 for, 9 neutral |
 
 ## What has been overturned
 
@@ -57,6 +57,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0034](../claims/C-0034.md) · computation, computed · On the same network the five capped operators (threshold 2 with caps n/16, n/8, n/4 of 1024; threshold 1 with n/8 and n/4) executed 0.08 to 0.28 of the network's MACs and moved 0.24 to 0.42 of its bytes, lost 2.8 to 4.0 points of accuracy (upper ends of the i…
 - [C-0035](../claims/C-0035.md) · computation, computed · On the DIGIT network of I-0016 (dense accuracy 0.653 on 323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008, choosing cap, threshold and refresh at every step, executed 0.147 of the dense network's MACs and moved 0.297 of i…
 - [C-0036](../claims/C-0036.md) · computation, computed · On the DIGIT network of I-0016 (323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008 with the divisor k of (U + N) chosen per fold on training windows only (k from 32, 64, 128, 256, 512; the cheapest with a mean error of at…
+- [C-0037](../claims/C-0037.md) · computation, computed · The appraisal core of D-0008 (reference `analysis/appraisal_core_ref.py`, one safety group and one non-safety group) was driven by the inputs of 323 real left-DIGIT windows (Hoi!, S-0025; 66,622 steps) with a supervisor fault flag injected at 5 per cent of th…
 
 ## Open questions
 
@@ -85,6 +86,6 @@ None.
 
 ## Latest released changes
 
-**0.18.0 (2026-12-06)**
+**0.19.0 (2026-12-06)**
 
-- [against] An appraisal core whose sensing divisor is chosen on training windows is within tolerance on the DIGIT network but executes 0.273 of the MACs against 0.176 for the cheapest static setting within tolerance; Q-0021 is answered negatively (C-0036, I-0018).
+- [for] On 323 real DIGIT windows with faults injected at 5 per cent, the appraisal core's safety floor held in every one of 66,622 steps; a property of the reference, not of hardware or against attack (C-0037, I-0019).

@@ -77,3 +77,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0019](questions/Q-0019.md) · Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? · answered by I-0015
 - [Q-0020](questions/Q-0020.md) · With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? · answered by I-0016
 - [Q-0021](questions/Q-0021.md) · Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? · answered by I-0018
+- [Q-0022](questions/Q-0022.md) · On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? · answered by I-0019

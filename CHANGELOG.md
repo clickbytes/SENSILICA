@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.19.0 (2026-12-06)
+
+- [for] On 323 real DIGIT windows with faults injected at 5 per cent, the appraisal core's safety floor held in every one of 66,622 steps; a property of the reference, not of hardware or against attack (C-0037, I-0019).
+
 ## 0.18.0 (2026-12-06)
 
 - [against] An appraisal core whose sensing divisor is chosen on training windows is within tolerance on the DIGIT network but executes 0.273 of the MACs against 0.176 for the cheapest static setting within tolerance; Q-0021 is answered negatively (C-0036, I-0018).

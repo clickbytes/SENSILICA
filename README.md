@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.18.0**, released 2026-12-06.
+**Version 0.19.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0018](iterations/I-0018.md) A core whose sensing divisor is chosen on training windows, on the DIGIT network
-  - Question: [Q-0021](questions/Q-0021.md) Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network?
-  - Decision: C-0036 recorded as computed.
-  - Direction of its changes: against
+- Last closed iteration: [I-0019](iterations/I-0019.md) The safety floor of the appraisal core on real DIGIT streams with injected faults
+  - Question: [Q-0022](questions/Q-0022.md) On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged?
+  - Decision: C-0037 recorded as computed.
+  - Direction of its changes: for
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.19`
+  - To be worked on the branch `version/0.20`
 
 ## What has been overturned
 
@@ -35,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-35 claims stand: 1 assumed, 27 computed, 7 open.
+36 claims stand: 1 assumed, 28 computed, 7 open.
 
 No claim is derived yet.
 
@@ -74,6 +74,7 @@ No claim is derived yet.
 - [C-0034](claims/C-0034.md) · computation, computed · On the same network the five capped operators (threshold 2 with caps n/16, n/8, n/4 of 1024; threshold 1 with n/8 and n/4) executed 0.08 to 0.28 of the network's MACs and moved 0.24 to 0.42 of its bytes, lost 2.8 to 4.0 points of accuracy…
 - [C-0035](claims/C-0035.md) · computation, computed · On the DIGIT network of I-0016 (dense accuracy 0.653 on 323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008, choosing cap, threshold and refresh at every step, executed 0.147 of the dense network's MACs…
 - [C-0036](claims/C-0036.md) · computation, computed · On the DIGIT network of I-0016 (323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008 with the divisor k of (U + N) chosen per fold on training windows only (k from 32, 64, 128, 256, 512; the cheapest with…
+- [C-0037](claims/C-0037.md) · computation, computed · The appraisal core of D-0008 (reference `analysis/appraisal_core_ref.py`, one safety group and one non-safety group) was driven by the inputs of 323 real left-DIGIT windows (Hoi!, S-0025; 66,622 steps) with a supervisor fault flag injected…
 
 ## What is open, and who has to move it
 
@@ -86,13 +87,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.19.0 | 2026-12-06 | [I-0019](iterations/I-0019.md) | Q-0022 On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? | C-0037 recorded as computed. | no | for | [v0.19.0](https://github.com/clickbytes/SENSILICA/tree/v0.19.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.19.0) |
 | 0.18.0 | 2026-12-06 | [I-0018](iterations/I-0018.md) | Q-0021 Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? | C-0036 recorded as computed. | no | against | [v0.18.0](https://github.com/clickbytes/SENSILICA/tree/v0.18.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.18.0) |
 | 0.17.0 | 2026-12-06 | [I-0017](iterations/I-0017.md) | Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | C-0035 recorded as computed. | no | against | [v0.17.0](https://github.com/clickbytes/SENSILICA/tree/v0.17.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.17.0) |
 | 0.16.0 | 2026-12-06 | [I-0016](iterations/I-0016.md) | Q-0020 With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? | C-0033 and C-0034 recorded as computed. | no | for | [v0.16.0](https://github.com/clickbytes/SENSILICA/tree/v0.16.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.16.0) |
 | 0.15.0 | 2026-12-06 | [I-0015](iterations/I-0015.md) | Q-0019 Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? | C-0032 recorded as computed. | no | against | [v0.15.0](https://github.com/clickbytes/SENSILICA/tree/v0.15.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.15.0) |
-| 0.14.0 | 2026-12-06 | [I-0014](iterations/I-0014.md) | Q-0018 Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? | C-0031 recorded as computed. | no | against | [v0.14.0](https://github.com/clickbytes/SENSILICA/tree/v0.14.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.14.0) |
 
-The 5 newest of 18. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 19. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
