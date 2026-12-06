@@ -70,12 +70,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the run, and report worst case, mean, recall and missed events. It closes negatively if the combined operator is within 10 per cent of quantised dense on counted bytes and MACs under the worst-case bound, and positively otherwise, on synthetic streams; real data decides whether it stands (T-0011).
 
-## Q-0018 · Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0018.md)
-
-**What would close it.** It closes when one front end of a stated list reaches a dense cross-validated accuracy of at least 0.65 and the operators are evaluated on it with the rules of I-0013, or when the list is exhausted without one; then a trained encoder is the next question and not a patch of this one.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002
@@ -84,3 +78,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0015](questions/Q-0015.md) · What output error does a downstream task on real recorded data tolerate from a delta operator? · answered by I-0007, I-0010, I-0011
 - [Q-0016](questions/Q-0016.md) · Which candidate datasets may the project use, and on what terms? · answered by I-0006, I-0008
 - [Q-0017](questions/Q-0017.md) · With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? · answered by I-0013
+- [Q-0018](questions/Q-0018.md) · Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? · answered by I-0014

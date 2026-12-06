@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [against] No random int4 projection of DIGIT frames reaches a dense accuracy of 0.65 on open versus close (best 0.619 of three front ends), so no delta operator was evaluated on tactile images; a trained encoder is the next question (C-0031, I-0014).
+
 ## 0.13.0 (2026-12-06)
 
 - [against] Cross-validation over every labelled Hoi! gripper window: on force and torque the cap of three of six updates is within 3 points and one or two are not, and no operator saves bytes; the DIGIT open-versus-close task is near chance at 16 by 16 grayscale, which qualifies the accuracy part of C-0026 and C-0027 (C-0029, C-0030, I-0013).

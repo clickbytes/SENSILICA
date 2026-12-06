@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 30: 1 assumed, 21 computed, 7 open, 1 refuted |
-| Questions | 12 open or proposed, of 18 |
+| Claims | 31: 1 assumed, 22 computed, 7 open, 1 refuted |
+| Questions | 11 open or proposed, of 18 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 14: 1 running, 13 closed |
+| Iterations | 14: 14 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 8 against, 4 for, 9 neutral |
+| Changes, by the way each cut | 9 against, 4 for, 9 neutral |
 
 ## What has been overturned
 
@@ -51,6 +51,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0028](../claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3, threshold 1 or 2,…
 - [C-0029](../claims/C-0029.md) · computation, computed · On the six-channel force and torque stream, 322 open or close windows in 17 locations, the dense int4 reference classified 0.898 of the windows. The caps of one and two of six updates per step lost 3.1 to 4.0 points (upper ends 5.4 to 7.5) and were not within…
 - [C-0030](../claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of error against accur…
+- [C-0031](../claims/C-0031.md) · computation, computed · On the 323 open or close windows of the Hoi! gripper (17 locations, leave-locations-out five-fold cross-validation), a fixed random int4 linear operator of 32 outputs on integer grayscale DIGIT frames, with the mean, maximum and minimum of the output change o…
 
 ## Open questions
 
@@ -67,11 +68,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0018](../questions/Q-0018.md) | Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? | proposed | data | It closes when one front end of a stated list reaches a dense cross-validated accuracy of at least 0.65 and the operators are evaluated on it with the rules of I-0013, or when the list is exhausted without one; then a t… |
 
 ## Iterations under way
 
-- [I-0014](../iterations/I-0014.md) · running · Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? · on Q-0018
+None.
 
 ## What waits for a decision or for someone outside
 
