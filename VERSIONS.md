@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.11.0 | 2026-12-06 | [I-0011](iterations/I-0011.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0026 and C-0027 recorded as computed. | no | for | [v0.11.0](https://github.com/clickbytes/SENSILICA/tree/v0.11.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-06 | [I-0010](iterations/I-0010.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0024 and C-0025 recorded as computed. | no | against | [v0.10.0](https://github.com/clickbytes/SENSILICA/tree/v0.10.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-06 | [I-0009](iterations/I-0009.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | Q-0015 touch part is feasible on the force signal. | no | for | [v0.9.0](https://github.com/clickbytes/SENSILICA/tree/v0.9.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-06 | [I-0008](iterations/I-0008.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 applied unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/SENSILICA/tree/v0.8.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.8.0) |
@@ -17,4 +18,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0001 What is the initial falsifiable hypothesis? | D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity. | yes | neutral | [v0.1.0](https://github.com/clickbytes/SENSILICA/tree/v0.1.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.1.0) |
 
-In progress: version 0.11.0, on the branch `version/0.11`; not released.
+No version is in progress.
