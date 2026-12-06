@@ -2,16 +2,16 @@
 
 # Brief
 
-**Version 0.22.0** · a research programme, not peer reviewed
+**Version 0.23.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 40: 1 assumed, 31 computed, 7 open, 1 refuted |
-| Questions | 10 open or proposed, of 25 |
+| Questions | 11 open or proposed, of 26 |
 | Decisions | 10 in force, 1 superseded |
-| Iterations | 22: 22 closed |
+| Iterations | 23: 1 running, 22 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 8, of which 2 wait for a decision or for someone outside |
 | Changes, by the way each cut | 12 against, 7 for, 11 neutral |
@@ -77,10 +77,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
+| [Q-0026](../questions/Q-0026.md) | Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | proposed | data | It closes when the resource counts are stated for the appraisal core and for three sizes of the delta engine against the capacities of named devices. It concerns utilisation only: no timing, no power, no place-and-route… |
 
 ## Iterations under way
 
-None.
+- [I-0023](../iterations/I-0023.md) · running · Resource use of the appraisal core and the delta engine on iCE40 and ECP5 · on Q-0026
 
 ## What waits for a decision or for someone outside
 
