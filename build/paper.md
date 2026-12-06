@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.19.0** · a research programme, not peer reviewed
+**Version 0.20.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -71,6 +71,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0035](../claims/C-0035.md) | The appraisal core lowers no cost at equal quality on the DIGIT network: it matches a static setting and is not within tolerance | computation | computed | unknown | not compared |
 | [C-0036](../claims/C-0036.md) | A core with a divisor chosen on training windows is within tolerance on the DIGIT network but costs more than the cheapest static setting | computation | computed | unknown | not compared |
 | [C-0037](../claims/C-0037.md) | On real DIGIT streams with injected faults the appraisal core kept its safety floor in every step | computation | computed | unknown | not compared |
+| [C-0038](../claims/C-0038.md) | The appraisal core as RTL equals its reference on 20,000 steps and keeps its safety floor for every fault sequence | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

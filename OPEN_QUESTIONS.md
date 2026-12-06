@@ -78,3 +78,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0020](questions/Q-0020.md) · With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? · answered by I-0016
 - [Q-0021](questions/Q-0021.md) · Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? · answered by I-0018
 - [Q-0022](questions/Q-0022.md) · On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? · answered by I-0019
+- [Q-0023](questions/Q-0023.md) · Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included? · answered by I-0020

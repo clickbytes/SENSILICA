@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.19.0** · a research programme, not peer reviewed
+**Version 0.20.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 37: 1 assumed, 28 computed, 7 open, 1 refuted |
-| Questions | 10 open or proposed, of 22 |
+| Claims | 38: 1 assumed, 29 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 23 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 19: 19 closed |
+| Iterations | 20: 20 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 12 against, 6 for, 9 neutral |
+| Changes, by the way each cut | 12 against, 7 for, 9 neutral |
 
 ## What has been overturned
 
@@ -58,6 +58,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0035](../claims/C-0035.md) · computation, computed · On the DIGIT network of I-0016 (dense accuracy 0.653 on 323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008, choosing cap, threshold and refresh at every step, executed 0.147 of the dense network's MACs and moved 0.297 of i…
 - [C-0036](../claims/C-0036.md) · computation, computed · On the DIGIT network of I-0016 (323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008 with the divisor k of (U + N) chosen per fold on training windows only (k from 32, 64, 128, 256, 512; the cheapest with a mean error of at…
 - [C-0037](../claims/C-0037.md) · computation, computed · The appraisal core of D-0008 (reference `analysis/appraisal_core_ref.py`, one safety group and one non-safety group) was driven by the inputs of 323 real left-DIGIT windows (Hoi!, S-0025; 66,622 steps) with a supervisor fault flag injected at 5 per cent of th…
+- [C-0038](../claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors (inputs uniform in 0…
 
 ## Open questions
 
@@ -86,6 +87,6 @@ None.
 
 ## Latest released changes
 
-**0.19.0 (2026-12-06)**
+**0.20.0 (2026-12-06)**
 
-- [for] On 323 real DIGIT windows with faults injected at 5 per cent, the appraisal core's safety floor held in every one of 66,622 steps; a property of the reference, not of hardware or against attack (C-0037, I-0019).
+- [for] The appraisal core as RTL equals its Python reference on 20,000 vectors, keeps the safety group at its finest setting and the frame group at its finest cap during a fault for every fault sequence (k-induction), three mutants refuted, 509 generic cells; not a claim against attack (C-0038, I-0020).

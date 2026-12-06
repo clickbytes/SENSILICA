@@ -32,6 +32,12 @@ The formal run found a real fault in the first draft: a SystemVerilog size cast 
 
 **What it does not cover.** The fault model is only "a bad request, a silent heartbeat, a restart", over one signal; there is no clock fault, no reset-during-operation analysis, no common-cause analysis, no physical hazard analysis (HAZARDS.md), no actuator model and no timing. Whether `SAFE_VALUE = 0` is a safe state depends on the application (SAFETY.md section 3). It is the RTL model that was checked, not a fabricated or synthesised device. C-0008 stays open: no claim is recorded, and an iteration with a pre-registered fault model is needed to record one.
 
+## The appraisal core (Q-0023, C-0038)
+
+`rtl/appraisal_core.sv` is the interface of D-0008 as RTL: three bounded integer states, a pinned safety group and a non-safety group, three outputs per group from finite sets, a read-only fault input and no other output. `test/tb_appraisal_core.sv` replays shared vectors; `rtl/appraisal_core.sby` holds four properties (safety group at its finest setting, frame group at the finest setting while fault is high, outputs in their sets, states bounded), proved by k-induction for unconstrained inputs. `python -m unittest tests.test_appraisal_rtl` runs the equality check against `analysis/appraisal_core_ref.py`, the proof and three mutants that must be refuted (it needs iverilog, sby, yosys and z3 and skips without them).
+
+**What it does not cover.** No clock or reset fault, no timing, no weight-update array, no physical attacker (D-0006); 509 generic cells in Yosys, no library, no area, no power.
+
 ## Synthesis smoke test (stage 14 preview, not a result)
 
 `yosys -p "read_verilog -sv rtl/safety_supervisor.sv; synth -top safety_supervisor; stat"` reads and synthesises the supervisor (110 generic cells in Yosys 0.52). `delta_engine` with `M=8, N=16` also synthesises (about 12 000 generic cells, mostly the weight register array that an SRAM would replace). These are generic-cell counts: no library, no timing, no area, no power.
