@@ -80,6 +80,6 @@ None.
 
 ## Latest released changes
 
-**0.12.0 (2026-12-06)**
+**0.13.0 (2026-12-06)**
 
-- [neutral] Specify the appraisal core's interface (D-0008) with a bounded reference and property tests (C-0028, I-0012, level L0); record provisional toolchain choices (D-0009) and a draft threat model (docs/THREAT_MODEL.md).
+- [against] Cross-validation over every labelled Hoi! gripper window: on force and torque the cap of three of six updates is within 3 points and one or two are not, and no operator saves bytes; the DIGIT open-versus-close task is near chance at 16 by 16 grayscale, which qualifies the accuracy part of C-0026 and C-0027 (C-0029, C-0030, I-0013).
