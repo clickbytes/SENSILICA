@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.21.0 (2026-12-06)
+
 - [neutral] The appraisal core started at the coarsest setting after reset; D-0010 (superseding D-0008) starts it at the finest, the RTL proves this for every input and still equals the reference started the same way (C-0039, I-0021).
 
 ## 0.20.0 (2026-12-06)
