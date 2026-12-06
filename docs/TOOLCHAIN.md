@@ -17,13 +17,13 @@ Stage numbers are those of [ROADMAP.md](ROADMAP.md). Fidelity levels L0 to L6 ar
 | Stages | Fidelity | Purpose | Tools | Status |
 | --- | --- | --- | --- | --- |
 | 1 to 3 | L0 | records, hypothesis, cost models on paper | `python3`, `python`, `git`, `pandoc` | installed |
-| 4 to 6 | L1 | workloads, baselines, cost model, executed functional simulation | `numpy`, `scipy`, `matplotlib`, `pandas`, `torch`, `onnx`, `uv`, `pytest`, `ruff` | installed except `torch` and `onnx` (planned; `torch` is large and not needed before Q-0012 is answered) |
+| 4 to 6 | L1 | workloads, baselines, cost model, executed functional simulation | `numpy`, `scipy`, `matplotlib`, `pandas`, `torch`, `onnx`, `uv`, `pytest`, `ruff` | installed (`torch` is the CPU build; GPU work is for a separate machine) |
 | 7 to 11 | L1 to L2 | compute-family comparison, search, calibrated cycle model | the above, plus a cycle-level simulator and a dataflow and memory cost model (candidates in [COMPETITION.md](COMPETITION.md): Timeloop/Accelergy, MAESTRO, ZigZag, gem5) | option, none chosen |
 | 12 | L1 | bit-exact fixed-point C reference | `gcc`, `make`, `cmake` | installed |
 | 13 | L3 | RTL simulation, differential check against the C reference, fault injection | `verilator`, `iverilog`, `cocotb`, `gtkwave` | installed |
-| 14 to 15 | L3 | logic synthesis, matched timing and area, gate-level activity, formal checks of the supervisor | `yosys`, `sby`, `docker` | `yosys`, `docker` installed; `sby` planned (no Debian package; to be built from a pinned release after review) |
+| 14 to 15 | L3 | logic synthesis, matched timing and area, gate-level activity, formal checks of the supervisor | `yosys`, `sby`, `docker` | installed (`sby` built from the release tag v0.71 into `~/.local`, solver z3) |
 | 16 | L4 | transistor-level PDK and PVT characterisation | `ngspice`, and a PDK | `ngspice` installed; PDK is an option |
-| 17 | L4 | physical flow, STA, DRC, LVS, power and area | `openroad` (or LibreLane around it), `klayout`, `magic`, `netgen` | `klayout`, `netgen` installed; `openroad` (container) and `magic` (source) planned |
+| 17 | L4 | physical flow, STA, DRC, LVS, power and area | `openroad` (or LibreLane around it), `klayout`, `magic`, `netgen` | installed (`magic` built from tag 8.3.710 into `~/.local`; OpenROAD from a container image pinned by digest) |
 | 18 | L5 | safe FPGA bench | `nextpnr-ice40`, `nextpnr-ecp5` (open flow) or a vendor tool | the open tools are installed; the choice is an option; board waits for [T-0007](../tasks/T-0007.md) |
 | 19 to 20 | L5 | sensor integration, safety review, finalist selection | bench instruments, to be listed with T-0007 | not chosen |
 | 21 to 22 | L6 | authorised tape-out, silicon measurement | foundry or shuttle flow | not chosen; needs independent design review |
@@ -41,9 +41,9 @@ Facts, not requirements. Observed on 2026-12-06 with `python tools/doctor.py` an
 | C and build | gcc 14.2, GNU Make 4.4, CMake 3.31 |
 | Python packages | numpy 2.2.4, scipy 1.15.3, matplotlib 3.10.1 (system); pandas 3.1.2, cocotb 2.1.0, ruff 0.17.6, uv 0.13.13 (`.venv`) |
 | Containers | Docker 26.1 |
-| GPU | none visible: `nvidia-smi` is absent. [RESEARCH.md](RESEARCH.md) assumes an RTX 3070 Ti with 8 GB; that is a desktop specification to be verified on the machine that does the training, not a fact of this one |
+| GPU | none, and none needed here. GPU training is for a separate machine the author will provide; its specification is recorded when it is first used. [RESEARCH.md](RESEARCH.md) mentions an RTX 3070 Ti as a desktop specification, not as a fact about this machine |
 
-Installed on 2026-12-06 from Debian apt (see Pins). Still absent on that date: `torch`, `onnx`, `sby`, `magic`, `openroad`.
+Installed on 2026-12-06 (see Pins). Nothing in the doctor's list is absent. No PDK is installed: that waits for T-0009.
 
 ## Packaging: native or container (option, T-0009)
 
@@ -79,5 +79,9 @@ The open EDA tools above are under open licences, but PDKs and vendor tools have
 | cocotb | 2.1.0 (`.venv`) | none yet |
 | pandas, ruff, uv | 3.1.2, 0.17.6, 0.13.13 (`.venv`) | none yet |
 | numpy, scipy, matplotlib | 2.2.4, 1.15.3, 3.10.1 (system) | I-0002 (`analysis/i0002_delta_bench.py`) |
+| torch, onnx | 2.15.0+cpu, 1.23.2 (`.venv`) | none yet |
+| sby | v0.71, built from the git tag into `~/.local`, with z3 4.x from apt | none yet |
+| magic | 8.3.710, built from the git tag into `~/.local` | none yet |
+| openroad | `openroad/orfs@sha256:3f81fd68d5041cdd5d61b70b7f2ced9f48952f2b33d0061f8e6cc56c769f6090`, OpenROAD 26Q4-2853-g93e80ffb10 | none yet |
 
 A row is a pin only for what produces a result: those "none yet" are installed versions, to be quoted in the iteration that first uses them. The Python packages are not yet locked (`uv lock` once `pyproject.toml` lists dependencies).

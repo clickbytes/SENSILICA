@@ -53,6 +53,9 @@ TOOLS = [
 ]
 
 
+LOCAL_BIN = os.path.join(os.path.expanduser("~"), ".local", "bin")   # tools built without root (sby, magic)
+OPENROAD_IMAGE = "openroad/orfs@sha256:3f81fd68d5041cdd5d61b70b7f2ced9f48952f2b33d0061f8e6cc56c769f6090"
+OPENROAD_BIN = "/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad"
 VENV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".venv", "bin")
 
 
@@ -73,7 +76,16 @@ def probe(tool):
             if r.returncode == 0:
                 row["present"], row["version"] = True, (r.stdout.strip() + " (.venv)").strip()
         return row
-    found = shutil.which(how[0]) or shutil.which(how[0], path=VENV)
+    found = shutil.which(how[0]) or shutil.which(how[0], path=VENV) or shutil.which(how[0], path=LOCAL_BIN)
+    if found is None and how[0] == "openroad" and shutil.which("docker"):    # pinned container image (D-0005)
+        try:
+            r = subprocess.run(["docker", "run", "--rm", "--entrypoint", "", OPENROAD_IMAGE, OPENROAD_BIN, "-version"],
+                               capture_output=True, text=True, timeout=120, stdin=subprocess.DEVNULL)
+            if r.returncode == 0:
+                row["present"], row["version"] = True, r.stdout.strip().splitlines()[0][:50] + " (container)"
+        except Exception:
+            pass
+        return row
     if found is None:
         return row
     how = [found] + list(how[1:])
