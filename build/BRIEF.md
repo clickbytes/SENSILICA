@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 28: 1 assumed, 19 computed, 7 open, 1 refuted |
-| Questions | 12 open or proposed, of 17 |
+| Claims | 30: 1 assumed, 21 computed, 7 open, 1 refuted |
+| Questions | 11 open or proposed, of 17 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 13: 1 running, 12 closed |
+| Iterations | 13: 13 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 7 against, 4 for, 9 neutral |
+| Changes, by the way each cut | 8 against, 4 for, 9 neutral |
 
 ## What has been overturned
 
@@ -49,6 +49,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0026](../claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.416 of the bytes at an…
 - [C-0027](../claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MACs (0.33 to 0.51 in b…
 - [C-0028](../claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3, threshold 1 or 2,…
+- [C-0029](../claims/C-0029.md) · computation, computed · On the six-channel force and torque stream, 322 open or close windows in 17 locations, the dense int4 reference classified 0.898 of the windows. The caps of one and two of six updates per step lost 3.1 to 4.0 points (upper ends 5.4 to 7.5) and were not within…
+- [C-0030](../claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of error against accur…
 
 ## Open questions
 
@@ -65,11 +67,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0017](../questions/Q-0017.md) | With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? | proposed | data | It closes with a table of the same operators as I-0010 and I-0011 on pooled out-of-fold predictions, with intervals narrow enough to separate the operators at 3 points, and a statement of which are within tolerance and… |
 
 ## Iterations under way
 
-- [I-0013](../iterations/I-0013.md) · running · With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? · on Q-0017
+None.
 
 ## What waits for a decision or for someone outside
 
