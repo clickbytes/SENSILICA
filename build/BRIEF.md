@@ -67,9 +67,7 @@ None.
 
 ## Latest released changes
 
-**0.2.0 (2026-12-06)**
+**0.3.0 (2026-12-06)**
 
-- [for] On synthetic streams, delta operators cut counted MACs by large factors against dense (C-0009, C-0011); a level L1 count, not energy (I-0002).
-- [against] The worst-case step of delta operators equals dense (C-0010), and quantised dense moves as few bytes as exact delta on two of three streams (C-0012); the gain of C-0002 is narrower than it looked (I-0002).
-- [neutral] Name the toolchain by roadmap stage, require pins before results, and add `tools/doctor.py` (D-0005).
-- [neutral] Make protection of people a gate that does not weaken with complexity, and open the internal-state core question (D-0006, Q-0011).
+- [for] On four synthetic streams, int4 delta with a cap on updates per step beats dense int4 in counted MACs and bytes under a stated worst-step bound (C-0013, I-0003); level L1, not energy.
+- [against] The test that said so is recall only, and the output error of the capped operator is several times larger than the uncapped one's (C-0015); three of the four predictions of I-0003 failed in part.
