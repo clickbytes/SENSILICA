@@ -21,3 +21,6 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0013](../claims/C-0013.md) | Capped int4 delta cuts counted MACs 8 to 35 times and bytes 1.8 to 3.2 times against dense int4 on four synthetic streams, under a stated worst-step bound | computation | computed | unknown | not compared |
 | [C-0014](../claims/C-0014.md) | Uncapped int4 delta has no worst-case gain and does not beat dense int4 where change is dense or events are short | computation | computed | unknown | not compared |
 | [C-0015](../claims/C-0015.md) | Recall alone hides a several-fold larger output error of the capped delta operator on synthetic streams | computation | computed | unknown | not compared |
+| [C-0016](../claims/C-0016.md) | No delta operator keeps its mean output error under 0.05 of the event response on synthetic streams, with or without a cap | computation | computed | unknown | not compared |
+| [C-0017](../claims/C-0017.md) | The output error floor of thresholded delta at threshold 2 is set by the threshold, not by the cap | computation | computed | unknown | not compared |
+| [C-0018](../claims/C-0018.md) | A cap on updates per step raises the output error of delta on a stream where nearly every input changes | computation | computed | unknown | not compared |

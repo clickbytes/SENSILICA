@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [against] Under a bound of 0.05 of the event response on the mean output error, no delta operator of the I-0003 family is eligible on any synthetic stream, capped or not; the floor comes from the threshold (C-0016, C-0017, I-0004). The gain of C-0013 stands under its own rules and is not accompanied by that accuracy.
+
 ## 0.3.0 (2026-12-06)
 
 - [for] On four synthetic streams, int4 delta with a cap on updates per step beats dense int4 in counted MACs and bytes under a stated worst-step bound (C-0013, I-0003); level L1, not energy.
