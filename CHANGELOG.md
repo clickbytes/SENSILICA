@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.22.0 (2026-12-06)
+
 - [neutral] Threat model decided for attacker classes A0 and A1 (D-0011, T-0010 done); the appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement is a checked property; A2 to A4 are named as not covered (C-0040, I-0022).
 
 ## 0.21.0 (2026-12-06)

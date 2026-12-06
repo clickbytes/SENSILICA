@@ -89,6 +89,6 @@ None.
 
 ## Latest released changes
 
-**0.21.0 (2026-12-06)**
+**0.22.0 (2026-12-06)**
 
-- [neutral] The appraisal core started at the coarsest setting after reset; D-0010 (superseding D-0008) starts it at the finest, the RTL proves this for every input and still equals the reference started the same way (C-0039, I-0021).
+- [neutral] Threat model decided for attacker classes A0 and A1 (D-0011, T-0010 done); the appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement is a checked property; A2 to A4 are named as not covered (C-0040, I-0022).
