@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.20.0 (2026-12-06)
+
 - [for] The appraisal core as RTL equals its Python reference on 20,000 vectors, keeps the safety group at its finest setting and the frame group at its finest cap during a fault for every fault sequence (k-induction), three mutants refuted, 509 generic cells; not a claim against attack (C-0038, I-0020).
 
 ## 0.19.0 (2026-12-06)

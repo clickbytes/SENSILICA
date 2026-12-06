@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.20.0**, in progress, draft: this is not a release. The last released version is 0.19.0, on 2026-12-06.
+**Version 0.20.0**, released 2026-12-06.
 
 ## What is happening now
 
@@ -88,13 +88,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.20.0 | 2026-12-06 | [I-0020](iterations/I-0020.md) | Q-0023 Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included? | C-0038 recorded as computed. | no | for | [v0.20.0](https://github.com/clickbytes/SENSILICA/tree/v0.20.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.20.0) |
 | 0.19.0 | 2026-12-06 | [I-0019](iterations/I-0019.md) | Q-0022 On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? | C-0037 recorded as computed. | no | for | [v0.19.0](https://github.com/clickbytes/SENSILICA/tree/v0.19.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.19.0) |
 | 0.18.0 | 2026-12-06 | [I-0018](iterations/I-0018.md) | Q-0021 Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? | C-0036 recorded as computed. | no | against | [v0.18.0](https://github.com/clickbytes/SENSILICA/tree/v0.18.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.18.0) |
 | 0.17.0 | 2026-12-06 | [I-0017](iterations/I-0017.md) | Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | C-0035 recorded as computed. | no | against | [v0.17.0](https://github.com/clickbytes/SENSILICA/tree/v0.17.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.17.0) |
 | 0.16.0 | 2026-12-06 | [I-0016](iterations/I-0016.md) | Q-0020 With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? | C-0033 and C-0034 recorded as computed. | no | for | [v0.16.0](https://github.com/clickbytes/SENSILICA/tree/v0.16.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.16.0) |
-| 0.15.0 | 2026-12-06 | [I-0015](iterations/I-0015.md) | Q-0019 Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? | C-0032 recorded as computed. | no | against | [v0.15.0](https://github.com/clickbytes/SENSILICA/tree/v0.15.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.15.0) |
 
-The 5 newest of 19. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 20. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
