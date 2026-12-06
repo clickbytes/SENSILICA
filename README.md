@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.10.0**, released 2026-12-06.
+**Version 0.11.0**, in progress, draft: this is not a release. The last released version is 0.10.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0015](questions/Q-0015.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
   - Decision: C-0024 and C-0025 recorded as computed.
   - Direction of its changes: against
+- Under way: [I-0011](iterations/I-0011.md) What output error does open-versus-close recognition on real DIGIT tactile images tolerate from a delta operator? · running · on the branch `version/0.11`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.11`
+  - To be worked on the branch `version/0.12`
 
 ## What has been overturned
 
