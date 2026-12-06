@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Make protection of people a gate that does not weaken with complexity, and open the internal-state core question (D-0006, Q-0011).
+
 ## 0.1.0 (2026-12-06)
 
 - [neutral] Adopt the architecture-neutral hypothesis and research programme (D-0002).

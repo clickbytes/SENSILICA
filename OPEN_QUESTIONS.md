@@ -58,6 +58,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope.
 
+## Q-0011 · Does a bounded internal-state and appraisal core lower task cost without raising risk to people?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0011.md)
+
+**What would close it.** First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting cost, latency, missed transients and every case where the core changed a safety-relevant decision. It closes negatively if cost is not lower, or if the core can be made to suppress a required safety observation or to hold the supervisor's response beyond its deadline in any fault-injected run. It closes positively only if neither happens and the protective layer's verification is unchanged in size.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002

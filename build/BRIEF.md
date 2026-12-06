@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 8: 1 assumed, 7 open |
-| Questions | 9 open or proposed, of 10 |
-| Decisions | 4 in force, 0 superseded |
-| Iterations | 1: 1 closed |
+| Questions | 10 open or proposed, of 11 |
+| Decisions | 5 in force, 0 superseded |
+| Iterations | 2: 1 running, 1 closed |
 | Sources | 16: 1 abstract, 5 extract, 10 not read |
-| Open tasks | 6, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 3 neutral |
+| Open tasks | 7, of which 2 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 4 neutral |
 
 ## What has been overturned
 
@@ -44,14 +44,16 @@ Nothing yet.
 | [Q-0008](../questions/Q-0008.md) | Which integer arithmetic and memory architecture are sufficient? | open | data | Bit-exact reference vectors and bounded worst-case resource use; verify RTL against C. |
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
+| [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · Do incremental operators help on bounded sensory workloads? · on Q-0002
 
 ## What waits for a decision or for someone outside
 
 - [T-0007](../tasks/T-0007.md) · work · needs laboratory · Prepare physical sensor integration
+- [T-0010](../tasks/T-0010.md) · decide · needs data · Threat model of the ASIC against tampering, side channels and supply chain
 
 ## Latest released changes
 

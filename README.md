@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, released 2026-12-06.
+**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0001](questions/Q-0001.md) What is the initial falsifiable hypothesis?
   - Decision: D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity.
   - Direction of its changes: neutral
-- Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
+- Under way: [I-0002](iterations/I-0002.md) Do incremental operators help on bounded sensory workloads? · running · on the branch `version/0.2`
+- Recommended next: [Q-0003](questions/Q-0003.md) What is the minimum useful sensory interface?
   - Needs: data
-  - To be worked on the branch `version/0.2`
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 
@@ -52,7 +53,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions

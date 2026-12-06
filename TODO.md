@@ -6,7 +6,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Needs a decision
 
-Nothing.
+- [T-0010](tasks/T-0010.md) · Threat model of the ASIC against tampering, side channels and supply chain · needs data · raised in 0.1.0
 
 ## Work the project can do unaided
 

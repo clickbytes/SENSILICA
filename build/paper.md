@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -22,6 +22,7 @@ The formulation is in [HYPOTHESIS.md](../HYPOTHESIS.md). The design space and pr
 | [D-0002](../decisions/D-0002.md) | Adopt architecture-neutral sensory hardware co-design | 2026-12-06 |
 | [D-0003](../decisions/D-0003.md) | Life protection is a non-tradeable design constraint | 2026-12-06 |
 | [D-0004](../decisions/D-0004.md) | Separate evidence fidelity and preserve negative results | 2026-12-06 |
+| [D-0006](../decisions/D-0006.md) | Human protection is a criterion that does not weaken with complexity | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
@@ -53,3 +54,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0008](../questions/Q-0008.md) | Which integer arithmetic and memory architecture are sufficient? | open | data | Bit-exact reference vectors and bounded worst-case resource use; verify RTL against C. |
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
+| [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
