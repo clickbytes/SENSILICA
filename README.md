@@ -21,22 +21,21 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0004](iterations/I-0004.md) Which bound on output error makes a capped delta operator's eligibility meaningful?
-  - Question: [Q-0013](questions/Q-0013.md) Which bound on output error makes a capped delta operator's eligibility meaningful?
-  - Decision: C-0016 to C-0018 are recorded, all `computed` at level L1.
+- Last closed iteration: [I-0005](iterations/I-0005.md) Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain?
+  - Question: [Q-0014](questions/Q-0014.md) Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain?
+  - Decision: C-0019 to C-0021 are recorded, all `computed` at level L1, and C-0010 is `refuted` with the counterexample as evidence.
   - Direction of its changes: against
-- Under way: [I-0005](iterations/I-0005.md) Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? · running · on the branch `version/0.5`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.6`
 
 ## What has been overturned
 
-Nothing has been refuted yet.
+- [C-0010](claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
 
 ## What stands
 
-18 claims stand: 1 assumed, 10 computed, 7 open.
+20 claims stand: 1 assumed, 12 computed, 7 open.
 
 No claim is derived yet.
 
@@ -49,7 +48,6 @@ No claim is derived yet.
 - [C-0007](claims/C-0007.md) · conjecture, open · At least one bounded fixed-point configuration can meet the pre-registered quality and latency gates for audio, vision and touch.
 - [C-0008](claims/C-0008.md) · conjecture, open · For a bounded prototype, an independent actuation supervisor can reject unsafe requests and enter a defined safe state under the specified fault model.
 - [C-0009](claims/C-0009.md) · computation, computed · With threshold 2 least-significant bits and a full refresh every 64 steps, a thresholded delta operator executed 3.8 to 6.9 per cent of the dense MACs (14 to 27 times fewer) and moved 19 to 35 per cent of the dense bytes (3 to 5 times fewe…
-- [C-0010](claims/C-0010.md) · computation, computed · On the three synthetic streams of I-0002 the most expensive step of exact delta and of every thresholded delta (thresholds 2 to 16, refresh 64) executed exactly as many MACs as the dense operator (ratio 1.000), and exact delta moved up to…
 - [C-0011](claims/C-0011.md) · computation, computed · The counted MACs of exact delta (bit-identical to dense) were 0.2 to 7.6 per cent of dense without sensor noise (13 to 500 times fewer, audio 500, vision 85, touch 13) and 67 to 69 per cent of dense at 0.8 LSB of noise (1.5 times fewer), a…
 - [C-0012](claims/C-0012.md) · computation, computed · Dense with int4 weights (MACs unchanged) moved 54 to 58 per cent of the dense bytes on the audio, vision and touch streams of I-0002 at 0.4 LSB of noise; exact delta moved 57 per cent (audio), 50 per cent (vision) and 67 per cent (touch),…
 - [C-0013](claims/C-0013.md) · computation, computed · R2, int4 weights with threshold 2, at most n/8 accepted updates per step and a rotating forced block instead of a full recompute, executed 2.9 to 12.5 per cent of the MACs and moved 31 to 56 per cent of the bytes of dense int4 on audio, vi…
@@ -58,12 +56,15 @@ No claim is derived yet.
 - [C-0016](claims/C-0016.md) · computation, computed · Under the bound fixed in I-0004 (mean relative output error at most 0.05 and 99th percentile at most 0.25, both averaged over five seeds), none of the five delta operators (uncapped; caps n/16, n/8, n/4 at threshold 2; cap n/8 at threshold…
 - [C-0017](claims/C-0017.md) · computation, computed · On audio, vision and touch the mean relative output error of the delta operator at threshold 2 was 0.09 to 0.13 of the event response whether or not it was capped (uncapped 0.113, 0.089, 0.115; cap n/8 0.115, 0.090, 0.116), and at threshol…
 - [C-0018](claims/C-0018.md) · computation, computed · On the burst stream, where nearly every input changes at every step, the mean relative output error was 0.057 for the uncapped delta operator and 0.888, 0.601 and 0.329 of the event response for the caps n/16, n/8 and n/4, falling as the c…
+- [C-0019](claims/C-0019.md) · computation, computed · At threshold 1, with the forced rotating block and selection by magnitude, the cap n/2 left a mean relative output error of at most 0.003 of the event response on audio, vision and touch (the same MACs as exact delta, 0.36 to 0.39 of dense…
+- [C-0020](claims/C-0020.md) · computation, computed · At the cap n/8 and threshold 1, selecting pending changes by magnitude times (1 + age/16) gave a mean relative output error 1.38, 1.30 and 1.37 times that of selecting by magnitude alone on audio, vision and touch (0.131, 0.101 and 0.138 a…
+- [C-0021](claims/C-0021.md) · computation, computed · With the initialisation step 0 left out of the worst step, exact delta on int4 weights (threshold 1, no cap, no refresh) had a worst step of 0.60, 0.89 and 0.71 of a dense step in MACs on audio, vision and touch (mean of five seeds) and 1.…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>Q-0014 Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions
