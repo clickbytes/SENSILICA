@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.23.0 (2026-12-06)
+
 - [neutral] Utilisation of the appraisal core and the delta engine on iCE40 and ECP5 by Yosys counts: the core and an 8 by 16 engine fit; 32 by 64 fits none; 64 by 1024 did not synthesise; D-0012 supersedes D-0009 as a provisional refinement (C-0041, I-0023).
 
 ## 0.22.0 (2026-12-06)
