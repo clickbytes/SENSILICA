@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 21: 1 assumed, 12 computed, 7 open, 1 refuted |
+| Claims | 23: 1 assumed, 14 computed, 7 open, 1 refuted |
 | Questions | 13 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 6: 6 closed |
-| Sources | 24: 1 abstract, 9 extract, 4 secondary, 10 not read |
+| Iterations | 7: 7 closed |
+| Sources | 24: 1 abstract, 10 extract, 3 secondary, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 5 against, 2 for, 6 neutral |
+| Changes, by the way each cut | 6 against, 2 for, 7 neutral |
 
 ## What has been overturned
 
@@ -42,6 +42,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0019](../claims/C-0019.md) · computation, computed · At threshold 1, with the forced rotating block and selection by magnitude, the cap n/2 left a mean relative output error of at most 0.003 of the event response on audio, vision and touch (the same MACs as exact delta, 0.36 to 0.39 of dense int4's) with a wors…
 - [C-0020](../claims/C-0020.md) · computation, computed · At the cap n/8 and threshold 1, selecting pending changes by magnitude times (1 + age/16) gave a mean relative output error 1.38, 1.30 and 1.37 times that of selecting by magnitude alone on audio, vision and touch (0.131, 0.101 and 0.138 against 0.094, 0.077…
 - [C-0021](../claims/C-0021.md) · computation, computed · With the initialisation step 0 left out of the worst step, exact delta on int4 weights (threshold 1, no cap, no refresh) had a worst step of 0.60, 0.89 and 0.71 of a dense step in MACs on audio, vision and touch (mean of five seeds) and 1.00 on burst; its tot…
+- [C-0022](../claims/C-0022.md) · computation, computed · On quantised log-mel frames of real speech, exact delta (threshold 1) was bit-identical to dense int4 on 3000 clips and executed 0.957 of its MACs and moved 1.257 of its bytes; thresholded delta with a refresh every 64 steps (threshold 2) executed 0.905 of th…
+- [C-0023](../claims/C-0023.md) · computation, computed · On the same task the six capped operators lost 2.1 to 17.1 percentage points of top-1 accuracy against dense int4 (upper end of the interval 3.2 to 19.0), none within the 1.0-point tolerance: cap 4 of 64 at threshold 2 lost 17.1 points at a mean relative outp…
 
 ## Open questions
 
@@ -73,6 +75,7 @@ None.
 
 ## Latest released changes
 
-**0.6.0 (2026-12-06)**
+**0.7.0 (2026-12-06)**
 
-- [neutral] Audit the licences of eight candidate datasets: VisTouch is eligible, three are provisional, four are not; adopt the rule that a dataset is used only with a licence read from a primary page (D-0007, I-0006).
+- [against] On real speech (Speech Commands v0.02) exact delta saves 4 per cent of the MACs and moves more bytes than dense; capped operators lose 2 to 17 accuracy points; error and accuracy drop rank together (C-0022, C-0023, I-0007).
+- [neutral] Read the licence of Speech Commands v0.02 from its own archive (CC BY 4.0, eligible); VisTouch is eligible by licence but its data sit on Baidu Netdisk (S-0017, S-0023, Q-0016).

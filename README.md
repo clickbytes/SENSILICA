@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.6.0**, released 2026-12-06.
+**Version 0.7.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0006](iterations/I-0006.md) Which candidate datasets may the project use, and on what terms?
-  - Question: [Q-0016](questions/Q-0016.md) Which candidate datasets may the project use, and on what terms?
-  - Decision: D-0007 adopts the rule that a dataset is used only with a licence read from a primary page.
-  - Direction of its changes: neutral
+- Last closed iteration: [I-0007](iterations/I-0007.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
+  - Question: [Q-0015](questions/Q-0015.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
+  - Decision: C-0022 and C-0023 are recorded as computed.
+  - Direction of its changes: against
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.7`
+  - To be worked on the branch `version/0.8`
 
 ## What has been overturned
 
@@ -35,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-20 claims stand: 1 assumed, 12 computed, 7 open.
+22 claims stand: 1 assumed, 14 computed, 7 open.
 
 No claim is derived yet.
 
@@ -59,6 +59,8 @@ No claim is derived yet.
 - [C-0019](claims/C-0019.md) · computation, computed · At threshold 1, with the forced rotating block and selection by magnitude, the cap n/2 left a mean relative output error of at most 0.003 of the event response on audio, vision and touch (the same MACs as exact delta, 0.36 to 0.39 of dense…
 - [C-0020](claims/C-0020.md) · computation, computed · At the cap n/8 and threshold 1, selecting pending changes by magnitude times (1 + age/16) gave a mean relative output error 1.38, 1.30 and 1.37 times that of selecting by magnitude alone on audio, vision and touch (0.131, 0.101 and 0.138 a…
 - [C-0021](claims/C-0021.md) · computation, computed · With the initialisation step 0 left out of the worst step, exact delta on int4 weights (threshold 1, no cap, no refresh) had a worst step of 0.60, 0.89 and 0.71 of a dense step in MACs on audio, vision and touch (mean of five seeds) and 1.…
+- [C-0022](claims/C-0022.md) · computation, computed · On quantised log-mel frames of real speech, exact delta (threshold 1) was bit-identical to dense int4 on 3000 clips and executed 0.957 of its MACs and moved 1.257 of its bytes; thresholded delta with a refresh every 64 steps (threshold 2)…
+- [C-0023](claims/C-0023.md) · computation, computed · On the same task the six capped operators lost 2.1 to 17.1 percentage points of top-1 accuracy against dense int4 (upper end of the interval 3.2 to 19.0), none within the 1.0-point tolerance: cap 4 of 64 at threshold 2 lost 17.1 points at…
 
 ## What is open, and who has to move it
 
@@ -71,13 +73,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0022 and C-0023 are recorded as computed. | no | against | [v0.7.0](https://github.com/clickbytes/SENSILICA/tree/v0.7.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 adopts the rule that a dataset is used only with a licence read from a primary page. | no | neutral | [v0.6.0](https://github.com/clickbytes/SENSILICA/tree/v0.6.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-06 | [I-0005](iterations/I-0005.md) | Q-0014 Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? | C-0019 to C-0021 are recorded, all `computed` at level L1, and C-0010 is `refuted` with the counterexample as evidence. | no | against | [v0.5.0](https://github.com/clickbytes/SENSILICA/tree/v0.5.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-06 | [I-0004](iterations/I-0004.md) | Q-0013 Which bound on output error makes a capped delta operator's eligibility meaningful? | C-0016 to C-0018 are recorded, all `computed` at level L1. | no | against | [v0.4.0](https://github.com/clickbytes/SENSILICA/tree/v0.4.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-06 | [I-0003](iterations/I-0003.md) | Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | C-0013 to C-0015 are recorded, all `computed` at level L1. | no | neutral | [v0.3.0](https://github.com/clickbytes/SENSILICA/tree/v0.3.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.3.0) |
-| 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 
-The 5 newest of 6. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 7. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

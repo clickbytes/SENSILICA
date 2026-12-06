@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -53,6 +53,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0019](../claims/C-0019.md) | At threshold 1 a cap of half the inputs makes capped delta exact but allows half a dense step; a quarter leaves 1.05 to 1.3 times the error bound | computation | computed | unknown | not compared |
 | [C-0020](../claims/C-0020.md) | Selecting the oldest pending changes first raises the output error of capped delta by 30 to 40 per cent against selecting the largest | computation | computed | unknown | not compared |
 | [C-0021](../claims/C-0021.md) | With the initialisation step left out, exact delta has a worst step of 60 to 90 per cent of a dense step on audio, vision and touch | computation | computed | unknown | not compared |
+| [C-0022](../claims/C-0022.md) | On real speech exact and thresholded delta save little and do not reduce bytes; no delta operator wins | computation | computed | unknown | not compared |
+| [C-0023](../claims/C-0023.md) | On real speech the accuracy drop follows the output error and the tolerable error lies between 0.001 and 0.023 of the output range | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
