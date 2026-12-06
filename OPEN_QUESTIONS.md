@@ -64,6 +64,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the run, and report worst case, mean, recall and missed events. It closes negatively if the combined operator is within 10 per cent of quantised dense on counted bytes and MACs under the worst-case bound, and positively otherwise, on synthetic streams; real data decides whether it stands (T-0011).
 
+## Q-0024 · Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0024.md)
+
+**What would close it.** It closes when the property 'in the cycle after a reset the non-safety group is at the finest cap and refresh' has been checked on the current RTL and, if it fails, on a revised one together with the earlier checks.
+
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002
