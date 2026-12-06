@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.8.0 | 2026-12-06 | [I-0008](iterations/I-0008.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 applied unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/SENSILICA/tree/v0.8.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0022 and C-0023 are recorded as computed. | no | against | [v0.7.0](https://github.com/clickbytes/SENSILICA/tree/v0.7.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 adopts the rule that a dataset is used only with a licence read from a primary page. | no | neutral | [v0.6.0](https://github.com/clickbytes/SENSILICA/tree/v0.6.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-06 | [I-0005](iterations/I-0005.md) | Q-0014 Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? | C-0019 to C-0021 are recorded, all `computed` at level L1, and C-0010 is `refuted` with the counterexample as evidence. | no | against | [v0.5.0](https://github.com/clickbytes/SENSILICA/tree/v0.5.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.5.0) |
@@ -14,4 +15,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0001 What is the initial falsifiable hypothesis? | D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity. | yes | neutral | [v0.1.0](https://github.com/clickbytes/SENSILICA/tree/v0.1.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.1.0) |
 
-In progress: version 0.8.0, on the branch `version/0.8`; not released.
+No version is in progress.

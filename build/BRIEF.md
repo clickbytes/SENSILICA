@@ -74,7 +74,6 @@ None.
 
 ## Latest released changes
 
-**0.7.0 (2026-12-06)**
+**0.8.0 (2026-12-06)**
 
-- [against] On real speech (Speech Commands v0.02) exact delta saves 4 per cent of the MACs and moves more bytes than dense; capped operators lose 2 to 17 accuracy points; error and accuracy drop rank together (C-0022, C-0023, I-0007).
-- [neutral] Read the licence of Speech Commands v0.02 from its own archive (CC BY 4.0, eligible); VisTouch is eligible by licence but its data sit on Baidu Netdisk (S-0017, S-0023, Q-0016).
+- [neutral] Read the licences of the last four candidates (MLPerf Tiny, ObjectFolder Real, Hoi!, AV-HuBERT); Hoi! is eligible by licence (CC BY 4.0); Q-0016 answered (I-0008).
