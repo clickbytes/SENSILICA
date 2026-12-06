@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0006](iterations/I-0006.md) Which candidate datasets may the project use, and on what terms?
-  - Question: [Q-0016](questions/Q-0016.md) Which candidate datasets may the project use, and on what terms?
-  - Decision: D-0007 adopts the rule that a dataset is used only with a licence read from a primary page.
-  - Direction of its changes: neutral
-- Under way: [I-0007](iterations/I-0007.md) What output error does a downstream task on real recorded data tolerate from a delta operator? · running · on the branch `version/0.7`
+- Last closed iteration: [I-0007](iterations/I-0007.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
+  - Question: [Q-0015](questions/Q-0015.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
+  - Decision: C-0022 and C-0023 are recorded as computed.
+  - Direction of its changes: against
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.8`

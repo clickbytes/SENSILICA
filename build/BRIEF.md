@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 23: 1 assumed, 14 computed, 7 open, 1 refuted |
 | Questions | 13 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 7: 1 running, 6 closed |
+| Iterations | 7: 7 closed |
 | Sources | 24: 1 abstract, 10 extract, 3 secondary, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 6 against, 2 for, 7 neutral |
@@ -65,7 +65,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0007](../iterations/I-0007.md) · running · What output error does a downstream task on real recorded data tolerate from a delta operator? · on Q-0015
+None.
 
 ## What waits for a decision or for someone outside
 
