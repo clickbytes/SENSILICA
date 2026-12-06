@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.23.0**, released 2026-12-06.
+**Version 0.24.0**, in progress, draft: this is not a release. The last released version is 0.23.0, on 2026-12-06.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0026](questions/Q-0026.md) Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both?
   - Decision: C-0041 recorded as computed.
   - Direction of its changes: neutral
-- Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
+- Under way: [I-0024](iterations/I-0024.md) Which of C-0009, C-0011 and C-0012 hold on the real recordings, and the inputs fixed by checksum · running · on the branch `version/0.24`
+- Recommended next: [Q-0003](questions/Q-0003.md) What is the minimum useful sensory interface?
   - Needs: data
-  - To be worked on the branch `version/0.24`
+  - To be worked on the branch `version/0.25`
 
 ## What has been overturned
 
