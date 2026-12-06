@@ -28,6 +28,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | C-0028 | `analysis/appraisal_core_ref.py` | random inputs, seed 12, and the corners of each input range | `python -m unittest tests.test_appraisal_core` | the interface stays in its sets and the safety group is never lowered; three mutants are caught (L0, a specification) |
 | C-0029, C-0030 (C-0026, C-0027) | `analysis/i0013_cv.py` | Hoi! gripper windows (S-0025, outside the repository), five-fold leave-locations-out, weights seed 7, torch seed 0 | `python analysis/i0013_cv.py --data DIR` writes `analysis/results/i0013_summary.csv`; `python -m unittest tests.test_i0013` | touch tolerance resolved on 322 windows; the DIGIT task is near chance |
 | C-0031 | `analysis/i0014_digit_frontends.py` | Hoi! DIGIT frames (S-0025, outside the repository), five-fold leave-locations-out, weights seed 7, torch seed 0 | `python analysis/i0014_digit_frontends.py --data DIR` writes `analysis/results/i0014_summary.csv`; `python -m unittest tests.test_i0014` | no random int4 front end of the three reaches 0.65 on open versus close |
+| C-0032 | `analysis/i0015_trained.py` | Hoi! DIGIT frames (S-0025, outside the repository), five-fold leave-locations-out, torch seed 0 | `python analysis/i0015_trained.py --data DIR` writes `analysis/results/i0015_summary.csv`; `python -m unittest tests.test_i0015` | a trained int4 linear operator reaches 0.610, below 0.65 |
 
 Prior conversation results remain unverified until their executable artifacts and inputs are available.
 

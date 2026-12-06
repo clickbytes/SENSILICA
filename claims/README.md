@@ -37,3 +37,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0029](../claims/C-0029.md) | On all 322 labelled Hoi! windows the force and torque task resolves the tolerance: the cap of three of six is within 3 points and caps of one and two are not | computation | computed | unknown | not compared |
 | [C-0030](../claims/C-0030.md) | The DIGIT open-versus-close task is not above chance at 16 by 16 grayscale, so its accuracy-based tolerances and wins say nothing | computation | computed | unknown | not compared |
 | [C-0031](../claims/C-0031.md) | Random int4 projections of DIGIT frames do not reach 0.65 on open versus close at 32 by 32 left, 16 by 16 both or 32 by 32 both | computation | computed | unknown | not compared |
+| [C-0032](../claims/C-0032.md) | A trained then int4-quantised linear operator on 32 by 32 DIGIT frames does not reach 0.65 on open versus close | computation | computed | unknown | not compared |
