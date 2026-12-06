@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.15.0**, released 2026-12-06.
+**Version 0.16.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0015](iterations/I-0015.md) Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it?
-  - Question: [Q-0019](questions/Q-0019.md) Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it?
-  - Decision: C-0032 recorded as computed.
-  - Direction of its changes: against
+- Last closed iteration: [I-0016](iterations/I-0016.md) With delta on the first layer of a small trained network on DIGIT frames, is there a working reference and which operators win?
+  - Question: [Q-0020](questions/Q-0020.md) With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted?
+  - Decision: C-0033 and C-0034 recorded as computed.
+  - Direction of its changes: for
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.16`
+  - To be worked on the branch `version/0.17`
 
 ## What has been overturned
 
@@ -35,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-31 claims stand: 1 assumed, 23 computed, 7 open.
+33 claims stand: 1 assumed, 25 computed, 7 open.
 
 No claim is derived yet.
 
@@ -70,6 +70,8 @@ No claim is derived yet.
 - [C-0030](claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of…
 - [C-0031](claims/C-0031.md) · computation, computed · On the 323 open or close windows of the Hoi!
 - [C-0032](claims/C-0032.md) · computation, computed · On the 323 open or close windows of the Hoi!
+- [C-0033](claims/C-0033.md) · computation, computed · The trained, quantised two-layer network classified 0.653 of the 323 windows (chance 0.5: 5.5 standard errors above it; the bar 0.65 was cleared narrowly).
+- [C-0034](claims/C-0034.md) · computation, computed · On the same network the five capped operators (threshold 2 with caps n/16, n/8, n/4 of 1024; threshold 1 with n/8 and n/4) executed 0.08 to 0.28 of the network's MACs and moved 0.24 to 0.42 of its bytes, lost 2.8 to 4.0 points of accuracy…
 
 ## What is open, and who has to move it
 
@@ -82,13 +84,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.16.0 | 2026-12-06 | [I-0016](iterations/I-0016.md) | Q-0020 With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? | C-0033 and C-0034 recorded as computed. | no | for | [v0.16.0](https://github.com/clickbytes/SENSILICA/tree/v0.16.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.16.0) |
 | 0.15.0 | 2026-12-06 | [I-0015](iterations/I-0015.md) | Q-0019 Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? | C-0032 recorded as computed. | no | against | [v0.15.0](https://github.com/clickbytes/SENSILICA/tree/v0.15.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.15.0) |
 | 0.14.0 | 2026-12-06 | [I-0014](iterations/I-0014.md) | Q-0018 Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? | C-0031 recorded as computed. | no | against | [v0.14.0](https://github.com/clickbytes/SENSILICA/tree/v0.14.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.14.0) |
 | 0.13.0 | 2026-12-06 | [I-0013](iterations/I-0013.md) | Q-0017 With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? | C-0029 and C-0030 recorded as computed. | no | against | [v0.13.0](https://github.com/clickbytes/SENSILICA/tree/v0.13.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.13.0) |
 | 0.12.0 | 2026-12-06 | [I-0012](iterations/I-0012.md) | Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | C-0028 recorded as computed at L0. | no | neutral | [v0.12.0](https://github.com/clickbytes/SENSILICA/tree/v0.12.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.12.0) |
-| 0.11.0 | 2026-12-06 | [I-0011](iterations/I-0011.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0026 and C-0027 recorded as computed. | no | for | [v0.11.0](https://github.com/clickbytes/SENSILICA/tree/v0.11.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.11.0) |
 
-The 5 newest of 15. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 16. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

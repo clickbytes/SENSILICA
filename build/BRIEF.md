@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.15.0** · a research programme, not peer reviewed
+**Version 0.16.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 32: 1 assumed, 23 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 19 |
+| Claims | 34: 1 assumed, 25 computed, 7 open, 1 refuted |
+| Questions | 11 open or proposed, of 20 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 15: 15 closed |
+| Iterations | 16: 16 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 10 against, 4 for, 9 neutral |
+| Changes, by the way each cut | 10 against, 5 for, 9 neutral |
 
 ## What has been overturned
 
@@ -53,6 +53,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0030](../claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of error against accur…
 - [C-0031](../claims/C-0031.md) · computation, computed · On the 323 open or close windows of the Hoi! gripper (17 locations, leave-locations-out five-fold cross-validation), a fixed random int4 linear operator of 32 outputs on integer grayscale DIGIT frames, with the mean, maximum and minimum of the output change o…
 - [C-0032](../claims/C-0032.md) · computation, computed · On the 323 open or close windows of the Hoi! gripper (17 locations, leave-locations-out five-fold cross-validation), a 32 x 1024 linear operator on the left DIGIT frame (32 x 32 grayscale) trained in each fold on the training windows (end-to-end with a 96 to…
+- [C-0033](../claims/C-0033.md) · computation, computed · The trained, quantised two-layer network classified 0.653 of the 323 windows (chance 0.5: 5.5 standard errors above it; the bar 0.65 was cleared narrowly). Delta on its first layer: exact delta (bit-exact) executed 0.48 of the dense network's MACs and moved 0…
+- [C-0034](../claims/C-0034.md) · computation, computed · On the same network the five capped operators (threshold 2 with caps n/16, n/8, n/4 of 1024; threshold 1 with n/8 and n/4) executed 0.08 to 0.28 of the network's MACs and moved 0.24 to 0.42 of its bytes, lost 2.8 to 4.0 points of accuracy (upper ends of the i…
 
 ## Open questions
 
@@ -82,6 +84,6 @@ None.
 
 ## Latest released changes
 
-**0.15.0 (2026-12-06)**
+**0.16.0 (2026-12-06)**
 
-- [against] A trained, int4-quantised linear operator on 32 by 32 DIGIT frames reaches a dense accuracy of 0.610 on open versus close, below the 0.65 bar and no better than a random one (C-0032, I-0015).
+- [for] A trained int4 and int8 two-layer network on DIGIT frames reaches a dense accuracy of 0.653; delta on its first layer executes 0.48 (exact) and 0.19 (thresholded) of the network's MACs with a full worst step and wins; no capped operator is within 3 points (C-0033, C-0034, I-0016).

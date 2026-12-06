@@ -80,3 +80,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0017](questions/Q-0017.md) · With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? · answered by I-0013
 - [Q-0018](questions/Q-0018.md) · Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? · answered by I-0014
 - [Q-0019](questions/Q-0019.md) · Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? · answered by I-0015
+- [Q-0020](questions/Q-0020.md) · With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? · answered by I-0016
