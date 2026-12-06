@@ -77,3 +77,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0014](questions/Q-0014.md) · Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? · answered by I-0005
 - [Q-0015](questions/Q-0015.md) · What output error does a downstream task on real recorded data tolerate from a delta operator? · answered by I-0007, I-0010, I-0011
 - [Q-0016](questions/Q-0016.md) · Which candidate datasets may the project use, and on what terms? · answered by I-0006, I-0008
+- [Q-0017](questions/Q-0017.md) · With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? · answered by I-0013

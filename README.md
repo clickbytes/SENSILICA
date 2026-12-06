@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.12.0**, released 2026-12-06.
+**Version 0.13.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0012](iterations/I-0012.md) Can the internal-state and appraisal core be specified so that its outputs are bounded and cannot reduce a required safety observation?
-  - Question: [Q-0011](questions/Q-0011.md) Does a bounded internal-state and appraisal core lower task cost without raising risk to people?
-  - Decision: C-0028 recorded as computed at L0.
-  - Direction of its changes: neutral
+- Last closed iteration: [I-0013](iterations/I-0013.md) With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images?
+  - Question: [Q-0017](questions/Q-0017.md) With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images?
+  - Decision: C-0029 and C-0030 recorded as computed.
+  - Direction of its changes: against
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.13`
+  - To be worked on the branch `version/0.14`
 
 ## What has been overturned
 
@@ -35,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-27 claims stand: 1 assumed, 19 computed, 7 open.
+29 claims stand: 1 assumed, 21 computed, 7 open.
 
 No claim is derived yet.
 
@@ -66,6 +66,8 @@ No claim is derived yet.
 - [C-0026](claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.41…
 - [C-0027](claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MAC…
 - [C-0028](claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3…
+- [C-0029](claims/C-0029.md) · computation, computed · On the six-channel force and torque stream, 322 open or close windows in 17 locations, the dense int4 reference classified 0.898 of the windows.
+- [C-0030](claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of…
 
 ## What is open, and who has to move it
 
@@ -78,13 +80,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.13.0 | 2026-12-06 | [I-0013](iterations/I-0013.md) | Q-0017 With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? | C-0029 and C-0030 recorded as computed. | no | against | [v0.13.0](https://github.com/clickbytes/SENSILICA/tree/v0.13.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.13.0) |
 | 0.12.0 | 2026-12-06 | [I-0012](iterations/I-0012.md) | Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | C-0028 recorded as computed at L0. | no | neutral | [v0.12.0](https://github.com/clickbytes/SENSILICA/tree/v0.12.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.12.0) |
 | 0.11.0 | 2026-12-06 | [I-0011](iterations/I-0011.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0026 and C-0027 recorded as computed. | no | for | [v0.11.0](https://github.com/clickbytes/SENSILICA/tree/v0.11.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-06 | [I-0010](iterations/I-0010.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0024 and C-0025 recorded as computed. | no | against | [v0.10.0](https://github.com/clickbytes/SENSILICA/tree/v0.10.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.10.0) |
 | 0.9.0 | 2026-12-06 | [I-0009](iterations/I-0009.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | Q-0015 touch part is feasible on the force signal. | no | for | [v0.9.0](https://github.com/clickbytes/SENSILICA/tree/v0.9.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.9.0) |
-| 0.8.0 | 2026-12-06 | [I-0008](iterations/I-0008.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 applied unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/SENSILICA/tree/v0.8.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.8.0) |
 
-The 5 newest of 12. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 13. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

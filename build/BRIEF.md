@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.12.0** · a research programme, not peer reviewed
+**Version 0.13.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 28: 1 assumed, 19 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 16 |
+| Claims | 30: 1 assumed, 21 computed, 7 open, 1 refuted |
+| Questions | 11 open or proposed, of 17 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 12: 12 closed |
+| Iterations | 13: 13 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 7 against, 4 for, 9 neutral |
+| Changes, by the way each cut | 8 against, 4 for, 9 neutral |
 
 ## What has been overturned
 
@@ -49,6 +49,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0026](../claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.416 of the bytes at an…
 - [C-0027](../claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MACs (0.33 to 0.51 in b…
 - [C-0028](../claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3, threshold 1 or 2,…
+- [C-0029](../claims/C-0029.md) · computation, computed · On the six-channel force and torque stream, 322 open or close windows in 17 locations, the dense int4 reference classified 0.898 of the windows. The caps of one and two of six updates per step lost 3.1 to 4.0 points (upper ends 5.4 to 7.5) and were not within…
+- [C-0030](../claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of error against accur…
 
 ## Open questions
 
@@ -78,6 +80,6 @@ None.
 
 ## Latest released changes
 
-**0.12.0 (2026-12-06)**
+**0.13.0 (2026-12-06)**
 
-- [neutral] Specify the appraisal core's interface (D-0008) with a bounded reference and property tests (C-0028, I-0012, level L0); record provisional toolchain choices (D-0009) and a draft threat model (docs/THREAT_MODEL.md).
+- [against] Cross-validation over every labelled Hoi! gripper window: on force and torque the cap of three of six updates is within 3 points and one or two are not, and no operator saves bytes; the DIGIT open-versus-close task is near chance at 16 by 16 grayscale, which qualifies the accuracy part of C-0026 and C-0027 (C-0029, C-0030, I-0013).
