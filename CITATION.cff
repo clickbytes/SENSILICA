@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "SENSILICA"
+message: "This is an unpublished research programme that has not been peer reviewed. Cite the version you read, by tag."
+type: software
+abstract: >-
+  Open research into manufacturable sensory computing architectures through
+  hardware-software co-design, from algorithms to transistors.
+authors:
+  - name: "clickbytes"
+repository-code: "https://github.com/clickbytes/SENSILICA"
+license: CC-BY-4.0
+version: "0.1.0"
+date-released: "2026-12-06"
