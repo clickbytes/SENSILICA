@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.7.0** · a research programme, not peer reviewed
+**Version 0.8.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 23: 1 assumed, 14 computed, 7 open, 1 refuted |
-| Questions | 13 open or proposed, of 16 |
+| Questions | 12 open or proposed, of 16 |
 | Decisions | 7 in force, 0 superseded |
-| Iterations | 7: 7 closed |
-| Sources | 24: 1 abstract, 10 extract, 3 secondary, 10 not read |
+| Iterations | 8: 8 closed |
+| Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 6 against, 2 for, 7 neutral |
+| Changes, by the way each cut | 6 against, 2 for, 8 neutral |
 
 ## What has been overturned
 
@@ -61,7 +61,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
 | [Q-0015](../questions/Q-0015.md) | What output error does a downstream task on real recorded data tolerate from a delta operator? | proposed | data | Choose a downstream task per modality with a graded metric (for example keyword error rate, a detection score, a force regression error), run it on dense int4 and on the delta operators of I-0003 to I-0005 on real held-… |
-| [Q-0016](../questions/Q-0016.md) | Which candidate datasets may the project use, and on what terms? | proposed | data | For each candidate, a source record that quotes the licence from a primary page (reading level extract or better) and says what was not read. It closes when every candidate listed has such a record or is marked not read… |
 
 ## Iterations under way
 
@@ -75,7 +74,6 @@ None.
 
 ## Latest released changes
 
-**0.7.0 (2026-12-06)**
+**0.8.0 (2026-12-06)**
 
-- [against] On real speech (Speech Commands v0.02) exact delta saves 4 per cent of the MACs and moves more bytes than dense; capped operators lose 2 to 17 accuracy points; error and accuracy drop rank together (C-0022, C-0023, I-0007).
-- [neutral] Read the licence of Speech Commands v0.02 from its own archive (CC BY 4.0, eligible); VisTouch is eligible by licence but its data sit on Baidu Netdisk (S-0017, S-0023, Q-0016).
+- [neutral] Read the licences of the last four candidates (MLPerf Tiny, ObjectFolder Real, Hoi!, AV-HuBERT); Hoi! is eligible by licence (CC BY 4.0); Q-0016 answered (I-0008).

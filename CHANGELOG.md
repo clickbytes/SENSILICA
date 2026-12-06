@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.8.0 (2026-12-06)
+
+- [neutral] Read the licences of the last four candidates (MLPerf Tiny, ObjectFolder Real, Hoi!, AV-HuBERT); Hoi! is eligible by licence (CC BY 4.0); Q-0016 answered (I-0008).
+
 ## 0.7.0 (2026-12-06)
 
 - [against] On real speech (Speech Commands v0.02) exact delta saves 4 per cent of the MACs and moves more bytes than dense; capped operators lose 2 to 17 accuracy points; error and accuracy drop rank together (C-0022, C-0023, I-0007).
