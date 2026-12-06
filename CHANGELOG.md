@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Name the toolchain by roadmap stage, require pins before results, and add `tools/doctor.py` (D-0005).
+
 - [neutral] Make protection of people a gate that does not weaken with complexity, and open the internal-state core question (D-0006, Q-0011).
 
 ## 0.1.0 (2026-12-06)

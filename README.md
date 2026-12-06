@@ -53,7 +53,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0008 Install and pin the EDA and simulation toolchain<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions
@@ -71,6 +71,7 @@ No claim is derived yet.
 | [`docs/COMPETITION.md`](docs/COMPETITION.md) | competition and prior-art research queue |
 | [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md) | experimental protocol and evidence fidelity |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | gated path to silicon |
+| [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) | tools by roadmap stage: installed, planned, not yet chosen; what to pin |
 | [`docs/HAZARDS.md`](docs/HAZARDS.md) | preliminary hazard register |
 | [`HYPOTHESIS.md`](HYPOTHESIS.md) | the current formulation |
 | [`build/BRIEF.md`](build/BRIEF.md) | the whole state on one page, leading with what was overturned. Start here to review or to resume |
@@ -91,7 +92,7 @@ python build.py --check     # before a commit
 python build.py --test      # before a version
 ```
 
-Nothing needs installing: the framework runs on the Python standard library. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
+Nothing needs installing to read, record or validate: the framework runs on the Python standard library and `git`. Simulation, synthesis and physical-design tools are needed only from the roadmap stage that uses them; `python tools/doctor.py` shows what this machine has and what each missing tool blocks, and [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) says what is planned. Where only `python3` exists, read `python` as `python3`. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
 ## Citing and licence
 

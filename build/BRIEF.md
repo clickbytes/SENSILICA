@@ -10,11 +10,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- |
 | Claims | 8: 1 assumed, 7 open |
 | Questions | 10 open or proposed, of 11 |
-| Decisions | 5 in force, 0 superseded |
+| Decisions | 6 in force, 0 superseded |
 | Iterations | 2: 1 running, 1 closed |
 | Sources | 16: 1 abstract, 5 extract, 10 not read |
-| Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 4 neutral |
+| Open tasks | 9, of which 3 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 5 neutral |
 
 ## What has been overturned
 
@@ -53,6 +53,7 @@ Nothing yet.
 ## What waits for a decision or for someone outside
 
 - [T-0007](../tasks/T-0007.md) · work · needs laboratory · Prepare physical sensor integration
+- [T-0009](../tasks/T-0009.md) · decide · needs data · Choose PDK, FPGA bench and tool packaging
 - [T-0010](../tasks/T-0010.md) · decide · needs data · Threat model of the ASIC against tampering, side channels and supply chain
 
 ## Latest released changes

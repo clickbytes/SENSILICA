@@ -22,6 +22,7 @@ The formulation is in [HYPOTHESIS.md](../HYPOTHESIS.md). The design space and pr
 | [D-0002](../decisions/D-0002.md) | Adopt architecture-neutral sensory hardware co-design | 2026-12-06 |
 | [D-0003](../decisions/D-0003.md) | Life protection is a non-tradeable design constraint | 2026-12-06 |
 | [D-0004](../decisions/D-0004.md) | Separate evidence fidelity and preserve negative results | 2026-12-06 |
+| [D-0005](../decisions/D-0005.md) | Pin the toolchain and defer the choice of PDK and FPGA | 2026-12-06 |
 | [D-0006](../decisions/D-0006.md) | Human protection is a criterion that does not weaken with complexity | 2026-12-06 |
 
 ## 2. Claims and their evidence

@@ -47,6 +47,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 | [`docs/COMPETITION.md`](docs/COMPETITION.md) | competition and prior-art research queue |
 | [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md) | experimental protocol and evidence fidelity |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | gated path to silicon |
+| [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) | tools by roadmap stage: installed, planned, not yet chosen; what to pin |
 | [`docs/HAZARDS.md`](docs/HAZARDS.md) | preliminary hazard register |
 | [`HYPOTHESIS.md`](HYPOTHESIS.md) | the current formulation |
 | [`build/BRIEF.md`](build/BRIEF.md) | the whole state on one page, leading with what was overturned. Start here to review or to resume |
@@ -67,7 +68,7 @@ python build.py --check     # before a commit
 python build.py --test      # before a version
 ```
 
-Nothing needs installing: the framework runs on the Python standard library. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
+Nothing needs installing to read, record or validate: the framework runs on the Python standard library and `git`. Simulation, synthesis and physical-design tools are needed only from the roadmap stage that uses them; `python tools/doctor.py` shows what this machine has and what each missing tool blocks, and [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) says what is planned. Where only `python3` exists, read `python` as `python3`. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
 ## Citing and licence
 
