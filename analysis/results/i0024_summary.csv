@@ -1,0 +1,4 @@
+task,exact_macs,exact_bytes,r1_macs,r1_bytes,dense_int4_bytes,claim_c9_r1_macs,claim_c9_r1_bytes,claim_c11_exact_macs_noisefree,claim_c11_exact_macs_noisy,claim_c12_exact_bytes,claim_c12_dense_int4_bytes
+audio,0.957284,1.25693,0.905152,1.20696,1,0.038-0.069,0.19-0.35,0.002-0.076,0.67-0.69,0.50-0.67,0.54-0.58
+touch,0.676294,1.46522,0.438273,1.30244,1,0.038-0.069,0.19-0.35,0.002-0.076,0.67-0.69,0.50-0.67,0.54-0.58
+vision_digit,0.371188,0.630253,0.155915,0.4107,1,0.038-0.069,0.19-0.35,0.002-0.076,0.67-0.69,0.50-0.67,0.54-0.58

@@ -15,7 +15,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0004](tasks/T-0004.md) · Audit prior art and licensing · needs data · raised in 0.1.0
 - [T-0005](tasks/T-0005.md) · Design and test safety supervisor · needs data · raised in 0.1.0
 - [T-0006](tasks/T-0006.md) · Establish bit-exact reference and RTL path · needs data · raised in 0.1.0
-- [T-0011](tasks/T-0011.md) · Repeat the I-0002 comparison on real recorded audio, image and touch data · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
@@ -27,4 +26,4 @@ Nothing.
 
 ## Closed
 
-3 done.
+4 done.

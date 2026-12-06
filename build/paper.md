@@ -76,6 +76,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0039](../claims/C-0039.md) | After a reset the appraisal core started at the coarsest setting; with the reset state of D-0010 it starts at the finest, and every earlier property still holds | computation | computed | unknown | not compared |
 | [C-0040](../claims/C-0040.md) | The appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement against attacker classes A0 and A1 is a checked property | computation | computed | unknown | not compared |
 | [C-0041](../claims/C-0041.md) | The appraisal core and a small delta engine fit the open-toolchain FPGAs; a delta engine of 32 by 64 fits none, and 64 by 1024 did not synthesise | computation | computed | unknown | not compared |
+| [C-0042](../claims/C-0042.md) | The real inputs of the Speech Commands and Hoi! analyses are fixed by SHA-256 in data/inputs.tsv | computation | computed | unknown | not compared |
+| [C-0043](../claims/C-0043.md) | On real recordings thresholded delta cuts MACs 6 times on DIGIT only, moves more bytes than dense int4 on audio and touch, and exact delta moves fewer bytes than dense int4 only on DIGIT | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
