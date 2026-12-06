@@ -41,3 +41,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0033](../claims/C-0033.md) | A trained two-layer network on DIGIT reaches 0.653; delta on its first layer wins only without a worst-step bound | computation | computed | unknown | not compared |
 | [C-0034](../claims/C-0034.md) | On the trained DIGIT network no capped delta operator is within 3 points, and the dense second layer pushes the cap n/4 over the worst-step bound | computation | computed | unknown | not compared |
 | [C-0035](../claims/C-0035.md) | The appraisal core lowers no cost at equal quality on the DIGIT network: it matches a static setting and is not within tolerance | computation | computed | unknown | not compared |
+| [C-0036](../claims/C-0036.md) | A core with a divisor chosen on training windows is within tolerance on the DIGIT network but costs more than the cheapest static setting | computation | computed | unknown | not compared |

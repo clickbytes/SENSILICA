@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [against] An appraisal core whose sensing divisor is chosen on training windows is within tolerance on the DIGIT network but executes 0.273 of the MACs against 0.176 for the cheapest static setting within tolerance; Q-0021 is answered negatively (C-0036, I-0018).
+
 ## 0.17.0 (2026-12-06)
 
 - [against] The appraisal core of D-0008 lowers no cost at equal quality on the DIGIT network: it executes 0.147 of the MACs at 0.622 accuracy, matching a static setting, and is not within the 3-point tolerance; Q-0011 is answered negatively on cost at L1 (C-0035, I-0017).

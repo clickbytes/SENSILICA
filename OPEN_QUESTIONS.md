@@ -64,12 +64,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the run, and report worst case, mean, recall and missed events. It closes negatively if the combined operator is within 10 per cent of quantised dense on counted bytes and MACs under the worst-case bound, and positively otherwise, on synthetic streams; real data decides whether it stands (T-0011).
 
-## Q-0021 · Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0021.md)
-
-**What would close it.** It closes when the tuned core's MACs and interval upper end are stated against the static grid of I-0017. Only the divisor is tuned; the sets, floors and the safety pin of D-0008 are untouched.
-
 ## Settled
 
 - [Q-0001](questions/Q-0001.md) · What is the initial falsifiable hypothesis? · answered by D-0002
@@ -82,3 +76,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0018](questions/Q-0018.md) · Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? · answered by I-0014
 - [Q-0019](questions/Q-0019.md) · Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? · answered by I-0015
 - [Q-0020](questions/Q-0020.md) · With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? · answered by I-0016
+- [Q-0021](questions/Q-0021.md) · Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? · answered by I-0018

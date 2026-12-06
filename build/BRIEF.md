@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 35: 1 assumed, 26 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 21 |
+| Claims | 36: 1 assumed, 27 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 21 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 18: 1 running, 17 closed |
+| Iterations | 18: 18 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 11 against, 5 for, 9 neutral |
+| Changes, by the way each cut | 12 against, 5 for, 9 neutral |
 
 ## What has been overturned
 
@@ -56,6 +56,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0033](../claims/C-0033.md) · computation, computed · The trained, quantised two-layer network classified 0.653 of the 323 windows (chance 0.5: 5.5 standard errors above it; the bar 0.65 was cleared narrowly). Delta on its first layer: exact delta (bit-exact) executed 0.48 of the dense network's MACs and moved 0…
 - [C-0034](../claims/C-0034.md) · computation, computed · On the same network the five capped operators (threshold 2 with caps n/16, n/8, n/4 of 1024; threshold 1 with n/8 and n/4) executed 0.08 to 0.28 of the network's MACs and moved 0.24 to 0.42 of its bytes, lost 2.8 to 4.0 points of accuracy (upper ends of the i…
 - [C-0035](../claims/C-0035.md) · computation, computed · On the DIGIT network of I-0016 (dense accuracy 0.653 on 323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008, choosing cap, threshold and refresh at every step, executed 0.147 of the dense network's MACs and moved 0.297 of i…
+- [C-0036](../claims/C-0036.md) · computation, computed · On the DIGIT network of I-0016 (323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008 with the divisor k of (U + N) chosen per fold on training windows only (k from 32, 64, 128, 256, 512; the cheapest with a mean error of at…
 
 ## Open questions
 
@@ -71,11 +72,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0021](../questions/Q-0021.md) | Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? | proposed | data | It closes when the tuned core's MACs and interval upper end are stated against the static grid of I-0017. Only the divisor is tuned; the sets, floors and the safety pin of D-0008 are untouched. |
 
 ## Iterations under way
 
-- [I-0018](../iterations/I-0018.md) · running · A core whose sensing divisor is chosen on training windows, on the DIGIT network · on Q-0021
+None.
 
 ## What waits for a decision or for someone outside
 

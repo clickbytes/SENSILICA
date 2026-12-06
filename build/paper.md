@@ -69,6 +69,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0033](../claims/C-0033.md) | A trained two-layer network on DIGIT reaches 0.653; delta on its first layer wins only without a worst-step bound | computation | computed | unknown | not compared |
 | [C-0034](../claims/C-0034.md) | On the trained DIGIT network no capped delta operator is within 3 points, and the dense second layer pushes the cap n/4 over the worst-step bound | computation | computed | unknown | not compared |
 | [C-0035](../claims/C-0035.md) | The appraisal core lowers no cost at equal quality on the DIGIT network: it matches a static setting and is not within tolerance | computation | computed | unknown | not compared |
+| [C-0036](../claims/C-0036.md) | A core with a divisor chosen on training windows is within tolerance on the DIGIT network but costs more than the cheapest static setting | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -86,4 +87,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0021](../questions/Q-0021.md) | Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? | proposed | data | It closes when the tuned core's MACs and interval upper end are stated against the static grid of I-0017. Only the divisor is tuned; the sets, floors and the safety pin of D-0008 are untouched. |

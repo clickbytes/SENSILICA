@@ -29,10 +29,10 @@ OUT = os.path.join(HERE, "results", "i0017_summary.csv")
 CAP_DIV = (8, 4, 2, 1)                 # cap index 0..3 -> n/8, n/4, n/2, n
 
 
-def run_clip_dyn(Q, W4, log=None):
+def run_clip_dyn(Q, W4, log=None, core=None):
     """Delta operator whose cap, threshold and refresh period are chosen at every step by the appraisal core."""
     m, n = W4.shape
-    core = R.AppraisalCore([R.Group("frame", floor=0)])
+    core = core or R.AppraisalCore([R.Group("frame", floor=0)])
     blk = math.ceil(n / C.REFRESH)
     Y = np.zeros((len(Q), m), dtype=np.int64)
     macs, byt = np.zeros(len(Q)), np.zeros(len(Q))
