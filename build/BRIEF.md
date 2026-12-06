@@ -2,23 +2,23 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 18: 1 assumed, 10 computed, 7 open |
-| Questions | 12 open or proposed, of 14 |
+| Claims | 21: 1 assumed, 12 computed, 7 open, 1 refuted |
+| Questions | 12 open or proposed, of 15 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 5 closed |
 | Sources | 16: 1 abstract, 5 extract, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 3 against, 2 for, 5 neutral |
+| Changes, by the way each cut | 5 against, 2 for, 5 neutral |
 
 ## What has been overturned
 
-Nothing yet.
+- [C-0010](../claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
 
 ## What stands
 
@@ -31,7 +31,6 @@ Nothing yet.
 - [C-0007](../claims/C-0007.md) · conjecture, open · At least one bounded fixed-point configuration can meet the pre-registered quality and latency gates for audio, vision and touch.
 - [C-0008](../claims/C-0008.md) · conjecture, open · For a bounded prototype, an independent actuation supervisor can reject unsafe requests and enter a defined safe state under the specified fault model.
 - [C-0009](../claims/C-0009.md) · computation, computed · With threshold 2 least-significant bits and a full refresh every 64 steps, a thresholded delta operator executed 3.8 to 6.9 per cent of the dense MACs (14 to 27 times fewer) and moved 19 to 35 per cent of the dense bytes (3 to 5 times fewer) on the audio, vis…
-- [C-0010](../claims/C-0010.md) · computation, computed · On the three synthetic streams of I-0002 the most expensive step of exact delta and of every thresholded delta (thresholds 2 to 16, refresh 64) executed exactly as many MACs as the dense operator (ratio 1.000), and exact delta moved up to 2.7 per cent more by…
 - [C-0011](../claims/C-0011.md) · computation, computed · The counted MACs of exact delta (bit-identical to dense) were 0.2 to 7.6 per cent of dense without sensor noise (13 to 500 times fewer, audio 500, vision 85, touch 13) and 67 to 69 per cent of dense at 0.8 LSB of noise (1.5 times fewer), and the fraction rose…
 - [C-0012](../claims/C-0012.md) · computation, computed · Dense with int4 weights (MACs unchanged) moved 54 to 58 per cent of the dense bytes on the audio, vision and touch streams of I-0002 at 0.4 LSB of noise; exact delta moved 57 per cent (audio), 50 per cent (vision) and 67 per cent (touch), so the quantised den…
 - [C-0013](../claims/C-0013.md) · computation, computed · R2, int4 weights with threshold 2, at most n/8 accepted updates per step and a rotating forced block instead of a full recompute, executed 2.9 to 12.5 per cent of the MACs and moved 31 to 56 per cent of the bytes of dense int4 on audio, vision, touch and burs…
@@ -40,6 +39,9 @@ Nothing yet.
 - [C-0016](../claims/C-0016.md) · computation, computed · Under the bound fixed in I-0004 (mean relative output error at most 0.05 and 99th percentile at most 0.25, both averaged over five seeds), none of the five delta operators (uncapped; caps n/16, n/8, n/4 at threshold 2; cap n/8 at threshold 1) met the bound on…
 - [C-0017](../claims/C-0017.md) · computation, computed · On audio, vision and touch the mean relative output error of the delta operator at threshold 2 was 0.09 to 0.13 of the event response whether or not it was capped (uncapped 0.113, 0.089, 0.115; cap n/8 0.115, 0.090, 0.116), and at threshold 1 with the cap n/8…
 - [C-0018](../claims/C-0018.md) · computation, computed · On the burst stream, where nearly every input changes at every step, the mean relative output error was 0.057 for the uncapped delta operator and 0.888, 0.601 and 0.329 of the event response for the caps n/16, n/8 and n/4, falling as the cap rises, and the ca…
+- [C-0019](../claims/C-0019.md) · computation, computed · At threshold 1, with the forced rotating block and selection by magnitude, the cap n/2 left a mean relative output error of at most 0.003 of the event response on audio, vision and touch (the same MACs as exact delta, 0.36 to 0.39 of dense int4's) with a wors…
+- [C-0020](../claims/C-0020.md) · computation, computed · At the cap n/8 and threshold 1, selecting pending changes by magnitude times (1 + age/16) gave a mean relative output error 1.38, 1.30 and 1.37 times that of selecting by magnitude alone on audio, vision and touch (0.131, 0.101 and 0.138 against 0.094, 0.077…
+- [C-0021](../claims/C-0021.md) · computation, computed · With the initialisation step 0 left out of the worst step, exact delta on int4 weights (threshold 1, no cap, no refresh) had a worst step of 0.60, 0.89 and 0.71 of a dense step in MACs on audio, vision and touch (mean of five seeds) and 1.00 on burst; its tot…
 
 ## Open questions
 
@@ -56,7 +58,7 @@ Nothing yet.
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0014](../questions/Q-0014.md) | Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? | proposed | data | Pre-register the rules and the error bound again (the bound of I-0004 stays, unless a decision moves it before the result), add the new operators to the same streams and seeds, count their extra cost (state, comparisons… |
+| [Q-0015](../questions/Q-0015.md) | What output error does a downstream task on real recorded data tolerate from a delta operator? | proposed | data | Choose a downstream task per modality with a graded metric (for example keyword error rate, a detection score, a force regression error), run it on dense int4 and on the delta operators of I-0003 to I-0005 on real held-… |
 
 ## Iterations under way
 
@@ -70,6 +72,7 @@ None.
 
 ## Latest released changes
 
-**0.4.0 (2026-12-06)**
+**0.5.0 (2026-12-06)**
 
-- [against] Under a bound of 0.05 of the event response on the mean output error, no delta operator of the I-0003 family is eligible on any synthetic stream, capped or not; the floor comes from the threshold (C-0016, C-0017, I-0004). The gain of C-0013 stands under its own rules and is not accompanied by that accuracy.
+- [against] The worst-case reading of I-0002 (C-0010) is refuted: it counted the initialisation step; exact delta's worst step is 0.6 to 0.9 of a dense step on audio, vision and touch (C-0021, I-0005).
+- [against] No capped delta operator meets the output error bound and the worst-step bound together on any stream: the cap n/4 leaves 1.05 to 1.3 times the bound; selecting by age raises the error (C-0019, C-0020).
