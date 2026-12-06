@@ -1,6 +1,6 @@
 [project]
 name = "sensilica"
-version = "0.2.0"
+version = "0.3.0"
 description = "A research compendium: hypothesis, records of claims and questions, and the code that checks them."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,3 +17,12 @@ dev = ["pytest>=8"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
+
+[tool.ruff]
+# Errors, not style: the framework (tools/, build.py, ...) predates this file and uses long lines and small lambdas.
+line-length = 130
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501", "E731", "E741"]

@@ -6,6 +6,11 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.3.0 (2026-12-06)
+
+- [for] On four synthetic streams, int4 delta with a cap on updates per step beats dense int4 in counted MACs and bytes under a stated worst-step bound (C-0013, I-0003); level L1, not energy.
+- [against] The test that said so is recall only, and the output error of the capped operator is several times larger than the uncapped one's (C-0015); three of the four predictions of I-0003 failed in part.
+
 ## 0.2.0 (2026-12-06)
 
 - [for] On synthetic streams, delta operators cut counted MACs by large factors against dense (C-0009, C-0011); a level L1 count, not energy (I-0002).
