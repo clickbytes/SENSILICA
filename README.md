@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.9.0**, in progress, draft: this is not a release. The last released version is 0.8.0, on 2026-12-06.
+**Version 0.9.0**, released 2026-12-06.
 
 ## What is happening now
 
@@ -73,13 +73,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.9.0 | 2026-12-06 | [I-0009](iterations/I-0009.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | Q-0015 touch part is feasible on the force signal. | no | for | [v0.9.0](https://github.com/clickbytes/SENSILICA/tree/v0.9.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.9.0) |
 | 0.8.0 | 2026-12-06 | [I-0008](iterations/I-0008.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 applied unchanged. | no | neutral | [v0.8.0](https://github.com/clickbytes/SENSILICA/tree/v0.8.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.8.0) |
 | 0.7.0 | 2026-12-06 | [I-0007](iterations/I-0007.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0022 and C-0023 are recorded as computed. | no | against | [v0.7.0](https://github.com/clickbytes/SENSILICA/tree/v0.7.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-06 | [I-0006](iterations/I-0006.md) | Q-0016 Which candidate datasets may the project use, and on what terms? | D-0007 adopts the rule that a dataset is used only with a licence read from a primary page. | no | neutral | [v0.6.0](https://github.com/clickbytes/SENSILICA/tree/v0.6.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-06 | [I-0005](iterations/I-0005.md) | Q-0014 Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain? | C-0019 to C-0021 are recorded, all `computed` at level L1, and C-0010 is `refuted` with the counterexample as evidence. | no | against | [v0.5.0](https://github.com/clickbytes/SENSILICA/tree/v0.5.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.5.0) |
-| 0.4.0 | 2026-12-06 | [I-0004](iterations/I-0004.md) | Q-0013 Which bound on output error makes a capped delta operator's eligibility meaningful? | C-0016 to C-0018 are recorded, all `computed` at level L1. | no | against | [v0.4.0](https://github.com/clickbytes/SENSILICA/tree/v0.4.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.4.0) |
 
-The 5 newest of 8. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 9. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
