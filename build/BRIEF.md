@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.13.0** · a research programme, not peer reviewed
+**Version 0.14.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 30: 1 assumed, 21 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 17 |
+| Claims | 31: 1 assumed, 22 computed, 7 open, 1 refuted |
+| Questions | 11 open or proposed, of 18 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 13: 13 closed |
+| Iterations | 14: 14 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 8 against, 4 for, 9 neutral |
+| Changes, by the way each cut | 9 against, 4 for, 9 neutral |
 
 ## What has been overturned
 
@@ -51,6 +51,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0028](../claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3, threshold 1 or 2,…
 - [C-0029](../claims/C-0029.md) · computation, computed · On the six-channel force and torque stream, 322 open or close windows in 17 locations, the dense int4 reference classified 0.898 of the windows. The caps of one and two of six updates per step lost 3.1 to 4.0 points (upper ends 5.4 to 7.5) and were not within…
 - [C-0030](../claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of error against accur…
+- [C-0031](../claims/C-0031.md) · computation, computed · On the 323 open or close windows of the Hoi! gripper (17 locations, leave-locations-out five-fold cross-validation), a fixed random int4 linear operator of 32 outputs on integer grayscale DIGIT frames, with the mean, maximum and minimum of the output change o…
 
 ## Open questions
 
@@ -80,6 +81,6 @@ None.
 
 ## Latest released changes
 
-**0.13.0 (2026-12-06)**
+**0.14.0 (2026-12-06)**
 
-- [against] Cross-validation over every labelled Hoi! gripper window: on force and torque the cap of three of six updates is within 3 points and one or two are not, and no operator saves bytes; the DIGIT open-versus-close task is near chance at 16 by 16 grayscale, which qualifies the accuracy part of C-0026 and C-0027 (C-0029, C-0030, I-0013).
+- [against] No random int4 projection of DIGIT frames reaches a dense accuracy of 0.65 on open versus close (best 0.619 of three front ends), so no delta operator was evaluated on tactile images; a trained encoder is the next question (C-0031, I-0014).

@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.13.0** · a research programme, not peer reviewed
+**Version 0.14.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -64,6 +64,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0028](../claims/C-0028.md) | The appraisal core's interface is bounded: 200,000 steps stay in the sets and the safety group is never lowered, and three mutants are caught | computation | computed | unknown | not compared |
 | [C-0029](../claims/C-0029.md) | On all 322 labelled Hoi! windows the force and torque task resolves the tolerance: the cap of three of six is within 3 points and caps of one and two are not | computation | computed | unknown | not compared |
 | [C-0030](../claims/C-0030.md) | The DIGIT open-versus-close task is not above chance at 16 by 16 grayscale, so its accuracy-based tolerances and wins say nothing | computation | computed | unknown | not compared |
+| [C-0031](../claims/C-0031.md) | Random int4 projections of DIGIT frames do not reach 0.65 on open versus close at 32 by 32 left, 16 by 16 both or 32 by 32 both | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
