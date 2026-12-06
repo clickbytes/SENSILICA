@@ -2,16 +2,16 @@
 
 # Brief
 
-**Version 0.15.0** · a research programme, not peer reviewed
+**Version 0.16.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 32: 1 assumed, 23 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 19 |
+| Questions | 12 open or proposed, of 20 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 15: 15 closed |
+| Iterations | 16: 1 running, 15 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 10 against, 4 for, 9 neutral |
@@ -69,10 +69,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
+| [Q-0020](../questions/Q-0020.md) | With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? | proposed | data | It closes when the network's dense cross-validated accuracy is stated against 0.65 and, only if it reaches it, the operators are evaluated with the rules of I-0013 on the whole network's counted cost. A second layer com… |
 
 ## Iterations under way
 
-None.
+- [I-0016](../iterations/I-0016.md) · running · With delta on the first layer of a small trained network on DIGIT frames, is there a working reference and which operators win? · on Q-0020
 
 ## What waits for a decision or for someone outside
 
