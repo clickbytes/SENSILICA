@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0002](iterations/I-0002.md) Do incremental operators help on bounded sensory workloads?
-  - Question: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
-  - Decision: C-0009 to C-0012 are recorded, all `computed` at level L1.
+- Last closed iteration: [I-0003](iterations/I-0003.md) Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?
+  - Question: [Q-0012](questions/Q-0012.md) Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?
+  - Decision: C-0013 to C-0015 are recorded, all `computed` at level L1.
   - Direction of its changes: neutral
-- Under way: [I-0003](iterations/I-0003.md) Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? · running · on the branch `version/0.3`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.4`
@@ -36,7 +35,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-12 claims stand: 1 assumed, 4 computed, 7 open.
+15 claims stand: 1 assumed, 7 computed, 7 open.
 
 No claim is derived yet.
 
@@ -52,12 +51,15 @@ No claim is derived yet.
 - [C-0010](claims/C-0010.md) · computation, computed · On the three synthetic streams of I-0002 the most expensive step of exact delta and of every thresholded delta (thresholds 2 to 16, refresh 64) executed exactly as many MACs as the dense operator (ratio 1.000), and exact delta moved up to…
 - [C-0011](claims/C-0011.md) · computation, computed · The counted MACs of exact delta (bit-identical to dense) were 0.2 to 7.6 per cent of dense without sensor noise (13 to 500 times fewer, audio 500, vision 85, touch 13) and 67 to 69 per cent of dense at 0.8 LSB of noise (1.5 times fewer), a…
 - [C-0012](claims/C-0012.md) · computation, computed · Dense with int4 weights (MACs unchanged) moved 54 to 58 per cent of the dense bytes on the audio, vision and touch streams of I-0002 at 0.4 LSB of noise; exact delta moved 57 per cent (audio), 50 per cent (vision) and 67 per cent (touch),…
+- [C-0013](claims/C-0013.md) · computation, computed · R2, int4 weights with threshold 2, at most n/8 accepted updates per step and a rotating forced block instead of a full recompute, executed 2.9 to 12.5 per cent of the MACs and moved 31 to 56 per cent of the bytes of dense int4 on audio, vi…
+- [C-0014](claims/C-0014.md) · computation, computed · Uncapped int4 delta (R1: threshold 2, full recompute every 64 steps) had a worst step costing exactly as many MACs as dense int4 on every stream, was not eligible on touch (recall 2.7 points below dense int4, 0.4 labelled events per stream…
+- [C-0015](claims/C-0015.md) · computation, computed · The largest output error of R2 against dense int4 (largest absolute difference of an output over steps, mean over five seeds) was 6862 on the burst stream against 629 for uncapped R1 (11 times), and on audio rose from 792 at the cap n/8 to…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>Q-0013 Which bound on output error makes a capped delta operator's eligibility meaningful?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions

@@ -18,3 +18,6 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0010](../claims/C-0010.md) | On three synthetic streams no delta operator lowers the worst-case step below the dense one | computation | computed | unknown | not compared |
 | [C-0011](../claims/C-0011.md) | Exact delta cuts counted MACs 13 to 500 times on noise-free synthetic streams but only 1.5 times at 0.8 LSB of sensor noise | computation | computed | unknown | not compared |
 | [C-0012](../claims/C-0012.md) | Dense with int4 weights moves as few bytes as exact delta on synthetic audio and touch streams | computation | computed | unknown | not compared |
+| [C-0013](../claims/C-0013.md) | Capped int4 delta cuts counted MACs 8 to 35 times and bytes 1.8 to 3.2 times against dense int4 on four synthetic streams, under a stated worst-step bound | computation | computed | unknown | not compared |
+| [C-0014](../claims/C-0014.md) | Uncapped int4 delta has no worst-case gain and does not beat dense int4 where change is dense or events are short | computation | computed | unknown | not compared |
+| [C-0015](../claims/C-0015.md) | Recall alone hides a several-fold larger output error of the capped delta operator on synthetic streams | computation | computed | unknown | not compared |
