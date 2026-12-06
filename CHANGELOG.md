@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.6.0 (2026-12-06)
+
 - [neutral] Audit the licences of eight candidate datasets: VisTouch is eligible, three are provisional, four are not; adopt the rule that a dataset is used only with a licence read from a primary page (D-0007, I-0006).
 
 ## 0.5.0 (2026-12-06)
