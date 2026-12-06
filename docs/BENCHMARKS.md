@@ -1,0 +1,13 @@
+# Experiment protocol — proposed, not run
+
+Pre-register workload envelope, input checksums, splits, seed, thresholds, comparison eligibility and failure conditions before observing results. Start with deterministic synthetic audio, grayscale image and touch/force streams with static regions, movement, noise, slow drift and short impulses. Then real data with speaker/object/session-held-out splits. Candidate datasets: Google Speech Commands, TIMIT, Common Phone, CLARIN-PL, VoxPopuli, MLPerf Tiny, ObjectFolder Real, Touch and Go, TVL, VisTouch, Hoi!, AV-HuBERT. Verify license, access, synchronization and labels; ObjectFolder modalities must not be assumed simultaneous.
+
+Compare optimized independent dense, quantized dense, exact delta, thresholded delta, event-native, shared dense and shared event; add prediction and active sensing as separate ablations. Compare CPU, GPU and modeled hardware on identical tasks, batch=1 for streaming, fixed warmup, equal accuracy and bounded memory. CPU/GPU wall-clock measurements are not ASIC power estimates.
+
+Initial proposed targets (not results): 5x reduction in executed MACs on suitable workloads, 10x selected data transfer reduction, <=2 percentage-point task metric degradation, real-time streaming and no unacceptable missed transients. Adjust only through a recorded pre-result decision. Separate per-modality quality (PER/WER/F1, detection error, force RMSE), false negative rates and calibration. Measure p50/p95/p99 and worst observed latency, deadline misses, throughput, actual arithmetic, memory reads/writes, external bytes, state/queue occupancy, overflow, initialization and full refresh. Report confidence intervals, hard cases and negative results. Safety metrics and risk constraints are not traded against performance.
+
+Evidence fidelity: L0 analytical estimate; L1 functional executed simulation; L2 calibrated cycle model; L3 RTL simulation/synthesis; L4 post-layout PPA estimate; L5 FPGA measurement; L6 fabricated silicon measurement. Report tool/process, clock, voltage, PVT, scope, uncertainty and whether memory, front end, I/O and regulators are included.
+
+Compare search strategies with the same evaluation budget; split development and held-out workloads. Validate constraints first. Evaluate cheap models, then smaller numbers of cycle models, RTL and layouts. Retain Pareto fronts (energy/task, area, latency, peak memory, bandwidth, production cost where estimable). Report sensitivity and uncertainty. Unknown cost does not become zero. Keep manifests and raw outputs, not only winners.
+
+See LIFE and hazard register. No physical actuation until independent safety requirements, review and bounded bench procedures exist. Simulate fault injection and incident regression first.

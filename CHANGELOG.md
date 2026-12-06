@@ -1,0 +1,13 @@
+# Changelog
+
+What changed in what a reader is given, by version. Every entry says which way it cut for the hypothesis: `[for]`, `[against]` or `[neutral]`. A reader is told to weigh the authors' judgement by that ratio, and `python research.py stat` counts it. An entry says what was overturned, not only what was added.
+
+Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. Whether the formulation in HYPOTHESIS.md changed is not in the number: a decision record says so, and [VERSIONS.md](VERSIONS.md) shows it. `1.0.0` is reserved for the first formulation with explicit assumptions, its core claims derived, and at least one falsifiable prediction that was not put in by hand. Tooling and rules take no number. A version is in progress until this file has a section for it.
+
+## Unreleased
+
+## 0.1.0 (2026-12-06)
+
+- [neutral] Adopt the architecture-neutral hypothesis and research programme (D-0002).
+- [neutral] Adopt LIFE, independent safety supervision and incident non-replication (D-0003).
+- [neutral] Establish fidelity levels, benchmark plan and research queue (D-0004).
