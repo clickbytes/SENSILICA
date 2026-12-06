@@ -43,6 +43,10 @@ jobs:
           echo "$answer"
           echo "answer=$answer" >> "$GITHUB_OUTPUT"
 
+      - name: What the analyses need (pyproject.toml); the framework itself needs nothing
+        if: startsWith(steps.decide.outputs.answer, 'release ')
+        run: python -m pip install "numpy>=2.0"
+
       - name: Validate, and compare the generated files with the sources
         if: startsWith(steps.decide.outputs.answer, 'release ')
         run: python build.py --check
