@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.15.0 (2026-12-06)
+
 - [against] A trained, int4-quantised linear operator on 32 by 32 DIGIT frames reaches a dense accuracy of 0.610 on open versus close, below the 0.65 bar and no better than a random one (C-0032, I-0015).
 
 ## 0.14.0 (2026-12-06)
