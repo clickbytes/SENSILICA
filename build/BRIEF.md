@@ -9,7 +9,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 35: 1 assumed, 26 computed, 7 open, 1 refuted |
-| Questions | 10 open or proposed, of 20 |
+| Questions | 11 open or proposed, of 21 |
 | Decisions | 9 in force, 0 superseded |
 | Iterations | 17: 17 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
@@ -71,6 +71,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
+| [Q-0021](../questions/Q-0021.md) | Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? | proposed | data | It closes when the tuned core's MACs and interval upper end are stated against the static grid of I-0017. Only the divisor is tuned; the sets, floors and the safety pin of D-0008 are untouched. |
 
 ## Iterations under way
 
