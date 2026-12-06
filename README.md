@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.14.0**, in progress, draft: this is not a release. The last released version is 0.13.0, on 2026-12-06.
+**Version 0.14.0**, released 2026-12-06.
 
 ## What is happening now
 
@@ -81,13 +81,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.14.0 | 2026-12-06 | [I-0014](iterations/I-0014.md) | Q-0018 Does a front end of the random int4 class exist for DIGIT whose dense reference is above chance, and which operators win on it? | C-0031 recorded as computed. | no | against | [v0.14.0](https://github.com/clickbytes/SENSILICA/tree/v0.14.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.14.0) |
 | 0.13.0 | 2026-12-06 | [I-0013](iterations/I-0013.md) | Q-0017 With every labelled Hoi! gripper window in cross-validation, which delta operators are within tolerance on touch and on tactile images? | C-0029 and C-0030 recorded as computed. | no | against | [v0.13.0](https://github.com/clickbytes/SENSILICA/tree/v0.13.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.13.0) |
 | 0.12.0 | 2026-12-06 | [I-0012](iterations/I-0012.md) | Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | C-0028 recorded as computed at L0. | no | neutral | [v0.12.0](https://github.com/clickbytes/SENSILICA/tree/v0.12.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.12.0) |
 | 0.11.0 | 2026-12-06 | [I-0011](iterations/I-0011.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0026 and C-0027 recorded as computed. | no | for | [v0.11.0](https://github.com/clickbytes/SENSILICA/tree/v0.11.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.11.0) |
 | 0.10.0 | 2026-12-06 | [I-0010](iterations/I-0010.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | C-0024 and C-0025 recorded as computed. | no | against | [v0.10.0](https://github.com/clickbytes/SENSILICA/tree/v0.10.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.10.0) |
-| 0.9.0 | 2026-12-06 | [I-0009](iterations/I-0009.md) | Q-0015 What output error does a downstream task on real recorded data tolerate from a delta operator? | Q-0015 touch part is feasible on the force signal. | no | for | [v0.9.0](https://github.com/clickbytes/SENSILICA/tree/v0.9.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.9.0) |
 
-The 5 newest of 13. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 14. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

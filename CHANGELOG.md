@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.14.0 (2026-12-06)
+
 - [against] No random int4 projection of DIGIT frames reaches a dense accuracy of 0.65 on open versus close (best 0.619 of three front ends), so no delta operator was evaluated on tactile images; a trained encoder is the next question (C-0031, I-0014).
 
 ## 0.13.0 (2026-12-06)
