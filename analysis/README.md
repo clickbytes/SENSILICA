@@ -34,6 +34,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | C-0036 | `analysis/i0018_tuned_core.py` | Hoi! DIGIT frames (S-0025, outside the repository), five-fold leave-locations-out, torch seed 0 | `python analysis/i0018_tuned_core.py --data DIR` writes `analysis/results/i0018_summary.csv`; `python -m unittest tests.test_i0018` | a core with a tuned divisor is within tolerance and dearer than the cheapest static setting |
 | C-0037 | `analysis/i0019_safety_floor.py` | Hoi! DIGIT frames (S-0025, outside the repository), faults injected with seed 0, core of D-0008 | `python analysis/i0019_safety_floor.py --data DIR` writes `analysis/results/i0019_summary.csv`; `python -m unittest tests.test_i0019` | the safety floor held in every step; the stimulus never asked for finer sensing |
 | C-0041 | `analysis/i0023_fpga_fit.py` | the RTL of `hardware/rtl` | `python analysis/i0023_fpga_fit.py` (yosys, about fifteen minutes) writes `analysis/results/i0023_summary.csv`; `python -m unittest tests.test_i0023` | utilisation of the core and the delta engine on iCE40 and ECP5 (counts only) |
+| C-0042, C-0043 | `analysis/i0024_inputs.py` | `data/inputs.tsv`; the saved tables of I-0007 and I-0013 | `python analysis/i0024_inputs.py --register --hoi DIR --speech ARCHIVE` / `--verify` / `--verdicts`; `python -m unittest tests.test_i0024` | the real inputs by SHA-256; the real-data verdict on C-0009, C-0011, C-0012 |
 
 Prior conversation results remain unverified until their executable artifacts and inputs are available.
 

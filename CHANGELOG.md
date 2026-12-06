@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.24.0 (2026-12-07)
+
+- [against] On real recordings the large cuts of C-0009 do not carry over: thresholded delta executes 0.91, 0.44 and 0.16 of the MACs on audio, touch and DIGIT and moves more bytes than dense int4 on audio and touch; the real inputs are fixed by SHA-256 in data/inputs.tsv; T-0011 done (C-0042, C-0043, I-0024).
+
 ## 0.23.0 (2026-12-06)
 
 - [neutral] Utilisation of the appraisal core and the delta engine on iCE40 and ECP5 by Yosys counts: the core and an 8 by 16 engine fit; 32 by 64 fits none; 64 by 1024 did not synthesise; D-0012 supersedes D-0009 as a provisional refinement (C-0041, I-0023).
