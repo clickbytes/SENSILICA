@@ -39,6 +39,10 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0006](../claims/C-0006.md) | Sensory contracts distinguish silence and faults | conjecture | open | unknown | not compared |
 | [C-0007](../claims/C-0007.md) | Fixed-point implementations can meet task quality | conjecture | open | unknown | not compared |
 | [C-0008](../claims/C-0008.md) | Physical safety must be evaluated separately | conjecture | open | unknown | not compared |
+| [C-0009](../claims/C-0009.md) | Thresholded delta cuts counted MACs 14 to 27 times and bytes 3 to 5 times on three synthetic sensory streams, and loses rare events on touch | computation | computed | unknown | not compared |
+| [C-0010](../claims/C-0010.md) | On three synthetic streams no delta operator lowers the worst-case step below the dense one | computation | computed | unknown | not compared |
+| [C-0011](../claims/C-0011.md) | Exact delta cuts counted MACs 13 to 500 times on noise-free synthetic streams but only 1.5 times at 0.8 LSB of sensor noise | computation | computed | unknown | not compared |
+| [C-0012](../claims/C-0012.md) | Dense with int4 weights moves as few bytes as exact delta on synthetic audio and touch streams | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -56,3 +60,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
+| [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |

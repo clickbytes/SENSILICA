@@ -14,3 +14,7 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0006](../claims/C-0006.md) | Sensory contracts distinguish silence and faults | conjecture | open | unknown | not compared |
 | [C-0007](../claims/C-0007.md) | Fixed-point implementations can meet task quality | conjecture | open | unknown | not compared |
 | [C-0008](../claims/C-0008.md) | Physical safety must be evaluated separately | conjecture | open | unknown | not compared |
+| [C-0009](../claims/C-0009.md) | Thresholded delta cuts counted MACs 14 to 27 times and bytes 3 to 5 times on three synthetic sensory streams, and loses rare events on touch | computation | computed | unknown | not compared |
+| [C-0010](../claims/C-0010.md) | On three synthetic streams no delta operator lowers the worst-case step below the dense one | computation | computed | unknown | not compared |
+| [C-0011](../claims/C-0011.md) | Exact delta cuts counted MACs 13 to 500 times on noise-free synthetic streams but only 1.5 times at 0.8 LSB of sensor noise | computation | computed | unknown | not compared |
+| [C-0012](../claims/C-0012.md) | Dense with int4 weights moves as few bytes as exact delta on synthetic audio and touch streams | computation | computed | unknown | not compared |

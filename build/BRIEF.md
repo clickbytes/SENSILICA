@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 8: 1 assumed, 7 open |
-| Questions | 10 open or proposed, of 11 |
+| Claims | 12: 1 assumed, 4 computed, 7 open |
+| Questions | 11 open or proposed, of 12 |
 | Decisions | 6 in force, 0 superseded |
-| Iterations | 2: 1 running, 1 closed |
+| Iterations | 2: 2 closed |
 | Sources | 16: 1 abstract, 5 extract, 10 not read |
-| Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 5 neutral |
+| Open tasks | 10, of which 3 wait for a decision or for someone outside |
+| Changes, by the way each cut | 1 against, 1 for, 5 neutral |
 
 ## What has been overturned
 
@@ -30,6 +30,10 @@ Nothing yet.
 - [C-0006](../claims/C-0006.md) · conjecture, open · Explicit timestamps, freshness, sequence counters, health and bounded heartbeat can improve detection of communication faults relative to event-only streams.
 - [C-0007](../claims/C-0007.md) · conjecture, open · At least one bounded fixed-point configuration can meet the pre-registered quality and latency gates for audio, vision and touch.
 - [C-0008](../claims/C-0008.md) · conjecture, open · For a bounded prototype, an independent actuation supervisor can reject unsafe requests and enter a defined safe state under the specified fault model.
+- [C-0009](../claims/C-0009.md) · computation, computed · With threshold 2 least-significant bits and a full refresh every 64 steps, a thresholded delta operator executed 3.8 to 6.9 per cent of the dense MACs (14 to 27 times fewer) and moved 19 to 35 per cent of the dense bytes (3 to 5 times fewer) on the audio, vis…
+- [C-0010](../claims/C-0010.md) · computation, computed · On the three synthetic streams of I-0002 the most expensive step of exact delta and of every thresholded delta (thresholds 2 to 16, refresh 64) executed exactly as many MACs as the dense operator (ratio 1.000), and exact delta moved up to 2.7 per cent more by…
+- [C-0011](../claims/C-0011.md) · computation, computed · The counted MACs of exact delta (bit-identical to dense) were 0.2 to 7.6 per cent of dense without sensor noise (13 to 500 times fewer, audio 500, vision 85, touch 13) and 67 to 69 per cent of dense at 0.8 LSB of noise (1.5 times fewer), and the fraction rose…
+- [C-0012](../claims/C-0012.md) · computation, computed · Dense with int4 weights (MACs unchanged) moved 54 to 58 per cent of the dense bytes on the audio, vision and touch streams of I-0002 at 0.4 LSB of noise; exact delta moved 57 per cent (audio), 50 per cent (vision) and 67 per cent (touch), so the quantised den…
 
 ## Open questions
 
@@ -45,10 +49,11 @@ Nothing yet.
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
+| [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
 
 ## Iterations under way
 
-- [I-0002](../iterations/I-0002.md) · running · Do incremental operators help on bounded sensory workloads? · on Q-0002
+None.
 
 ## What waits for a decision or for someone outside
 
