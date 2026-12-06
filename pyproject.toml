@@ -1,13 +1,14 @@
 [project]
 name = "sensilica"
-version = "0.1.0"
+version = "0.2.0"
 description = "A research compendium: hypothesis, records of claims and questions, and the code that checks them."
 readme = "README.md"
 requires-python = ">=3.10"
 # The framework itself (tools/, build.py, research.py, init.py) runs on the standard
-# library and needs nothing installed. Add here what the analyses need, and pin it:
-# `uv lock`, then `uv sync --locked`.
-dependencies = []
+# library and needs nothing installed. The analyses need what is listed here (analysis/i0002_delta_bench.py
+# and its test need numpy); pin it with `uv lock`, then `uv sync --locked`. The tools outside Python
+# (simulators, synthesis, physical design) are listed and pinned in docs/TOOLCHAIN.md, not here.
+dependencies = ["numpy>=2.0"]
 
 [dependency-groups]
 # pytest is optional: the tests are plain unittest and `python build.py --test` runs them without it.

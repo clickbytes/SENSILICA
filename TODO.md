@@ -6,7 +6,8 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Needs a decision
 
-Nothing.
+- [T-0009](tasks/T-0009.md) · Choose PDK, FPGA bench and tool packaging · needs data · raised in 0.1.0
+- [T-0010](tasks/T-0010.md) · Threat model of the ASIC against tampering, side channels and supply chain · needs data · raised in 0.1.0
 
 ## Work the project can do unaided
 
@@ -15,6 +16,7 @@ Nothing.
 - [T-0004](tasks/T-0004.md) · Audit prior art and licensing · needs data · raised in 0.1.0
 - [T-0005](tasks/T-0005.md) · Design and test safety supervisor · needs data · raised in 0.1.0
 - [T-0006](tasks/T-0006.md) · Establish bit-exact reference and RTL path · needs data · raised in 0.1.0
+- [T-0011](tasks/T-0011.md) · Repeat the I-0002 comparison on real recorded audio, image and touch data · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
@@ -26,4 +28,4 @@ Nothing.
 
 ## Closed
 
-1 done.
+2 done.

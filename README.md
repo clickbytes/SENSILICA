@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, released 2026-12-06.
+**Version 0.2.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0001](iterations/I-0001.md) Establish the architecture-neutral research foundation
-  - Question: [Q-0001](questions/Q-0001.md) What is the initial falsifiable hypothesis?
-  - Decision: D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity.
+- Last closed iteration: [I-0002](iterations/I-0002.md) Do incremental operators help on bounded sensory workloads?
+  - Question: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
+  - Decision: C-0009 to C-0012 are recorded, all `computed` at level L1.
   - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.2`
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 
@@ -35,7 +35,7 @@ Nothing has been refuted yet.
 
 ## What stands
 
-8 claims stand: 1 assumed, 7 open.
+12 claims stand: 1 assumed, 4 computed, 7 open.
 
 No claim is derived yet.
 
@@ -47,18 +47,23 @@ No claim is derived yet.
 - [C-0006](claims/C-0006.md) · conjecture, open · Explicit timestamps, freshness, sequence counters, health and bounded heartbeat can improve detection of communication faults relative to event-only streams.
 - [C-0007](claims/C-0007.md) · conjecture, open · At least one bounded fixed-point configuration can meet the pre-registered quality and latency gates for audio, vision and touch.
 - [C-0008](claims/C-0008.md) · conjecture, open · For a bounded prototype, an independent actuation supervisor can reject unsafe requests and enter a defined safe state under the specified fault model.
+- [C-0009](claims/C-0009.md) · computation, computed · With threshold 2 least-significant bits and a full refresh every 64 steps, a thresholded delta operator executed 3.8 to 6.9 per cent of the dense MACs (14 to 27 times fewer) and moved 19 to 35 per cent of the dense bytes (3 to 5 times fewe…
+- [C-0010](claims/C-0010.md) · computation, computed · On the three synthetic streams of I-0002 the most expensive step of exact delta and of every thresholded delta (thresholds 2 to 16, refresh 64) executed exactly as many MACs as the dense operator (ratio 1.000), and exact delta moved up to…
+- [C-0011](claims/C-0011.md) · computation, computed · The counted MACs of exact delta (bit-identical to dense) were 0.2 to 7.6 per cent of dense without sensor noise (13 to 500 times fewer, audio 500, vision 85, touch 13) and 67 to 69 per cent of dense at 0.8 LSB of noise (1.5 times fewer), a…
+- [C-0012](claims/C-0012.md) · computation, computed · Dense with int4 weights (MACs unchanged) moved 54 to 58 per cent of the dense bytes on the audio, vision and touch streams of I-0002 at 0.4 LSB of noise; exact delta moved 57 per cent (audio), 50 per cent (vision) and 67 per cent (touch),…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0001 What is the initial falsifiable hypothesis? | D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity. | yes | neutral | [v0.1.0](https://github.com/clickbytes/SENSILICA/tree/v0.1.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.1.0) |
 
 ## What to read
@@ -70,6 +75,7 @@ No claim is derived yet.
 | [`docs/COMPETITION.md`](docs/COMPETITION.md) | competition and prior-art research queue |
 | [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md) | experimental protocol and evidence fidelity |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | gated path to silicon |
+| [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) | tools by roadmap stage: installed, planned, not yet chosen; what to pin |
 | [`docs/HAZARDS.md`](docs/HAZARDS.md) | preliminary hazard register |
 | [`HYPOTHESIS.md`](HYPOTHESIS.md) | the current formulation |
 | [`build/BRIEF.md`](build/BRIEF.md) | the whole state on one page, leading with what was overturned. Start here to review or to resume |
@@ -90,7 +96,7 @@ python build.py --check     # before a commit
 python build.py --test      # before a version
 ```
 
-Nothing needs installing: the framework runs on the Python standard library. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
+Nothing needs installing to read, record or validate: the framework runs on the Python standard library and `git`. Simulation, synthesis and physical-design tools are needed only from the roadmap stage that uses them; `python tools/doctor.py` shows what this machine has and what each missing tool blocks, and [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) says what is planned. Where only `python3` exists, read `python` as `python3`. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
 ## Citing and licence
 
