@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.5.0** · a research programme, not peer reviewed
+**Version 0.6.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
 | Claims | 21: 1 assumed, 12 computed, 7 open, 1 refuted |
-| Questions | 12 open or proposed, of 15 |
-| Decisions | 6 in force, 0 superseded |
-| Iterations | 5: 5 closed |
-| Sources | 16: 1 abstract, 5 extract, 10 not read |
+| Questions | 13 open or proposed, of 16 |
+| Decisions | 7 in force, 0 superseded |
+| Iterations | 6: 6 closed |
+| Sources | 24: 1 abstract, 9 extract, 4 secondary, 10 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 5 against, 2 for, 5 neutral |
+| Changes, by the way each cut | 5 against, 2 for, 6 neutral |
 
 ## What has been overturned
 
@@ -59,6 +59,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
 | [Q-0015](../questions/Q-0015.md) | What output error does a downstream task on real recorded data tolerate from a delta operator? | proposed | data | Choose a downstream task per modality with a graded metric (for example keyword error rate, a detection score, a force regression error), run it on dense int4 and on the delta operators of I-0003 to I-0005 on real held-… |
+| [Q-0016](../questions/Q-0016.md) | Which candidate datasets may the project use, and on what terms? | proposed | data | For each candidate, a source record that quotes the licence from a primary page (reading level extract or better) and says what was not read. It closes when every candidate listed has such a record or is marked not read… |
 
 ## Iterations under way
 
@@ -72,7 +73,6 @@ None.
 
 ## Latest released changes
 
-**0.5.0 (2026-12-06)**
+**0.6.0 (2026-12-06)**
 
-- [against] The worst-case reading of I-0002 (C-0010) is refuted: it counted the initialisation step; exact delta's worst step is 0.6 to 0.9 of a dense step on audio, vision and touch (C-0021, I-0005).
-- [against] No capped delta operator meets the output error bound and the worst-step bound together on any stream: the cap n/4 leaves 1.05 to 1.3 times the bound; selecting by age raises the error (C-0019, C-0020).
+- [neutral] Audit the licences of eight candidate datasets: VisTouch is eligible, three are provisional, four are not; adopt the rule that a dataset is used only with a licence read from a primary page (D-0007, I-0006).

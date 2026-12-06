@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.6.0 (2026-12-06)
+
+- [neutral] Audit the licences of eight candidate datasets: VisTouch is eligible, three are provisional, four are not; adopt the rule that a dataset is used only with a licence read from a primary page (D-0007, I-0006).
+
 ## 0.5.0 (2026-12-06)
 
 - [against] The worst-case reading of I-0002 (C-0010) is refuted: it counted the initialisation step; exact delta's worst step is 0.6 to 0.9 of a dense step on audio, vision and touch (C-0021, I-0005).
