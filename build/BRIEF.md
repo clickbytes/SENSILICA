@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.21.0** · a research programme, not peer reviewed
+**Version 0.22.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 39: 1 assumed, 30 computed, 7 open, 1 refuted |
-| Questions | 10 open or proposed, of 24 |
-| Decisions | 9 in force, 1 superseded |
-| Iterations | 21: 21 closed |
+| Claims | 40: 1 assumed, 31 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 25 |
+| Decisions | 10 in force, 1 superseded |
+| Iterations | 22: 22 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
-| Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 12 against, 7 for, 10 neutral |
+| Open tasks | 8, of which 2 wait for a decision or for someone outside |
+| Changes, by the way each cut | 12 against, 7 for, 11 neutral |
 
 ## What has been overturned
 
@@ -61,6 +61,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0037](../claims/C-0037.md) · computation, computed · The appraisal core of D-0008 (reference `analysis/appraisal_core_ref.py`, one safety group and one non-safety group) was driven by the inputs of 323 real left-DIGIT windows (Hoi!, S-0025; 66,622 steps) with a supervisor fault flag injected at 5 per cent of th…
 - [C-0038](../claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors (inputs uniform in 0…
 - [C-0039](../claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, threshold 1, refresh 32) fa…
+- [C-0040](../claims/C-0040.md) · computation, computed · Read from Yosys and from the source, `hardware/rtl/appraisal_core.sv` has exactly the inputs clk, rst, fault and three 10-bit counters, and six 2-bit outputs; it is one module with no submodule, no memory, no tri-state or inout, no system task or initial bloc…
 
 ## Open questions
 
@@ -85,10 +86,9 @@ None.
 
 - [T-0007](../tasks/T-0007.md) · work · needs laboratory · Prepare physical sensor integration
 - [T-0009](../tasks/T-0009.md) · decide · needs data · Choose PDK, FPGA bench and tool packaging
-- [T-0010](../tasks/T-0010.md) · decide · needs data · Threat model of the ASIC against tampering, side channels and supply chain
 
 ## Latest released changes
 
-**0.21.0 (2026-12-06)**
+**0.22.0 (2026-12-06)**
 
-- [neutral] The appraisal core started at the coarsest setting after reset; D-0010 (superseding D-0008) starts it at the finest, the RTL proves this for every input and still equals the reference started the same way (C-0039, I-0021).
+- [neutral] Threat model decided for attacker classes A0 and A1 (D-0011, T-0010 done); the appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement is a checked property; A2 to A4 are named as not covered (C-0040, I-0022).

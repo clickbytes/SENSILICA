@@ -7,7 +7,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Needs a decision
 
 - [T-0009](tasks/T-0009.md) · Choose PDK, FPGA bench and tool packaging · needs data · raised in 0.1.0
-- [T-0010](tasks/T-0010.md) · Threat model of the ASIC against tampering, side channels and supply chain · needs data · raised in 0.1.0
 
 ## Work the project can do unaided
 
@@ -28,4 +27,4 @@ Nothing.
 
 ## Closed
 
-2 done.
+3 done.

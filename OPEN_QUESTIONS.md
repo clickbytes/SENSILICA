@@ -80,3 +80,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0022](questions/Q-0022.md) · On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? · answered by I-0019
 - [Q-0023](questions/Q-0023.md) · Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included? · answered by I-0020
 - [Q-0024](questions/Q-0024.md) · Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties? · answered by I-0021
+- [Q-0025](questions/Q-0025.md) · For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it? · answered by I-0022
