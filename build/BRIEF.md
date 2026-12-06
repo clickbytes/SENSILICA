@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 43: 1 assumed, 34 computed, 7 open, 1 refuted |
+| Claims | 44: 1 assumed, 35 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 25: 1 running, 24 closed |
+| Iterations | 25: 25 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 13 against, 7 for, 12 neutral |
+| Changes, by the way each cut | 13 against, 7 for, 13 neutral |
 
 ## What has been overturned
 
@@ -66,6 +66,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0041](../claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F. The delta engine with 8 lanes and 16 columns uses 4,334 LUT4 and 1,280 flip-flops on i…
 - [C-0042](../claims/C-0042.md) · computation, computed · The real inputs of the analyses of I-0007 to I-0023 are fixed in `data/inputs.tsv`: the Speech Commands v0.02 archive (2,428,923,189 bytes), whose SHA-256 recomputed on the local copy equals the value recorded in S-0017, and the 218 files of the local Hoi! co…
 - [C-0043](../claims/C-0043.md) · computation, computed · On the real recordings of I-0007 and I-0013, relative to the dense int4 operator (1.0), thresholded delta (threshold 2, refresh 64) executed 0.905, 0.438 and 0.156 of the MACs and moved 1.207, 1.302 and 0.411 of the bytes on audio (Speech Commands, 64 inputs)…
+- [C-0044](../claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi! touch and left DIGIT 16 by 16, leave-locations-out five-fold over 323 windows each) with the accuracy drop against the int4 baseline:…
 
 ## Open questions
 
@@ -84,7 +85,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0025](../iterations/I-0025.md) · running · How narrow can the weights and the input be on real audio, touch and DIGIT · on Q-0008
+None.
 
 ## What waits for a decision or for someone outside
 

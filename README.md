@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0024](iterations/I-0024.md) Which of C-0009, C-0011 and C-0012 hold on the real recordings, and the inputs fixed by checksum
-  - Question: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
-  - Decision: C-0042 and C-0043 recorded as computed.
-  - Direction of its changes: against
-- Under way: [I-0025](iterations/I-0025.md) How narrow can the weights and the input be on real audio, touch and DIGIT · running · on the branch `version/0.25`
+- Last closed iteration: [I-0025](iterations/I-0025.md) How narrow can the weights and the input be on real audio, touch and DIGIT
+  - Question: [Q-0008](questions/Q-0008.md) Which integer arithmetic and memory architecture are sufficient?
+  - Decision: C-0044 recorded as computed.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.26`
@@ -38,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-42 claims stand: 1 assumed, 34 computed, 7 open.
+43 claims stand: 1 assumed, 35 computed, 7 open.
 
 No claim is derived yet.
 
@@ -84,6 +83,7 @@ No claim is derived yet.
 - [C-0041](claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F.
 - [C-0042](claims/C-0042.md) · computation, computed · The real inputs of the analyses of I-0007 to I-0023 are fixed in `data/inputs.tsv`: the Speech Commands v0.02 archive (2,428,923,189 bytes), whose SHA-256 recomputed on the local copy equals the value recorded in S-0017, and the 218 files…
 - [C-0043](claims/C-0043.md) · computation, computed · On the real recordings of I-0007 and I-0013, relative to the dense int4 operator (1.0), thresholded delta (threshold 2, refresh 64) executed 0.905, 0.438 and 0.156 of the MACs and moved 1.207, 1.302 and 0.411 of the bytes on audio (Speech…
+- [C-0044](claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi!
 
 ## What is open, and who has to move it
 
