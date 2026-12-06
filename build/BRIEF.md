@@ -94,6 +94,6 @@ None.
 
 ## Latest released changes
 
-**0.24.0 (2026-12-07)**
+**0.25.0 (2026-12-07)**
 
-- [against] On real recordings the large cuts of C-0009 do not carry over: thresholded delta executes 0.91, 0.44 and 0.16 of the MACs on audio, touch and DIGIT and moves more bytes than dense int4 on audio and touch; the real inputs are fixed by SHA-256 in data/inputs.tsv; T-0011 done (C-0042, C-0043, I-0024).
+- [neutral] On real audio, touch and DIGIT, int4 weights and three dropped input bits stay within tolerance (audio is the tight task) and the exact accumulator needs 18 to 21 bits, against 32 in the RTL; Q-0008's arithmetic part answered for these tasks (C-0044, I-0025).

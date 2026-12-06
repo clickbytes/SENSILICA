@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.25.0 | 2026-12-07 | [I-0025](iterations/I-0025.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0044 recorded as computed. | no | neutral | [v0.25.0](https://github.com/clickbytes/SENSILICA/tree/v0.25.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.25.0) |
 | 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0042 and C-0043 recorded as computed. | no | against | [v0.24.0](https://github.com/clickbytes/SENSILICA/tree/v0.24.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.24.0) |
 | 0.23.0 | 2026-12-06 | [I-0023](iterations/I-0023.md) | Q-0026 Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | C-0041 recorded as computed. | no | neutral | [v0.23.0](https://github.com/clickbytes/SENSILICA/tree/v0.23.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.23.0) |
 | 0.22.0 | 2026-12-06 | [I-0022](iterations/I-0022.md) | Q-0025 For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it? | D-0011 recorded (attacker classes A0 and A1; A2 to A4 named as not covered); T-0010 done by it. | no | neutral | [v0.22.0](https://github.com/clickbytes/SENSILICA/tree/v0.22.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.22.0) |
@@ -31,4 +32,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0001 What is the initial falsifiable hypothesis? | D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity. | yes | neutral | [v0.1.0](https://github.com/clickbytes/SENSILICA/tree/v0.1.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.1.0) |
 
-In progress: version 0.25.0, on the branch `version/0.25`; not released.
+No version is in progress.
