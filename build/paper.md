@@ -61,6 +61,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0025](../claims/C-0025.md) | On Hoi! open versus close, capped delta with three of six updates per step loses no accuracy and one or two lose 3 to 7 points | computation | computed | unknown | not compared |
 | [C-0026](../claims/C-0026.md) | On 256 tactile-image inputs uncapped delta saves MACs and bytes without losing accuracy but its worst step is a full dense step | computation | computed | unknown | not compared |
 | [C-0027](../claims/C-0027.md) | On 256 tactile-image inputs capped delta executes at most 0.23 of the MACs and 0.49 of the bytes with a worst step of at most a quarter, and its tolerance is not established | computation | computed | unknown | not compared |
+| [C-0028](../claims/C-0028.md) | The appraisal core's interface is bounded: 200,000 steps stay in the sets and the safety group is never lowered, and three mutants are caught | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

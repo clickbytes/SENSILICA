@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0011](iterations/I-0011.md) What output error does open-versus-close recognition on real DIGIT tactile images tolerate from a delta operator?
-  - Question: [Q-0015](questions/Q-0015.md) What output error does a downstream task on real recorded data tolerate from a delta operator?
-  - Decision: C-0026 and C-0027 recorded as computed.
-  - Direction of its changes: for
-- Under way: [I-0012](iterations/I-0012.md) Can the internal-state and appraisal core be specified so that its outputs are bounded and cannot reduce a required safety observation? · running · on the branch `version/0.12`
+- Last closed iteration: [I-0012](iterations/I-0012.md) Can the internal-state and appraisal core be specified so that its outputs are bounded and cannot reduce a required safety observation?
+  - Question: [Q-0011](questions/Q-0011.md) Does a bounded internal-state and appraisal core lower task cost without raising risk to people?
+  - Decision: C-0028 recorded as computed at L0.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.13`
@@ -36,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-26 claims stand: 1 assumed, 18 computed, 7 open.
+27 claims stand: 1 assumed, 19 computed, 7 open.
 
 No claim is derived yet.
 
@@ -66,6 +65,7 @@ No claim is derived yet.
 - [C-0025](claims/C-0025.md) · computation, computed · On the same task the capped operators with one or two updates of six per step lost 6.7 and 3.3 percentage points of accuracy (mean relative output error 0.041 and 0.020; the upper end of the interval 14.6 and 9.9), the cap of three lost no…
 - [C-0026](claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.41…
 - [C-0027](claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MAC…
+- [C-0028](claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3…
 
 ## What is open, and who has to move it
 

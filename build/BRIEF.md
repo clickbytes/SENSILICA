@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 27: 1 assumed, 18 computed, 7 open, 1 refuted |
+| Claims | 28: 1 assumed, 19 computed, 7 open, 1 refuted |
 | Questions | 11 open or proposed, of 16 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 12: 1 running, 11 closed |
+| Iterations | 12: 12 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 7 against, 4 for, 8 neutral |
+| Changes, by the way each cut | 7 against, 4 for, 9 neutral |
 
 ## What has been overturned
 
@@ -48,6 +48,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0025](../claims/C-0025.md) · computation, computed · On the same task the capped operators with one or two updates of six per step lost 6.7 and 3.3 percentage points of accuracy (mean relative output error 0.041 and 0.020; the upper end of the interval 14.6 and 9.9), the cap of three lost none (accuracy 0.967 a…
 - [C-0026](../claims/C-0026.md) · computation, computed · On 256 inputs per step exact delta (threshold 1) was bit-identical to dense int4 and executed 0.377 of its MACs and moved 0.635 of its bytes; thresholded delta (threshold 2, refresh every 64 steps) executed 0.161 of the MACs and moved 0.416 of the bytes at an…
 - [C-0027](../claims/C-0027.md) · computation, computed · The five capped operators (threshold 2 with caps 16, 32, 64 of 256; threshold 1 with caps 32 and 64) executed 0.05 to 0.23 of the dense int4 MACs and moved 0.32 to 0.49 of its bytes, with a worst step of 0.06 to 0.25 of a dense step in MACs (0.33 to 0.51 in b…
+- [C-0028](../claims/C-0028.md) · computation, computed · The reference of the appraisal core of D-0008 (`analysis/appraisal_core_ref.py`), run for 200,000 steps with the corners of every input range and random inputs (seed 12), kept every output of every group in its finite set (cap index 0 to 3, threshold 1 or 2,…
 
 ## Open questions
 
@@ -67,7 +68,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0012](../iterations/I-0012.md) · running · Can the internal-state and appraisal core be specified so that its outputs are bounded and cannot reduce a required safety observation? · on Q-0011
+None.
 
 ## What waits for a decision or for someone outside
 

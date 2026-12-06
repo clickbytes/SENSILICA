@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] Specify the appraisal core's interface (D-0008) with a bounded reference and property tests (C-0028, I-0012, level L0); record provisional toolchain choices (D-0009) and a draft threat model (docs/THREAT_MODEL.md).
+
 ## 0.11.0 (2026-12-06)
 
 - [for] On a real 256-input tactile image stream (Hoi! DIGIT) exact and thresholded delta save MACs (0.38, 0.16) and bytes (0.64, 0.42) without measurable loss, with an unbounded worst step; capped delta costs 0.05 to 0.23 of the MACs and its tolerance is not established on 60 windows (C-0026, C-0027, I-0011).
