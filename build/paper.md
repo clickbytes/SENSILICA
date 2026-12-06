@@ -25,8 +25,8 @@ The formulation is in [HYPOTHESIS.md](../HYPOTHESIS.md). The design space and pr
 | [D-0005](../decisions/D-0005.md) | Pin the toolchain and defer the choice of PDK and FPGA | 2026-12-06 |
 | [D-0006](../decisions/D-0006.md) | Human protection is a criterion that does not weaken with complexity | 2026-12-06 |
 | [D-0007](../decisions/D-0007.md) | A dataset is used only with a licence read from a primary page | 2026-12-06 |
-| [D-0008](../decisions/D-0008.md) | The appraisal core: states, inputs and permitted outputs | 2026-12-06 |
 | [D-0009](../decisions/D-0009.md) | Provisional toolchain choices: container, SKY130, open-toolchain FPGA | 2026-12-06 |
+| [D-0010](../decisions/D-0010.md) | The appraisal core starts at the finest setting after reset | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
@@ -72,6 +72,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0036](../claims/C-0036.md) | A core with a divisor chosen on training windows is within tolerance on the DIGIT network but costs more than the cheapest static setting | computation | computed | unknown | not compared |
 | [C-0037](../claims/C-0037.md) | On real DIGIT streams with injected faults the appraisal core kept its safety floor in every step | computation | computed | unknown | not compared |
 | [C-0038](../claims/C-0038.md) | The appraisal core as RTL equals its reference on 20,000 steps and keeps its safety floor for every fault sequence | computation | computed | unknown | not compared |
+| [C-0039](../claims/C-0039.md) | After a reset the appraisal core started at the coarsest setting; with the reset state of D-0010 it starts at the finest, and every earlier property still holds | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -89,4 +90,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0024](../questions/Q-0024.md) | Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties? | proposed | data | It closes when the property 'in the cycle after a reset the non-safety group is at the finest cap and refresh' has been checked on the current RTL and, if it fails, on a revised one together with the earlier checks. |

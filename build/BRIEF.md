@@ -8,17 +8,18 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 38: 1 assumed, 29 computed, 7 open, 1 refuted |
-| Questions | 11 open or proposed, of 24 |
-| Decisions | 9 in force, 0 superseded |
-| Iterations | 21: 1 running, 20 closed |
+| Claims | 39: 1 assumed, 30 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 24 |
+| Decisions | 9 in force, 1 superseded |
+| Iterations | 21: 21 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 12 against, 7 for, 9 neutral |
+| Changes, by the way each cut | 12 against, 7 for, 10 neutral |
 
 ## What has been overturned
 
 - [C-0010](../claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
+- [D-0008](../decisions/D-0008.md) · superseded by D-0010 · The appraisal core: states, inputs and permitted outputs
 
 ## What stands
 
@@ -59,6 +60,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0036](../claims/C-0036.md) · computation, computed · On the DIGIT network of I-0016 (323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008 with the divisor k of (U + N) chosen per fold on training windows only (k from 32, 64, 128, 256, 512; the cheapest with a mean error of at…
 - [C-0037](../claims/C-0037.md) · computation, computed · The appraisal core of D-0008 (reference `analysis/appraisal_core_ref.py`, one safety group and one non-safety group) was driven by the inputs of 323 real left-DIGIT windows (Hoi!, S-0025; 66,622 steps) with a supervisor fault flag injected at 5 per cent of th…
 - [C-0038](../claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors (inputs uniform in 0…
+- [C-0039](../claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, threshold 1, refresh 32) fa…
 
 ## Open questions
 
@@ -74,11 +76,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0009](../questions/Q-0009.md) | Which physical designs are viable? | open | data, laboratory | Use pinned PDK and tools; report PVT, DRC/LVS/STA and post-layout estimates with limitations. |
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0024](../questions/Q-0024.md) | Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties? | proposed | data | It closes when the property 'in the cycle after a reset the non-safety group is at the finest cap and refresh' has been checked on the current RTL and, if it fails, on a revised one together with the earlier checks. |
 
 ## Iterations under way
 
-- [I-0021](../iterations/I-0021.md) · running · The state of the appraisal core after reset · on Q-0024
+None.
 
 ## What waits for a decision or for someone outside
 

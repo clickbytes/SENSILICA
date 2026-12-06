@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0020](iterations/I-0020.md) The appraisal core as RTL: equality with the reference and a formal proof of the floor
-  - Question: [Q-0023](questions/Q-0023.md) Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included?
-  - Decision: C-0038 recorded as computed.
-  - Direction of its changes: for
-- Under way: [I-0021](iterations/I-0021.md) The state of the appraisal core after reset · running · on the branch `version/0.21`
+- Last closed iteration: [I-0021](iterations/I-0021.md) The state of the appraisal core after reset
+  - Question: [Q-0024](questions/Q-0024.md) Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties?
+  - Decision: D-0010 recorded (it supersedes D-0008 and repeats its floor); D-0008 is marked superseded.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.22`
@@ -33,10 +32,11 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What has been overturned
 
 - [C-0010](claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
+- [D-0008](decisions/D-0008.md) · superseded by D-0010 · The appraisal core: states, inputs and permitted outputs
 
 ## What stands
 
-37 claims stand: 1 assumed, 29 computed, 7 open.
+38 claims stand: 1 assumed, 30 computed, 7 open.
 
 No claim is derived yet.
 
@@ -77,12 +77,13 @@ No claim is derived yet.
 - [C-0036](claims/C-0036.md) · computation, computed · On the DIGIT network of I-0016 (323 windows, 17 locations, leave-locations-out five-fold), the appraisal core of D-0008 with the divisor k of (U + N) chosen per fold on training windows only (k from 32, 64, 128, 256, 512; the cheapest with…
 - [C-0037](claims/C-0037.md) · computation, computed · The appraisal core of D-0008 (reference `analysis/appraisal_core_ref.py`, one safety group and one non-safety group) was driven by the inputs of 323 real left-DIGIT windows (Hoi!, S-0025; 66,622 steps) with a supervisor fault flag injected…
 - [C-0038](claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors…
+- [C-0039](claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, thresho…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>Q-0024 Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions
