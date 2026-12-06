@@ -17,26 +17,27 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.22.0**, released 2026-12-06.
+**Version 0.23.0**, released 2026-12-06.
 
 ## What is happening now
 
-- Last closed iteration: [I-0022](iterations/I-0022.md) What the appraisal core exposes to attacker classes A0 and A1
-  - Question: [Q-0025](questions/Q-0025.md) For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it?
-  - Decision: D-0011 recorded (attacker classes A0 and A1; A2 to A4 named as not covered); T-0010 done by it.
+- Last closed iteration: [I-0023](iterations/I-0023.md) Resource use of the appraisal core and the delta engine on iCE40 and ECP5
+  - Question: [Q-0026](questions/Q-0026.md) Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both?
+  - Decision: C-0041 recorded as computed.
   - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.23`
+  - To be worked on the branch `version/0.24`
 
 ## What has been overturned
 
 - [C-0010](claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
 - [D-0008](decisions/D-0008.md) · superseded by D-0010 · The appraisal core: states, inputs and permitted outputs
+- [D-0009](decisions/D-0009.md) · superseded by D-0012 · Provisional toolchain choices: container, SKY130, open-toolchain FPGA
 
 ## What stands
 
-39 claims stand: 1 assumed, 31 computed, 7 open.
+40 claims stand: 1 assumed, 32 computed, 7 open.
 
 No claim is derived yet.
 
@@ -79,6 +80,7 @@ No claim is derived yet.
 - [C-0038](claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors…
 - [C-0039](claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, thresho…
 - [C-0040](claims/C-0040.md) · computation, computed · Read from Yosys and from the source, `hardware/rtl/appraisal_core.sv` has exactly the inputs clk, rst, fault and three 10-bit counters, and six 2-bit outputs; it is one module with no submodule, no memory, no tri-state or inout, no system…
+- [C-0041](claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F.
 
 ## What is open, and who has to move it
 
@@ -91,13 +93,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.23.0 | 2026-12-06 | [I-0023](iterations/I-0023.md) | Q-0026 Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | C-0041 recorded as computed. | no | neutral | [v0.23.0](https://github.com/clickbytes/SENSILICA/tree/v0.23.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.23.0) |
 | 0.22.0 | 2026-12-06 | [I-0022](iterations/I-0022.md) | Q-0025 For attacker classes A0 and A1, what does the appraisal core's RTL expose, and what does the requirement 'resists the stated attacker' then mean for it? | D-0011 recorded (attacker classes A0 and A1; A2 to A4 named as not covered); T-0010 done by it. | no | neutral | [v0.22.0](https://github.com/clickbytes/SENSILICA/tree/v0.22.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.22.0) |
 | 0.21.0 | 2026-12-06 | [I-0021](iterations/I-0021.md) | Q-0024 Does the appraisal core start at the finest setting after reset, and if not, does a change of the reset state make it so without changing the other properties? | D-0010 recorded (it supersedes D-0008 and repeats its floor); D-0008 is marked superseded. | no | neutral | [v0.21.0](https://github.com/clickbytes/SENSILICA/tree/v0.21.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.21.0) |
 | 0.20.0 | 2026-12-06 | [I-0020](iterations/I-0020.md) | Q-0023 Does a hardware description of the appraisal core equal its reference step for step, and do the safety properties hold for every fault sequence, bursts and stuck flags included? | C-0038 recorded as computed. | no | for | [v0.20.0](https://github.com/clickbytes/SENSILICA/tree/v0.20.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.20.0) |
 | 0.19.0 | 2026-12-06 | [I-0019](iterations/I-0019.md) | Q-0022 On real DIGIT streams with injected faults, does the appraisal core keep its safety group at the finest setting and never lower a non-safety group while a fault is flagged? | C-0037 recorded as computed. | no | for | [v0.19.0](https://github.com/clickbytes/SENSILICA/tree/v0.19.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.19.0) |
-| 0.18.0 | 2026-12-06 | [I-0018](iterations/I-0018.md) | Q-0021 Does an appraisal core whose sensing-demand divisor is chosen on training windows lower cost at equal quality on the DIGIT network? | C-0036 recorded as computed. | no | against | [v0.18.0](https://github.com/clickbytes/SENSILICA/tree/v0.18.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.18.0) |
 
-The 5 newest of 22. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 23. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 

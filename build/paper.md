@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.22.0** · a research programme, not peer reviewed
+**Version 0.23.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -25,9 +25,9 @@ The formulation is in [HYPOTHESIS.md](../HYPOTHESIS.md). The design space and pr
 | [D-0005](../decisions/D-0005.md) | Pin the toolchain and defer the choice of PDK and FPGA | 2026-12-06 |
 | [D-0006](../decisions/D-0006.md) | Human protection is a criterion that does not weaken with complexity | 2026-12-06 |
 | [D-0007](../decisions/D-0007.md) | A dataset is used only with a licence read from a primary page | 2026-12-06 |
-| [D-0009](../decisions/D-0009.md) | Provisional toolchain choices: container, SKY130, open-toolchain FPGA | 2026-12-06 |
 | [D-0010](../decisions/D-0010.md) | The appraisal core starts at the finest setting after reset | 2026-12-06 |
 | [D-0011](../decisions/D-0011.md) | Threat model: the requirement 'resists the stated attacker' covers attacker classes A0 and A1 | 2026-12-06 |
+| [D-0012](../decisions/D-0012.md) | FPGA and PDK choices of D-0009 refined by measured utilisation, provisional | 2026-12-06 |
 
 ## 2. Claims and their evidence
 
@@ -75,6 +75,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0038](../claims/C-0038.md) | The appraisal core as RTL equals its reference on 20,000 steps and keeps its safety floor for every fault sequence | computation | computed | unknown | not compared |
 | [C-0039](../claims/C-0039.md) | After a reset the appraisal core started at the coarsest setting; with the reset state of D-0010 it starts at the finest, and every earlier property still holds | computation | computed | unknown | not compared |
 | [C-0040](../claims/C-0040.md) | The appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement against attacker classes A0 and A1 is a checked property | computation | computed | unknown | not compared |
+| [C-0041](../claims/C-0041.md) | The appraisal core and a small delta engine fit the open-toolchain FPGAs; a delta engine of 32 by 64 fits none, and 64 by 1024 did not synthesise | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

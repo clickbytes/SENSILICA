@@ -2,24 +2,25 @@
 
 # Brief
 
-**Version 0.22.0** · a research programme, not peer reviewed
+**Version 0.23.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 40: 1 assumed, 31 computed, 7 open, 1 refuted |
-| Questions | 10 open or proposed, of 25 |
-| Decisions | 10 in force, 1 superseded |
-| Iterations | 22: 22 closed |
+| Claims | 41: 1 assumed, 32 computed, 7 open, 1 refuted |
+| Questions | 10 open or proposed, of 26 |
+| Decisions | 10 in force, 2 superseded |
+| Iterations | 23: 23 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 8, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 12 against, 7 for, 11 neutral |
+| Changes, by the way each cut | 12 against, 7 for, 12 neutral |
 
 ## What has been overturned
 
 - [C-0010](../claims/C-0010.md) · refuted · On three synthetic streams no delta operator lowers the worst-case step below the dense one
 - [D-0008](../decisions/D-0008.md) · superseded by D-0010 · The appraisal core: states, inputs and permitted outputs
+- [D-0009](../decisions/D-0009.md) · superseded by D-0012 · Provisional toolchain choices: container, SKY130, open-toolchain FPGA
 
 ## What stands
 
@@ -62,6 +63,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0038](../claims/C-0038.md) · computation, computed · `hardware/rtl/appraisal_core.sv`, the appraisal core of D-0008 with a pinned safety group and a non-safety group, equals the Python reference `analysis/appraisal_core_ref.py` in every output of both groups at each of 20,000 shared vectors (inputs uniform in 0…
 - [C-0039](../claims/C-0039.md) · computation, computed · With the states U, N and E reset to 0, as in the RTL of I-0020 and in the reference as first written, the cycle after a reset left the non-safety group at the coarsest setting: the property P-E (the cycle after a reset is at cap n, threshold 1, refresh 32) fa…
 - [C-0040](../claims/C-0040.md) · computation, computed · Read from Yosys and from the source, `hardware/rtl/appraisal_core.sv` has exactly the inputs clk, rst, fault and three 10-bit counters, and six 2-bit outputs; it is one module with no submodule, no memory, no tri-state or inout, no system task or initial bloc…
+- [C-0041](../claims/C-0041.md) · computation, computed · After Yosys 0.52 synthesis, the appraisal core uses 123 LUT4 and 27 flip-flops on iCE40 and 43 LUT4 and 27 flip-flops on ECP5, and fits iCE40 UP5K, iCE40 HX8K and ECP5-25F. The delta engine with 8 lanes and 16 columns uses 4,334 LUT4 and 1,280 flip-flops on i…
 
 ## Open questions
 
@@ -89,6 +91,6 @@ None.
 
 ## Latest released changes
 
-**0.22.0 (2026-12-06)**
+**0.23.0 (2026-12-06)**
 
-- [neutral] Threat model decided for attacker classes A0 and A1 (D-0011, T-0010 done); the appraisal core's RTL exposes only its declared ports and 27 state bits, and the requirement is a checked property; A2 to A4 are named as not covered (C-0040, I-0022).
+- [neutral] Utilisation of the appraisal core and the delta engine on iCE40 and ECP5 by Yosys counts: the core and an 8 by 16 engine fit; 32 by 64 fits none; 64 by 1024 did not synthesise; D-0012 supersedes D-0009 as a provisional refinement (C-0041, I-0023).
