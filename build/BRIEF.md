@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 31: 1 assumed, 22 computed, 7 open, 1 refuted |
-| Questions | 12 open or proposed, of 19 |
+| Claims | 32: 1 assumed, 23 computed, 7 open, 1 refuted |
+| Questions | 11 open or proposed, of 19 |
 | Decisions | 9 in force, 0 superseded |
-| Iterations | 15: 1 running, 14 closed |
+| Iterations | 15: 15 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 9, of which 3 wait for a decision or for someone outside |
-| Changes, by the way each cut | 9 against, 4 for, 9 neutral |
+| Changes, by the way each cut | 10 against, 4 for, 9 neutral |
 
 ## What has been overturned
 
@@ -52,6 +52,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0029](../claims/C-0029.md) · computation, computed · On the six-channel force and torque stream, 322 open or close windows in 17 locations, the dense int4 reference classified 0.898 of the windows. The caps of one and two of six updates per step lost 3.1 to 4.0 points (upper ends 5.4 to 7.5) and were not within…
 - [C-0030](../claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of error against accur…
 - [C-0031](../claims/C-0031.md) · computation, computed · On the 323 open or close windows of the Hoi! gripper (17 locations, leave-locations-out five-fold cross-validation), a fixed random int4 linear operator of 32 outputs on integer grayscale DIGIT frames, with the mean, maximum and minimum of the output change o…
+- [C-0032](../claims/C-0032.md) · computation, computed · On the 323 open or close windows of the Hoi! gripper (17 locations, leave-locations-out five-fold cross-validation), a 32 x 1024 linear operator on the left DIGIT frame (32 x 32 grayscale) trained in each fold on the training windows (end-to-end with a 96 to…
 
 ## Open questions
 
@@ -68,11 +69,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0019](../questions/Q-0019.md) | Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? | proposed | data | It closes when the trained operator's dense cross-validated accuracy is stated against the 0.65 bar and, if it reaches it, the operators of I-0013 are evaluated on it with the same rules. It does not test a deeper encod… |
 
 ## Iterations under way
 
-- [I-0015](../iterations/I-0015.md) · running · Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? · on Q-0019
+None.
 
 ## What waits for a decision or for someone outside
 

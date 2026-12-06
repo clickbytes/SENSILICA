@@ -65,6 +65,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0029](../claims/C-0029.md) | On all 322 labelled Hoi! windows the force and torque task resolves the tolerance: the cap of three of six is within 3 points and caps of one and two are not | computation | computed | unknown | not compared |
 | [C-0030](../claims/C-0030.md) | The DIGIT open-versus-close task is not above chance at 16 by 16 grayscale, so its accuracy-based tolerances and wins say nothing | computation | computed | unknown | not compared |
 | [C-0031](../claims/C-0031.md) | Random int4 projections of DIGIT frames do not reach 0.65 on open versus close at 32 by 32 left, 16 by 16 both or 32 by 32 both | computation | computed | unknown | not compared |
+| [C-0032](../claims/C-0032.md) | A trained then int4-quantised linear operator on 32 by 32 DIGIT frames does not reach 0.65 on open versus close | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -83,4 +84,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0019](../questions/Q-0019.md) | Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it? | proposed | data | It closes when the trained operator's dense cross-validated accuracy is stated against the 0.65 bar and, if it reaches it, the operators of I-0013 are evaluated on it with the same rules. It does not test a deeper encod… |
