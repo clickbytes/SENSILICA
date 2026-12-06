@@ -131,7 +131,7 @@ def main(data):
     cols = ["operator", "n_windows", "acc", "err_mean", "macs_rel0", "bytes_rel0", "worst_macs_frac", "worst_bytes_rel0", "drop_pp",
             "drop_hi_pp", "within_tol", "outputs_in_sets", "safety_decisions_changed"]
     with open(OUT, "w", newline="") as fh:
-        wr = csv.DictWriter(fh, fieldnames=cols)
+        wr = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
         wr.writeheader()
         for r in rows:
             wr.writerow({k: (("%.6g" % v) if isinstance(v, (float, np.floating)) else v) for k, v in r.items() if k in cols})

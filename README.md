@@ -102,6 +102,7 @@ The 5 newest of 17. All of them: [VERSIONS.md](VERSIONS.md).
 | [`docs/COMPETITION.md`](docs/COMPETITION.md) | competition and prior-art research queue |
 | [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md) | experimental protocol and evidence fidelity |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | gated path to silicon |
+| [`docs/THREAT_MODEL.md`](docs/THREAT_MODEL.md) | a draft of the ASIC threat model: attacker classes and surfaces to specify; not a decision |
 | [`docs/DATASETS.md`](docs/DATASETS.md) | candidate datasets, the licence read from a primary page, and which are eligible |
 | [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) | tools by roadmap stage: installed, planned, not yet chosen; what to pin |
 | [`docs/HAZARDS.md`](docs/HAZARDS.md) | preliminary hazard register |
