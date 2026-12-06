@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0015](iterations/I-0015.md) Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it?
-  - Question: [Q-0019](questions/Q-0019.md) Does a trained int4 linear operator on DIGIT frames reach a working dense reference, and which delta operators win on it?
-  - Decision: C-0032 recorded as computed.
-  - Direction of its changes: against
-- Under way: [I-0016](iterations/I-0016.md) With delta on the first layer of a small trained network on DIGIT frames, is there a working reference and which operators win? · running · on the branch `version/0.16`
+- Last closed iteration: [I-0016](iterations/I-0016.md) With delta on the first layer of a small trained network on DIGIT frames, is there a working reference and which operators win?
+  - Question: [Q-0020](questions/Q-0020.md) With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted?
+  - Decision: C-0033 and C-0034 recorded as computed.
+  - Direction of its changes: for
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.17`
@@ -36,7 +35,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-31 claims stand: 1 assumed, 23 computed, 7 open.
+33 claims stand: 1 assumed, 25 computed, 7 open.
 
 No claim is derived yet.
 
@@ -71,12 +70,14 @@ No claim is derived yet.
 - [C-0030](claims/C-0030.md) · computation, computed · On the left DIGIT stream reduced to 16 x 16 grayscale (256 inputs), 323 windows in 17 locations, the dense int4 reference classified 0.545 of the windows, within two standard errors (5.5 points) of chance (0.5), and the rank correlation of…
 - [C-0031](claims/C-0031.md) · computation, computed · On the 323 open or close windows of the Hoi!
 - [C-0032](claims/C-0032.md) · computation, computed · On the 323 open or close windows of the Hoi!
+- [C-0033](claims/C-0033.md) · computation, computed · The trained, quantised two-layer network classified 0.653 of the 323 windows (chance 0.5: 5.5 standard errors above it; the bar 0.65 was cleared narrowly).
+- [C-0034](claims/C-0034.md) · computation, computed · On the same network the five capped operators (threshold 2 with caps n/16, n/8, n/4 of 1024; threshold 1 with n/8 and n/4) executed 0.08 to 0.28 of the network's MACs and moved 0.24 to 0.42 of its bytes, lost 2.8 to 4.0 points of accuracy…
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>Q-0020 With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
+| data (the project can do these unaided) | Q-0002 Do incremental operators help on bounded sensory workloads?<br>Q-0003 What is the minimum useful sensory interface?<br>Q-0004 Which compute families dominate under matched workloads?<br>Q-0005 Does cross-modal fusion beat independent pipelines?<br>Q-0006 Can active sensing and physical property estimation improve task cost?<br>Q-0007 What is the minimum safe actuation boundary?<br>Q-0008 Which integer arithmetic and memory architecture are sufficient?<br>Q-0009 Which physical designs are viable?<br>Q-0011 Does a bounded internal-state and appraisal core lower task cost without raising risk to people?<br>Q-0012 Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?<br>T-0002 Implement reproducible multimodal benchmark harness<br>T-0003 Implement architecture genome and exploration engine<br>T-0004 Audit prior art and licensing<br>T-0005 Design and test safety supervisor<br>T-0006 Establish bit-exact reference and RTL path<br>T-0009 Choose PDK, FPGA bench and tool packaging<br>T-0010 Threat model of the ASIC against tampering, side channels and supply chain<br>T-0011 Repeat the I-0002 comparison on real recorded audio, image and touch data |
 | laboratory | Q-0009 Which physical designs are viable?<br>Q-0010 Can a real sensor prototype validate the system?<br>T-0007 Prepare physical sensor integration |
 
 ## Recent versions

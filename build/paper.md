@@ -66,6 +66,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0030](../claims/C-0030.md) | The DIGIT open-versus-close task is not above chance at 16 by 16 grayscale, so its accuracy-based tolerances and wins say nothing | computation | computed | unknown | not compared |
 | [C-0031](../claims/C-0031.md) | Random int4 projections of DIGIT frames do not reach 0.65 on open versus close at 32 by 32 left, 16 by 16 both or 32 by 32 both | computation | computed | unknown | not compared |
 | [C-0032](../claims/C-0032.md) | A trained then int4-quantised linear operator on 32 by 32 DIGIT frames does not reach 0.65 on open versus close | computation | computed | unknown | not compared |
+| [C-0033](../claims/C-0033.md) | A trained two-layer network on DIGIT reaches 0.653; delta on its first layer wins only without a worst-step bound | computation | computed | unknown | not compared |
+| [C-0034](../claims/C-0034.md) | On the trained DIGIT network no capped delta operator is within 3 points, and the dense second layer pushes the cap n/4 over the worst-step bound | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -84,4 +86,3 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0010](../questions/Q-0010.md) | Can a real sensor prototype validate the system? | open | laboratory | Measure real latency, energy, accuracy and fault behavior; validate no physical actuation beyond approved test envelope. |
 | [Q-0011](../questions/Q-0011.md) | Does a bounded internal-state and appraisal core lower task cost without raising risk to people? | proposed | data | First: define the states, the inputs and the permitted outputs in a decision. Then L0 and L1: on the synthetic workloads of BENCHMARKS.md compare the same pipeline with and without the core, at equal quality, reporting… |
 | [Q-0012](../questions/Q-0012.md) | Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone? | proposed | data | Extend analysis/i0002_delta_bench.py (new pre-registered iteration): add a cap-per-step operator and a combined int4 plus delta operator, count the compare cost, fix the eligibility rules and the byte model before the r… |
-| [Q-0020](../questions/Q-0020.md) | With delta on the first layer of a small trained int4/int8 network on DIGIT frames, is there a working reference and which operators win once the rest of the network is counted? | proposed | data | It closes when the network's dense cross-validated accuracy is stated against 0.65 and, only if it reaches it, the operators are evaluated with the rules of I-0013 on the whole network's counted cost. A second layer com… |

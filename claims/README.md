@@ -38,3 +38,5 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0030](../claims/C-0030.md) | The DIGIT open-versus-close task is not above chance at 16 by 16 grayscale, so its accuracy-based tolerances and wins say nothing | computation | computed | unknown | not compared |
 | [C-0031](../claims/C-0031.md) | Random int4 projections of DIGIT frames do not reach 0.65 on open versus close at 32 by 32 left, 16 by 16 both or 32 by 32 both | computation | computed | unknown | not compared |
 | [C-0032](../claims/C-0032.md) | A trained then int4-quantised linear operator on 32 by 32 DIGIT frames does not reach 0.65 on open versus close | computation | computed | unknown | not compared |
+| [C-0033](../claims/C-0033.md) | A trained two-layer network on DIGIT reaches 0.653; delta on its first layer wins only without a worst-step bound | computation | computed | unknown | not compared |
+| [C-0034](../claims/C-0034.md) | On the trained DIGIT network no capped delta operator is within 3 points, and the dense second layer pushes the cap n/4 over the worst-step bound | computation | computed | unknown | not compared |
