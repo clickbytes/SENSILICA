@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.28.0**, in progress, draft: this is not a release. The last released version is 0.27.0, on 2026-12-07.
+**Version 0.28.0**, released 2026-12-07.
 
 ## What is happening now
 
@@ -101,13 +101,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.28.0 | 2026-12-07 | [I-0028](iterations/I-0028.md) | Q-0003 What is the minimum useful sensory interface? | C-0048 and C-0049 recorded as computed. | no | for | [v0.28.0](https://github.com/clickbytes/SENSILICA/tree/v0.28.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.28.0) |
 | 0.27.0 | 2026-12-07 | [I-0027](iterations/I-0027.md) | Q-0005 Does cross-modal fusion beat independent pipelines? | C-0047 recorded as computed. | no | against | [v0.27.0](https://github.com/clickbytes/SENSILICA/tree/v0.27.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.27.0) |
 | 0.26.0 | 2026-12-07 | [I-0026](iterations/I-0026.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0045 and C-0046 recorded as computed. | no | for | [v0.26.0](https://github.com/clickbytes/SENSILICA/tree/v0.26.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.26.0) |
 | 0.25.0 | 2026-12-07 | [I-0025](iterations/I-0025.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0044 recorded as computed. | no | neutral | [v0.25.0](https://github.com/clickbytes/SENSILICA/tree/v0.25.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.25.0) |
 | 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0042 and C-0043 recorded as computed. | no | against | [v0.24.0](https://github.com/clickbytes/SENSILICA/tree/v0.24.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.24.0) |
-| 0.23.0 | 2026-12-06 | [I-0023](iterations/I-0023.md) | Q-0026 Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | C-0041 recorded as computed. | no | neutral | [v0.23.0](https://github.com/clickbytes/SENSILICA/tree/v0.23.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.23.0) |
 
-The 5 newest of 27. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 28. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
