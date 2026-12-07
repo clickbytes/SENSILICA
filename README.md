@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.31.0**, released 2026-12-07.
+**Version 0.32.0**, in progress, draft: this is not a release. The last released version is 0.31.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Decision: C-0052 recorded as computed.
   - Direction of its changes: neutral
+- Under way: [I-0032](iterations/I-0032.md) Does the counted MAC saving of delta survive an assumed 45 nm energy model, and what does the answer depend on · running · on the branch `version/0.32`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.32`
+  - To be worked on the branch `version/0.33`
 
 ## What has been overturned
 
@@ -37,7 +38,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-51 claims stand: 1 assumed, 43 computed, 7 open.
+54 claims stand: 4 assumed, 43 computed, 7 open.
 
 No claim is derived yet.
 
@@ -92,6 +93,9 @@ No claim is derived yet.
 - [C-0050](claims/C-0050.md) · computation, computed · For seven execution models counted on the real streams (Hoi!
 - [C-0051](claims/C-0051.md) · computation, computed · `analysis/i0030_genome.py` defines a genome of four fields (operator, SIMD lanes, weight width, weights resident or streamed; 54 designs per stream), validates it (an unknown value raises), applies a resource bound (resident weights must f…
 - [C-0052](claims/C-0052.md) · computation, computed · Sixteen seeded synthetic integer streams (n = 6, 64, 256, 1024 inputs; activity 0.01, 0.1, 0.5, 1.0; 2,000 steps; seed 0) reproduce byte for byte (SHA-256 manifest, `analysis/results/i0031_manifest.csv`) and differ for seed 1.
+- [C-0053](claims/C-0053.md) · assumption, assumed · Assumed energy of one MAC of the programme's operator (a 4-bit weight times a quantised input, added to a 32-bit accumulator) is 0.3 pJ at 45 nm and 0.9 V: the 8-bit multiply (0.2 pJ) plus the 32-bit add (0.1 pJ) of S-0027, Figure 1.1.9.
+- [C-0054](claims/C-0054.md) · assumption, assumed · Assumed energy per byte moved by memory, at 45 nm and 0.9 V, by the size of the memory that holds the data: 1.25 pJ per byte up to 8 KB (10 pJ per 64-bit access), 2.5 pJ per byte up to 32 KB (20 pJ), 12.5 pJ per byte up to 1 MB (100 pJ), a…
+- [C-0055](claims/C-0055.md) · assumption, assumed · Assumed (a) the energy per use of a weight held in the multiplier array (weight-stationary) is 0 pJ per byte by default, an optimistic bound, and the sensitivity to values up to the 8 KB tier (1.25 pJ per byte) is stated with a conclusion;…
 
 ## What is open, and who has to move it
 

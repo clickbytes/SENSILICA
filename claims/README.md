@@ -58,3 +58,6 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0050](../claims/C-0050.md) | With the weights resident no delta model moves fewer bytes than dense on touch, DIGIT or audio; delta lowers MAC slots only, and SIMD-16 padding costs 2.7 times on a 6-input stream | computation | computed | unknown | not compared |
 | [C-0051](../claims/C-0051.md) | A 54-design genome with a resident-weight budget and a seeded Pareto search reproduces the I-0029 counts, but its cost model has no width or lane term for resident or delta designs | computation | computed | unknown | not compared |
 | [C-0052](../claims/C-0052.md) | On one CPU in numpy exact delta is faster than dense only for a wide, sparse stream: 0.29 to 0.5 times the time at 1024 inputs and at most 10 per cent changing, slower at 6 inputs and at full activity | computation | computed | unknown | not compared |
+| [C-0053](../claims/C-0053.md) | Assumed energy of one MAC is 0.3 pJ | assumption | assumed | unknown | not compared |
+| [C-0054](../claims/C-0054.md) | Assumed energy per byte by memory tier is the 45 nm cache and DRAM figures of one source | assumption | assumed | unknown | not compared |
+| [C-0055](../claims/C-0055.md) | Assumed weights held in the array cost nothing per use, and only dynamic energy is counted | assumption | assumed | unknown | not compared |

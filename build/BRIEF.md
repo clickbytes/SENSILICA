@@ -2,17 +2,17 @@
 
 # Brief
 
-**Version 0.31.0** · a research programme, not peer reviewed
+**Version 0.32.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 52: 1 assumed, 43 computed, 7 open, 1 refuted |
+| Claims | 55: 4 assumed, 43 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
-| Decisions | 10 in force, 2 superseded |
-| Iterations | 31: 31 closed |
-| Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
+| Decisions | 11 in force, 2 superseded |
+| Iterations | 32: 1 running, 31 closed |
+| Sources | 27: 1 abstract, 15 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
 | Changes, by the way each cut | 14 against, 10 for, 15 neutral |
 
@@ -75,6 +75,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0050](../claims/C-0050.md) · computation, computed · For seven execution models counted on the real streams (Hoi! touch 6 inputs at 100 Hz, DIGIT 256 inputs at 20 Hz, 300 Speech Commands clips with 64 inputs at 98 Hz; operator y = W x, 32 outputs, int4), SIMD-16 raised the dense MAC slots 2.67 times on touch (p…
 - [C-0051](../claims/C-0051.md) · computation, computed · `analysis/i0030_genome.py` defines a genome of four fields (operator, SIMD lanes, weight width, weights resident or streamed; 54 designs per stream), validates it (an unknown value raises), applies a resource bound (resident weights must fit in 4,096 bytes; 9…
 - [C-0052](../claims/C-0052.md) · computation, computed · Sixteen seeded synthetic integer streams (n = 6, 64, 256, 1024 inputs; activity 0.01, 0.1, 0.5, 1.0; 2,000 steps; seed 0) reproduce byte for byte (SHA-256 manifest, `analysis/results/i0031_manifest.csv`) and differ for seed 1. A numpy exact delta update (M =…
+- [C-0053](../claims/C-0053.md) · assumption, assumed · Assumed energy of one MAC of the programme's operator (a 4-bit weight times a quantised input, added to a 32-bit accumulator) is 0.3 pJ at 45 nm and 0.9 V: the 8-bit multiply (0.2 pJ) plus the 32-bit add (0.1 pJ) of S-0027, Figure 1.1.9. Dynamic energy of the…
+- [C-0054](../claims/C-0054.md) · assumption, assumed · Assumed energy per byte moved by memory, at 45 nm and 0.9 V, by the size of the memory that holds the data: 1.25 pJ per byte up to 8 KB (10 pJ per 64-bit access), 2.5 pJ per byte up to 32 KB (20 pJ), 12.5 pJ per byte up to 1 MB (100 pJ), and 244 pJ per byte f…
+- [C-0055](../claims/C-0055.md) · assumption, assumed · Assumed (a) the energy per use of a weight held in the multiplier array (weight-stationary) is 0 pJ per byte by default, an optimistic bound, and the sensitivity to values up to the 8 KB tier (1.25 pJ per byte) is stated with a conclusion; and (b) only dynami…
 
 ## Open questions
 
@@ -93,7 +96,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0032](../iterations/I-0032.md) · running · Does the counted MAC saving of delta survive an assumed 45 nm energy model, and what does the answer depend on · on Q-0004
 
 ## What waits for a decision or for someone outside
 
