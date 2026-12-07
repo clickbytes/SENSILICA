@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.26.0**, released 2026-12-07.
+**Version 0.27.0**, in progress, draft: this is not a release. The last released version is 0.26.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0008](questions/Q-0008.md) Which integer arithmetic and memory architecture are sufficient?
   - Decision: C-0045 and C-0046 recorded as computed.
   - Direction of its changes: for
+- Under way: [I-0027](iterations/I-0027.md) Does fusing force and torque with DIGIT beat the better single modality, at what counted cost · running · on the branch `version/0.27`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.27`
+  - To be worked on the branch `version/0.28`
 
 ## What has been overturned
 

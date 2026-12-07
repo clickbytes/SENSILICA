@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.26.0** · a research programme, not peer reviewed
+**Version 0.27.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 46: 1 assumed, 37 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 26: 26 closed |
+| Iterations | 27: 1 running, 26 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
 | Changes, by the way each cut | 13 against, 8 for, 13 neutral |
@@ -87,7 +87,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0027](../iterations/I-0027.md) · running · Does fusing force and torque with DIGIT beat the better single modality, at what counted cost · on Q-0005
 
 ## What waits for a decision or for someone outside
 
