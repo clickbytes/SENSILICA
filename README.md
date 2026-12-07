@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.29.0**, released 2026-12-07.
+**Version 0.30.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0029](iterations/I-0029.md) Counted work of execution models on the real streams: MAC slots and bytes, with the weights resident or not
+- Last closed iteration: [I-0030](iterations/I-0030.md) A bounded architecture genome with a reproducible Pareto search over counted cost, checked against the counts of I-0029
   - Question: [Q-0004](questions/Q-0004.md) Which compute families dominate under matched workloads?
-  - Decision: C-0050 recorded as computed.
-  - Direction of its changes: for
+  - Decision: C-0051 recorded as computed.
+  - Direction of its changes: neutral
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.30`
+  - To be worked on the branch `version/0.31`
 
 ## What has been overturned
 
@@ -37,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-49 claims stand: 1 assumed, 41 computed, 7 open.
+50 claims stand: 1 assumed, 42 computed, 7 open.
 
 No claim is derived yet.
 
@@ -90,6 +90,7 @@ No claim is derived yet.
 - [C-0048](claims/C-0048.md) · computation, computed · On Hoi!
 - [C-0049](claims/C-0049.md) · computation, computed · On Speech Commands (35 words, 11,005 test clips, the int4 operator of the earlier iterations on the log-mel features of I-0007, bands and frames truncated by keeping every k-th), the 64-band, 98-frame baseline had 0.433.
 - [C-0050](claims/C-0050.md) · computation, computed · For seven execution models counted on the real streams (Hoi!
+- [C-0051](claims/C-0051.md) · computation, computed · `analysis/i0030_genome.py` defines a genome of four fields (operator, SIMD lanes, weight width, weights resident or streamed; 54 designs per stream), validates it (an unknown value raises), applies a resource bound (resident weights must f…
 
 ## What is open, and who has to move it
 
@@ -102,13 +103,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.30.0 | 2026-12-07 | [I-0030](iterations/I-0030.md) | Q-0004 Which compute families dominate under matched workloads? | C-0051 recorded as computed. | no | neutral | [v0.30.0](https://github.com/clickbytes/SENSILICA/tree/v0.30.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.30.0) |
 | 0.29.0 | 2026-12-07 | [I-0029](iterations/I-0029.md) | Q-0004 Which compute families dominate under matched workloads? | C-0050 recorded as computed. | no | for | [v0.29.0](https://github.com/clickbytes/SENSILICA/tree/v0.29.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.29.0) |
 | 0.28.0 | 2026-12-07 | [I-0028](iterations/I-0028.md) | Q-0003 What is the minimum useful sensory interface? | C-0048 and C-0049 recorded as computed. | no | for | [v0.28.0](https://github.com/clickbytes/SENSILICA/tree/v0.28.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.28.0) |
 | 0.27.0 | 2026-12-07 | [I-0027](iterations/I-0027.md) | Q-0005 Does cross-modal fusion beat independent pipelines? | C-0047 recorded as computed. | no | against | [v0.27.0](https://github.com/clickbytes/SENSILICA/tree/v0.27.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.27.0) |
 | 0.26.0 | 2026-12-07 | [I-0026](iterations/I-0026.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0045 and C-0046 recorded as computed. | no | for | [v0.26.0](https://github.com/clickbytes/SENSILICA/tree/v0.26.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.26.0) |
-| 0.25.0 | 2026-12-07 | [I-0025](iterations/I-0025.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0044 recorded as computed. | no | neutral | [v0.25.0](https://github.com/clickbytes/SENSILICA/tree/v0.25.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.25.0) |
 
-The 5 newest of 29. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 30. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
