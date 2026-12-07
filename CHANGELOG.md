@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.28.0 (2026-12-07)
+
+- [for] The smallest useful interface for two real tasks: touch needs force alone at a few values per second (23 of 63 channel subsets within tolerance, torque alone not); audio keeps accuracy with 16 of 64 mel bands and a quarter of the frames; selected on the same folds, so optimistic (C-0048, C-0049, I-0028).
+
 ## 0.27.0 (2026-12-07)
 
 - [against] Fusing Hoi! force and torque with the left DIGIT image does not beat force alone for open versus close: early and late fusion lose 7.5 and 5.3 points and cost 4.0 to 9.5 times the MACs; the second modality is near chance (C-0047, I-0027).

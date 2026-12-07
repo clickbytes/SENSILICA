@@ -17,17 +17,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.27.0**, released 2026-12-07.
+**Version 0.28.0**, released 2026-12-07.
 
 ## What is happening now
 
-- Last closed iteration: [I-0027](iterations/I-0027.md) Does fusing force and torque with DIGIT beat the better single modality, at what counted cost
-  - Question: [Q-0005](questions/Q-0005.md) Does cross-modal fusion beat independent pipelines?
-  - Decision: C-0047 recorded as computed.
-  - Direction of its changes: against
+- Last closed iteration: [I-0028](iterations/I-0028.md) The smallest useful sensory interface for touch and audio: channels, rate, bands
+  - Question: [Q-0003](questions/Q-0003.md) What is the minimum useful sensory interface?
+  - Decision: C-0048 and C-0049 recorded as computed.
+  - Direction of its changes: for
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.28`
+  - To be worked on the branch `version/0.29`
 
 ## What has been overturned
 
@@ -37,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-46 claims stand: 1 assumed, 38 computed, 7 open.
+48 claims stand: 1 assumed, 40 computed, 7 open.
 
 No claim is derived yet.
 
@@ -87,6 +87,8 @@ No claim is derived yet.
 - [C-0045](claims/C-0045.md) · computation, computed · `hardware/rtl/delta_engine_bram.sv` (int4 weight indices in a memory of N words of M x 4 bits read one column per update, M accumulators of 24 bits, one update per cycle, a result lane read through an index) produced accumulators equal to…
 - [C-0046](claims/C-0046.md) · computation, computed · With Yosys 0.52 `synth_ecp5` the 64 by 1024 `delta_engine_bram` synthesises in about four seconds, maps the 256 kbit weight memory to 15 DP16KD block RAMs and uses 2,327 flip-flops.
 - [C-0047](claims/C-0047.md) · computation, computed · On the 322 open-or-close windows of the Hoi!
+- [C-0048](claims/C-0048.md) · computation, computed · On Hoi!
+- [C-0049](claims/C-0049.md) · computation, computed · On Speech Commands (35 words, 11,005 test clips, the int4 operator of the earlier iterations on the log-mel features of I-0007, bands and frames truncated by keeping every k-th), the 64-band, 98-frame baseline had 0.433.
 
 ## What is open, and who has to move it
 
@@ -99,13 +101,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.28.0 | 2026-12-07 | [I-0028](iterations/I-0028.md) | Q-0003 What is the minimum useful sensory interface? | C-0048 and C-0049 recorded as computed. | no | for | [v0.28.0](https://github.com/clickbytes/SENSILICA/tree/v0.28.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.28.0) |
 | 0.27.0 | 2026-12-07 | [I-0027](iterations/I-0027.md) | Q-0005 Does cross-modal fusion beat independent pipelines? | C-0047 recorded as computed. | no | against | [v0.27.0](https://github.com/clickbytes/SENSILICA/tree/v0.27.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.27.0) |
 | 0.26.0 | 2026-12-07 | [I-0026](iterations/I-0026.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0045 and C-0046 recorded as computed. | no | for | [v0.26.0](https://github.com/clickbytes/SENSILICA/tree/v0.26.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.26.0) |
 | 0.25.0 | 2026-12-07 | [I-0025](iterations/I-0025.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0044 recorded as computed. | no | neutral | [v0.25.0](https://github.com/clickbytes/SENSILICA/tree/v0.25.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.25.0) |
 | 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0042 and C-0043 recorded as computed. | no | against | [v0.24.0](https://github.com/clickbytes/SENSILICA/tree/v0.24.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.24.0) |
-| 0.23.0 | 2026-12-06 | [I-0023](iterations/I-0023.md) | Q-0026 Do the appraisal core and the delta engine fit in the open-toolchain FPGA families of D-0009, and which family is the smallest that holds both? | C-0041 recorded as computed. | no | neutral | [v0.23.0](https://github.com/clickbytes/SENSILICA/tree/v0.23.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.23.0) |
 
-The 5 newest of 27. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 28. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
