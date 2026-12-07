@@ -73,6 +73,10 @@ There is no `next`. A version is *in progress* until `CHANGELOG.md` has a sectio
 - Close a version with `python tools/release.py --close` on its branch: it needs a closed iteration of that version and a non-empty *Unreleased* in the changelog.
 - Merge with a merge commit, never squash or rebase, so that the iteration's history stays on `main`; set the repository to allow merge commits only.
 
+## The simulator
+
+`sim/` is a digital twin of the data path, started with `./start.sh` (`start.ps1` on Windows); see [sim/README.md](sim/README.md). It takes no version number: it is tooling. Two rules keep it honest. **Every block and every number carries its fidelity** (`counted`, `assumed`, `synthetic`, later `rtl` and `measured`), and a block becomes `counted` only when its counts agree with an analysis script under a test. **No energy or power figure appears without a recorded model**: its source and assumptions are a decision, and the figure is labelled with the level of D-0004. A new block or RTL from an iteration is registered in the simulator in the same version or the next, and the iteration says so.
+
 ## Before a commit, before a version
 
 ```sh

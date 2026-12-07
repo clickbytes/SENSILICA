@@ -1,0 +1,6 @@
+{"id": "touch-and-vision", "title": "Touch and vision together",
+ "description": "Force at 100 Hz and a 16 by 16 DIGIT image at 20 Hz during a grip and release; two operators feed one head. I-0027 found that fusing them does not help accuracy; here the cost of carrying both is visible.",
+ "seed": 2, "duration_s": 10, "decision_hz": 20,
+ "sensors": [{"id": "force", "kind": "touch", "inputs": 6, "rate_hz": 100, "profile": "grip"},
+             {"id": "digit", "kind": "vision", "inputs": 256, "rate_hz": 20, "profile": "grip"}],
+ "operator": {"mode": "thr2_delta", "weight_bits": 4, "resident": true}}

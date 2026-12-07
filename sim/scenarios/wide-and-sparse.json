@@ -1,0 +1,5 @@
+{"id": "wide-and-sparse", "title": "Wide and sparse",
+ "description": "1,024 inputs at 50 Hz with 1 per cent changing per step: the case where delta pays most, in counted MACs.",
+ "seed": 3, "duration_s": 10, "decision_hz": 20,
+ "sensors": [{"id": "array", "kind": "touch", "inputs": 1024, "rate_hz": 50, "profile": "constant", "activity": 0.01}],
+ "operator": {"mode": "thr2_delta", "weight_bits": 4, "resident": true}}

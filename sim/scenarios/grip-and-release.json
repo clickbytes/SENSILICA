@@ -1,0 +1,5 @@
+{"id": "grip-and-release", "title": "Grip and release",
+ "description": "Force and torque at 100 Hz: quiet, a grip, quiet, a release, quiet. The delta operator should work only during the two bursts.",
+ "seed": 0, "duration_s": 10, "decision_hz": 20,
+ "sensors": [{"id": "force", "kind": "touch", "inputs": 6, "rate_hz": 100, "profile": "grip"}],
+ "operator": {"mode": "thr2_delta", "weight_bits": 4, "resident": true}}

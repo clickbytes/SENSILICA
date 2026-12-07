@@ -1,0 +1,6 @@
+{"id": "idle", "title": "Idle robot",
+ "description": "Silence on both sensors: shows the fixed cost that remains when nothing happens (frame reads, reference reads, the decision tick).",
+ "seed": 4, "duration_s": 10, "decision_hz": 20,
+ "sensors": [{"id": "force", "kind": "touch", "inputs": 6, "rate_hz": 100, "profile": "constant", "activity": 0.0},
+             {"id": "mic", "kind": "audio", "inputs": 64, "rate_hz": 98, "profile": "constant", "activity": 0.0}],
+ "operator": {"mode": "exact_delta", "weight_bits": 4, "resident": true}}

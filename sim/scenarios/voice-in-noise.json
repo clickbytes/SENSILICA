@@ -1,0 +1,5 @@
+{"id": "voice-in-noise", "title": "Voice in noise",
+ "description": "64 mel bands at 98 frames per second with most bands changing all the time. The worst case for delta: the counted saving on audio is small.",
+ "seed": 1, "duration_s": 10, "decision_hz": 20,
+ "sensors": [{"id": "mic", "kind": "audio", "inputs": 64, "rate_hz": 98, "profile": "constant", "activity": 0.9}],
+ "operator": {"mode": "thr2_delta", "weight_bits": 4, "resident": true}}
