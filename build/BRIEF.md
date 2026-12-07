@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.26.0** · a research programme, not peer reviewed
+**Version 0.27.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 46: 1 assumed, 37 computed, 7 open, 1 refuted |
+| Claims | 47: 1 assumed, 38 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 26: 26 closed |
+| Iterations | 27: 27 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 13 against, 8 for, 13 neutral |
+| Changes, by the way each cut | 14 against, 8 for, 13 neutral |
 
 ## What has been overturned
 
@@ -69,6 +69,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0044](../claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi! touch and left DIGIT 16 by 16, leave-locations-out five-fold over 323 windows each) with the accuracy drop against the int4 baseline:…
 - [C-0045](../claims/C-0045.md) · computation, computed · `hardware/rtl/delta_engine_bram.sv` (int4 weight indices in a memory of N words of M x 4 bits read one column per update, M accumulators of 24 bits, one update per cycle, a result lane read through an index) produced accumulators equal to the numpy reference…
 - [C-0046](../claims/C-0046.md) · computation, computed · With Yosys 0.52 `synth_ecp5` the 64 by 1024 `delta_engine_bram` synthesises in about four seconds, maps the 256 kbit weight memory to 15 DP16KD block RAMs and uses 2,327 flip-flops. With the default multiplier mapping it uses 1,895 LUT4 and 64 MULT18X18D bloc…
+- [C-0047](../claims/C-0047.md) · computation, computed · On the 322 open-or-close windows of the Hoi! gripper that have both a force and torque recording and a left DIGIT recording (leave-locations-out five-fold over 17 locations), force and torque alone classified 0.898, DIGIT alone 0.547, early fusion (the two 96…
 
 ## Open questions
 
@@ -96,6 +97,6 @@ None.
 
 ## Latest released changes
 
-**0.26.0 (2026-12-07)**
+**0.27.0 (2026-12-07)**
 
-- [for] A delta engine with block-RAM weights is bit-exact against numpy and the 64 by 1024 layer fits an ECP5-25F with 15 block RAMs and place-and-route completing, only with the multipliers in LUTs (16,703 of 24,288 LUT4), not with DSP blocks (64 against 28); no timing, no power (C-0045, C-0046, I-0026).
+- [against] Fusing Hoi! force and torque with the left DIGIT image does not beat force alone for open versus close: early and late fusion lose 7.5 and 5.3 points and cost 4.0 to 9.5 times the MACs; the second modality is near chance (C-0047, I-0027).

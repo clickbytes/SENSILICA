@@ -82,7 +82,7 @@ def windows(data):
             if sel.sum() < 0.8 * 100 * v["duration_s"]:
                 excluded["outside"] += 1
                 continue
-            out.append(dict(loc=loc, label=1 if v["single_word_description"] == "open" else 0, q=quantise(w[sel])))
+            out.append(dict(loc=loc, label=1 if v["single_word_description"] == "open" else 0, q=quantise(w[sel]), key=(loc, idx, int(v["start_ns"]))))
     return locs, out, excluded
 
 

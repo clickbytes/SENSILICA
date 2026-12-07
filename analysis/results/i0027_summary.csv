@@ -1,0 +1,14 @@
+kind,pipeline,operator,n_windows,acc,diff_vs_touch_pp,diff_lo_pp,diff_hi_pp,value,ratio_vs_touch
+accuracy,touch,,322,0.897516,0,0,0,,
+accuracy,digit,,322,0.546584,-35.0932,-41.4095,-28.7768,,
+accuracy,early,,322,0.822981,-7.45342,-11.2219,-3.6849,,
+accuracy,late,,322,0.84472,-5.2795,-8.94256,-1.61644,,
+macs_per_second,touch,dense,,,,,,19200,
+macs_per_second,digit,dense,,,,,,163840,
+macs_per_second,fused,dense,,,,,,183040,9.53333
+macs_per_second,touch,exact_delta,,,,,,12984.8,
+macs_per_second,digit,exact_delta,,,,,,60843,
+macs_per_second,fused,exact_delta,,,,,,73827.9,5.68569
+macs_per_second,touch,thr2_refresh64,,,,,,8414.84,
+macs_per_second,digit,thr2_refresh64,,,,,,25563.4,
+macs_per_second,fused,thr2_refresh64,,,,,,33978.2,4.03789
