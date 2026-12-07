@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.27.0 (2026-12-07)
+
 - [against] Fusing Hoi! force and torque with the left DIGIT image does not beat force alone for open versus close: early and late fusion lose 7.5 and 5.3 points and cost 4.0 to 9.5 times the MACs; the second modality is near chance (C-0047, I-0027).
 
 ## 0.26.0 (2026-12-07)

@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.27.0 | 2026-12-07 | [I-0027](iterations/I-0027.md) | Q-0005 Does cross-modal fusion beat independent pipelines? | C-0047 recorded as computed. | no | against | [v0.27.0](https://github.com/clickbytes/SENSILICA/tree/v0.27.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.27.0) |
 | 0.26.0 | 2026-12-07 | [I-0026](iterations/I-0026.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0045 and C-0046 recorded as computed. | no | for | [v0.26.0](https://github.com/clickbytes/SENSILICA/tree/v0.26.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.26.0) |
 | 0.25.0 | 2026-12-07 | [I-0025](iterations/I-0025.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0044 recorded as computed. | no | neutral | [v0.25.0](https://github.com/clickbytes/SENSILICA/tree/v0.25.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.25.0) |
 | 0.24.0 | 2026-12-07 | [I-0024](iterations/I-0024.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0042 and C-0043 recorded as computed. | no | against | [v0.24.0](https://github.com/clickbytes/SENSILICA/tree/v0.24.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.24.0) |
@@ -33,4 +34,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0001 What is the initial falsifiable hypothesis? | D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity. | yes | neutral | [v0.1.0](https://github.com/clickbytes/SENSILICA/tree/v0.1.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.1.0) |
 
-In progress: version 0.27.0, on the branch `version/0.27`; not released.
+No version is in progress.
