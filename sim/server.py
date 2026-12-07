@@ -118,9 +118,10 @@ class Server(ThreadingHTTPServer):
             ov["weight_bits"] = int(q["weight_bits"][0])
         if "resident" in q:
             ov["resident"] = q["resident"][0] in ("1", "true")
-        key = (sid, json.dumps(sc, sort_keys=True), json.dumps(ov, sort_keys=True))
+        co = {k: float(q[k][0]) for k in ("e_mac_pj", "e_resident_pj_per_byte", "e_mem_scale") if k in q}
+        key = (sid, json.dumps(sc, sort_keys=True), json.dumps(ov, sort_keys=True), json.dumps(co, sort_keys=True))
         if key not in self.cache:
-            self.cache[key] = engine.simulate(sc, ov)
+            self.cache[key] = engine.simulate(sc, ov, co)
         return self.cache[key]
 
     def server_close(self):

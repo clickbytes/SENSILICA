@@ -11,7 +11,7 @@
   <h1>SENSILICA simulator</h1>
   <span id="status" class="muted">loading</span>
   <span class="spacer"></span>
-  <span class="badge-l1" title="D-0004">L1: counted MACs and bytes, no energy, no timing</span>
+  <span class="badge-l1" title="D-0004, D-0013">counted MACs and bytes; power is an assumed 45 nm model, not a measurement</span>
 </header>
 <div id="layout">
   <aside>
@@ -29,8 +29,14 @@
       <label class="row"><input type="checkbox" id="b-res" checked> weights resident</label>
     </fieldset>
 
+    <fieldset><legend>Energy model <span id="model-label" class="fid assumed">assumed model</span></legend>
+      <label>MAC energy, pJ (C-0053) <input type="number" id="e-mac" value="0.3" min="0" step="0.1"></label>
+      <label>Resident weight, pJ per byte (C-0055) <input type="number" id="e-res" value="0" min="0" step="0.25"></label>
+      <label>Memory energy scale (C-0054) <input type="number" id="e-mem" value="1" min="0.01" step="0.5"></label>
+      <button id="e-reset">Reset to the assumed model</button>
+    </fieldset>
     <table id="totals"></table>
-    <p class="muted small">Power is not modelled yet: blocks show counted MACs and bytes per second. An energy model with its source and assumptions is the next step; until then no watts are shown.</p>
+    <p class="muted small">Power is the energy per second of an assumed 45 nm model (decision D-0013, source S-0027): the arithmetic and the memory accesses only, no leakage, clock or sensors. It orders designs under those assumptions; it is not a measurement. Edit the coefficients to see what a ranking depends on. * marks an assumed-model power.</p>
     <p class="muted small">Fidelity: <b class="fid counted">counted</b> from the analyses, <b class="fid assumed">assumed</b> placeholder, <b class="fid synthetic">synthetic</b> seeded input.</p>
   </aside>
   <main>
@@ -45,7 +51,7 @@
         <select id="speed"><option value="1">1x</option><option value="2">2x</option><option value="4" selected>4x</option><option value="10">10x</option></select>
         <input type="range" id="slider" min="0" max="99" value="0">
         <span id="clock" class="muted small"></span>
-        <select id="metric"><option value="macs_per_s">MAC/s</option><option value="bytes_per_s">bytes/s</option></select>
+        <select id="metric"><option value="macs_per_s">MAC/s</option><option value="bytes_per_s">bytes/s</option><option value="power_pw">power</option></select>
       </div>
       <svg id="chart" viewBox="0 0 1000 120" preserveAspectRatio="none"></svg>
       <div class="small muted"><span id="ymax"></span> <span class="key a">A solid</span> <span class="key b">B dashed</span></div>

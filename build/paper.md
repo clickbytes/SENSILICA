@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.31.0** · a research programme, not peer reviewed
+**Version 0.32.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -28,6 +28,7 @@ The formulation is in [HYPOTHESIS.md](../HYPOTHESIS.md). The design space and pr
 | [D-0010](../decisions/D-0010.md) | The appraisal core starts at the finest setting after reset | 2026-12-06 |
 | [D-0011](../decisions/D-0011.md) | Threat model: the requirement 'resists the stated attacker' covers attacker classes A0 and A1 | 2026-12-06 |
 | [D-0012](../decisions/D-0012.md) | FPGA and PDK choices of D-0009 refined by measured utilisation, provisional | 2026-12-06 |
+| [D-0013](../decisions/D-0013.md) | Energy of the simulator is an assumed 45 nm dynamic-energy model, labelled as such | 2026-12-07 |
 
 ## 2. Claims and their evidence
 
@@ -87,6 +88,10 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0050](../claims/C-0050.md) | With the weights resident no delta model moves fewer bytes than dense on touch, DIGIT or audio; delta lowers MAC slots only, and SIMD-16 padding costs 2.7 times on a 6-input stream | computation | computed | unknown | not compared |
 | [C-0051](../claims/C-0051.md) | A 54-design genome with a resident-weight budget and a seeded Pareto search reproduces the I-0029 counts, but its cost model has no width or lane term for resident or delta designs | computation | computed | unknown | not compared |
 | [C-0052](../claims/C-0052.md) | On one CPU in numpy exact delta is faster than dense only for a wide, sparse stream: 0.29 to 0.5 times the time at 1024 inputs and at most 10 per cent changing, slower at 6 inputs and at full activity | computation | computed | unknown | not compared |
+| [C-0053](../claims/C-0053.md) | Assumed energy of one MAC is 0.3 pJ | assumption | assumed | unknown | not compared |
+| [C-0054](../claims/C-0054.md) | Assumed energy per byte by memory tier is the 45 nm cache and DRAM figures of one source | assumption | assumed | unknown | not compared |
+| [C-0055](../claims/C-0055.md) | Assumed weights held in the array cost nothing per use, and only dynamic energy is counted | assumption | assumed | unknown | not compared |
+| [C-0056](../claims/C-0056.md) | Under the assumed 45 nm model thresholded delta uses less modelled energy than dense on three of five scenarios and more on noisy audio; the sign follows the MAC-to-memory energy ratio | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

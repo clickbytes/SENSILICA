@@ -42,6 +42,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | C-0050 | `analysis/i0029_families.py` | Hoi! and Speech Commands (outside the repository), seed-7 weights | `python analysis/i0029_families.py --speech DIR --hoi DIR --cache DIR` writes `analysis/results/i0029_summary.csv`; `python -m unittest tests.test_i0029` | counted MAC slots and bytes of seven execution models and their frontier |
 | C-0051 | `analysis/i0030_genome.py` | `analysis/results/i0030_base.csv` (from Hoi! and Speech Commands) | `python analysis/i0030_genome.py --from-base` writes `analysis/results/i0030_summary.csv`; `python -m unittest tests.test_i0030` | genome, resource bound and Pareto search over counted cost |
 | C-0052 | `analysis/i0031_harness.py` | seeded synthetic streams (no external data) | `OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python analysis/i0031_harness.py` writes `analysis/results/i0031_summary.csv`, `i0031_manifest.csv`; `python -m unittest tests.test_i0031` | single-thread numpy wall time of dense against exact delta, bit-exactness, stream digests |
+| C-0056 | `analysis/i0032_energy.py` | the scenarios of `sim/scenarios`, the assumed model of `sim/energy.py` | `python analysis/i0032_energy.py` writes `analysis/results/i0032_summary.csv`; `python -m unittest tests.test_i0032` | modelled energy of dense and delta designs and the sensitivity of the ranking |
 
 Prior conversation results remain unverified until their executable artifacts and inputs are available.
 
