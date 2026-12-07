@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.29.0**, released 2026-12-07.
+**Version 0.30.0**, in progress, draft: this is not a release. The last released version is 0.29.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0004](questions/Q-0004.md) Which compute families dominate under matched workloads?
   - Decision: C-0050 recorded as computed.
   - Direction of its changes: for
+- Under way: [I-0030](iterations/I-0030.md) A bounded architecture genome with a reproducible Pareto search over counted cost, checked against the counts of I-0029 · running · on the branch `version/0.30`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.30`
+  - To be worked on the branch `version/0.31`
 
 ## What has been overturned
 
