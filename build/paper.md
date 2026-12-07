@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.25.0** · a research programme, not peer reviewed
+**Version 0.26.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -79,6 +79,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0042](../claims/C-0042.md) | The real inputs of the Speech Commands and Hoi! analyses are fixed by SHA-256 in data/inputs.tsv | computation | computed | unknown | not compared |
 | [C-0043](../claims/C-0043.md) | On real recordings thresholded delta cuts MACs 6 times on DIGIT only, moves more bytes than dense int4 on audio and touch, and exact delta moves fewer bytes than dense int4 only on DIGIT | computation | computed | unknown | not compared |
 | [C-0044](../claims/C-0044.md) | On real audio, touch and DIGIT int4 weights and three dropped input bits are enough, and an 18 to 21 bit accumulator holds the exact output | computation | computed | unknown | not compared |
+| [C-0045](../claims/C-0045.md) | A delta engine with block-RAM weights is bit-exact against numpy at 8 by 16 and 64 by 1024 with two cycles of latency | computation | computed | unknown | not compared |
+| [C-0046](../claims/C-0046.md) | The 64 by 1024 delta engine fits an ECP5-25F with 15 block RAMs only without DSP multipliers: 16,703 of 24,288 LUT4, place-and-route completes | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

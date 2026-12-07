@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.25.0** · a research programme, not peer reviewed
+**Version 0.26.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 44: 1 assumed, 35 computed, 7 open, 1 refuted |
+| Claims | 46: 1 assumed, 37 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 25: 25 closed |
+| Iterations | 26: 26 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 13 against, 7 for, 13 neutral |
+| Changes, by the way each cut | 13 against, 8 for, 13 neutral |
 
 ## What has been overturned
 
@@ -67,6 +67,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0042](../claims/C-0042.md) · computation, computed · The real inputs of the analyses of I-0007 to I-0023 are fixed in `data/inputs.tsv`: the Speech Commands v0.02 archive (2,428,923,189 bytes), whose SHA-256 recomputed on the local copy equals the value recorded in S-0017, and the 218 files of the local Hoi! co…
 - [C-0043](../claims/C-0043.md) · computation, computed · On the real recordings of I-0007 and I-0013, relative to the dense int4 operator (1.0), thresholded delta (threshold 2, refresh 64) executed 0.905, 0.438 and 0.156 of the MACs and moved 1.207, 1.302 and 0.411 of the bytes on audio (Speech Commands, 64 inputs)…
 - [C-0044](../claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi! touch and left DIGIT 16 by 16, leave-locations-out five-fold over 323 windows each) with the accuracy drop against the int4 baseline:…
+- [C-0045](../claims/C-0045.md) · computation, computed · `hardware/rtl/delta_engine_bram.sv` (int4 weight indices in a memory of N words of M x 4 bits read one column per update, M accumulators of 24 bits, one update per cycle, a result lane read through an index) produced accumulators equal to the numpy reference…
+- [C-0046](../claims/C-0046.md) · computation, computed · With Yosys 0.52 `synth_ecp5` the 64 by 1024 `delta_engine_bram` synthesises in about four seconds, maps the 256 kbit weight memory to 15 DP16KD block RAMs and uses 2,327 flip-flops. With the default multiplier mapping it uses 1,895 LUT4 and 64 MULT18X18D bloc…
 
 ## Open questions
 
@@ -94,6 +96,6 @@ None.
 
 ## Latest released changes
 
-**0.25.0 (2026-12-07)**
+**0.26.0 (2026-12-07)**
 
-- [neutral] On real audio, touch and DIGIT, int4 weights and three dropped input bits stay within tolerance (audio is the tight task) and the exact accumulator needs 18 to 21 bits, against 32 in the RTL; Q-0008's arithmetic part answered for these tasks (C-0044, I-0025).
+- [for] A delta engine with block-RAM weights is bit-exact against numpy and the 64 by 1024 layer fits an ECP5-25F with 15 block RAMs and place-and-route completing, only with the multipliers in LUTs (16,703 of 24,288 LUT4), not with DSP blocks (64 against 28); no timing, no power (C-0045, C-0046, I-0026).

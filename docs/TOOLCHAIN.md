@@ -74,7 +74,8 @@ The open EDA tools above are under open licences, but PDKs and vendor tools have
 | ngspice | 44.2+ds-1 (Debian apt) | none yet |
 | klayout | 0.30.0-1 (Debian apt) | none yet |
 | netgen | 6.2.2501+dfsg1-12 (Debian apt) | none yet |
-| nextpnr-ice40, nextpnr-ecp5 | 0.7-1 (Debian apt) | none yet |
+| nextpnr-ecp5 | 0.7-1 (Debian apt) | I-0026 (`analysis/i0026_bram_fit.py`, place-and-route on the LFE5U-25F) |
+| nextpnr-ice40 | 0.7-1 (Debian apt) | none yet |
 | pandoc | 3.1.11.1+ds-2 (Debian apt) | none yet |
 | cocotb | 2.1.0 (`.venv`) | `hardware/test/run.py` (simulation only, no result recorded) |
 | pandas | 3.1.2 (`.venv`) | I-0010 (`analysis/i0010_hoi_touch.py`, reading the force files) |
