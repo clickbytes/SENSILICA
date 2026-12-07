@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SENSILICA simulator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>SENSILICA simulator</h1>
+  <span id="status" class="muted">loading</span>
+  <span class="spacer"></span>
+  <span class="badge-l1" title="D-0004">L1: counted MACs and bytes, no energy, no timing</span>
+</header>
+<div id="layout">
+  <aside>
+    <label>Scenario <select id="scenario"></select></label>
+    <p id="description" class="muted"></p>
+
+    <fieldset><legend>Design A</legend>
+      <label>Operator <select id="a-op"><option value="dense">dense</option><option value="exact_delta">exact delta</option><option value="thr2_delta">thresholded delta</option></select></label>
+      <label>Weight bits <select id="a-bits"><option>2</option><option selected>4</option><option>8</option></select></label>
+      <label class="row"><input type="checkbox" id="a-res" checked> weights resident</label>
+    </fieldset>
+    <fieldset><legend><label class="row"><input type="checkbox" id="b-on" checked> Design B</label></legend>
+      <label>Operator <select id="b-op"><option value="dense" selected>dense</option><option value="exact_delta">exact delta</option><option value="thr2_delta">thresholded delta</option></select></label>
+      <label>Weight bits <select id="b-bits"><option>2</option><option selected>4</option><option>8</option></select></label>
+      <label class="row"><input type="checkbox" id="b-res" checked> weights resident</label>
+    </fieldset>
+
+    <table id="totals"></table>
+    <p class="muted small">Power is not modelled yet: blocks show counted MACs and bytes per second. An energy model with its source and assumptions is the next step; until then no watts are shown.</p>
+    <p class="muted small">Fidelity: <b class="fid counted">counted</b> from the analyses, <b class="fid assumed">assumed</b> placeholder, <b class="fid synthetic">synthetic</b> seeded input.</p>
+  </aside>
+  <main>
+    <div id="view-controls">
+      <button id="lvl0">Overview (L0)</button><button id="lvl1">Pipeline (L1)</button>
+      <span class="muted small">wheel: zoom, drag: pan</span>
+    </div>
+    <svg id="diagram" xmlns="http://www.w3.org/2000/svg"><g id="world"></g></svg>
+    <section id="timeline">
+      <div class="row">
+        <button id="play">Play</button>
+        <select id="speed"><option value="1">1x</option><option value="2">2x</option><option value="4" selected>4x</option><option value="10">10x</option></select>
+        <input type="range" id="slider" min="0" max="99" value="0">
+        <span id="clock" class="muted small"></span>
+        <select id="metric"><option value="macs_per_s">MAC/s</option><option value="bytes_per_s">bytes/s</option></select>
+      </div>
+      <svg id="chart" viewBox="0 0 1000 120" preserveAspectRatio="none"></svg>
+      <div class="small muted"><span id="ymax"></span> <span class="key a">A solid</span> <span class="key b">B dashed</span></div>
+    </section>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
