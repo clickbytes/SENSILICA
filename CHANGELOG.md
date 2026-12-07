@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.29.0 (2026-12-07)
+
 - [for] Counted work of seven execution models on the real streams: delta lowers MAC slots but, with weights resident, never bytes; frontier is stationary dense plus stationary thresholded delta; no energy or speed (C-0050, I-0029).
 
 ## 0.28.0 (2026-12-07)
