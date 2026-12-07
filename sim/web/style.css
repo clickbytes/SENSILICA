@@ -28,3 +28,5 @@ text.t { font-weight:600; font-size:13px; }
 rect.node { fill:#1a222d; stroke:#34414f; stroke-width:1.2; rx:8; }
 rect.group { fill:#141b24; stroke:#34414f; stroke-width:1.2; rx:14; stroke-dasharray:4 4; }
 path.edge { fill:none; stroke-linecap:round; }
+
+input[type=number] { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:4px; padding:3px 6px; font:inherit; width:100%; }

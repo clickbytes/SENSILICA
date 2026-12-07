@@ -10,6 +10,8 @@ import sys
 
 import numpy as np
 
+from . import energy as EN
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "analysis"))
@@ -114,7 +116,8 @@ def make_stream(sensor, seed, duration_s, index):
 
 
 def operator_counts(mode, X, bits, resident):
-    """(macs, bytes) per step of the operator on stream X, with the weight bytes set by the width and by residency."""
+    """(macs, bytes, other, weights) per step of the operator on stream X. `bytes` is the traffic of the byte model (weights only when streamed);
+    `other` is the input, reference, accumulator and state traffic; `weights` the weight bytes touched, whatever their residency."""
     steps, n = X.shape
     if mode == "dense":
         macs = np.full(steps, float(M * n))
@@ -122,7 +125,9 @@ def operator_counts(mode, X, bits, resident):
     else:
         thr, refresh = OPERATORS[mode]
         _, macs, byt = A.run_clip(X, B.int4(B.weights(n)), thr, None, refresh)
-    return macs, byt - macs * C.BW4 + (0.0 if resident else macs * bits / 8.0)
+    other = byt - macs * C.BW4
+    weights = macs * bits / 8.0
+    return macs, other + (0.0 if resident else weights), other, weights
 
 
 def _bins(per_step, rate, duration_s):
@@ -136,10 +141,14 @@ def _r(a):
     return [round(float(x), 3) for x in a]
 
 
-def _block(macs, byt):
-    return {"macs_per_s": _r(macs), "bytes_per_s": _r(byt), "avg_macs_per_s": round(float(np.mean(macs)), 3),
-            "avg_bytes_per_s": round(float(np.mean(byt)), 3), "peak_macs_per_s": round(float(np.max(macs)), 3),
-            "peak_bytes_per_s": round(float(np.max(byt)), 3)}
+def _block(macs, byt, pw=None, terms=None):
+    out = {"macs_per_s": _r(macs), "bytes_per_s": _r(byt), "avg_macs_per_s": round(float(np.mean(macs)), 3),
+           "avg_bytes_per_s": round(float(np.mean(byt)), 3), "peak_macs_per_s": round(float(np.max(macs)), 3),
+           "peak_bytes_per_s": round(float(np.max(byt)), 3)}
+    pw = np.zeros(NBINS) if pw is None else pw
+    out.update({"power_pw": _r(pw), "avg_power_pw": round(float(np.mean(pw)), 3), "peak_power_pw": round(float(np.max(pw)), 3),
+                "power_terms_pw": {k: round(float(np.mean(v)), 3) for k, v in (terms or {"mac": 0, "state": 0, "weight": 0}).items()}})
+    return out
 
 
 def _flow(byt):
@@ -173,26 +182,33 @@ def build_graph(sensors):
     return {"nodes": nodes, "edges": edges, "groups": groups}
 
 
-def simulate(sc, overrides=None):
-    """Runs a validated scenario. `overrides` may set operator mode, weight_bits and resident (a design under test)."""
+def simulate(sc, overrides=None, coeffs=None):
+    """Runs a validated scenario. `overrides` may set operator mode, weight_bits and resident (a design under test); `coeffs` the energy
+    coefficients of sim/energy.py. Power is the energy per second of the assumed model, in pW (pJ per second)."""
     sc = validate_scenario(sc)
     if overrides:
         sc["operator"].update(overrides)
         sc = validate_scenario(sc)
+    c = EN.coefficients(coeffs)
     op, dur, tick = sc["operator"], float(sc["duration_s"]), sc["decision_hz"]
     sensors = sc["sensors"]
     graph = build_graph(sensors)
     blocks, flows, activity = {}, {}, {}
     zeros = np.zeros(NBINS)
     ones = np.ones(NBINS)
+    e_buf = EN.tier_pj(8 * 1024, c)               # the small blocks hold their few bytes in the smallest tier
     for i, s in enumerate(sensors):
         n, rate = int(s["inputs"]), float(s["rate_hz"])
         X, a = make_stream(s, sc["seed"], dur, i)
-        macs, byt = operator_counts(op["mode"], X, op["weight_bits"], op["resident"])
+        macs, byt, other, wts = operator_counts(op["mode"], X, op["weight_bits"], op["resident"])
         frame = np.full(len(X), float(n * B.B_IN))
-        blocks["s%d" % i] = _block(zeros, _bins(frame, rate, dur))
-        blocks["f%d" % i] = _block(zeros, _bins(2 * frame, rate, dur))
-        blocks["o%d" % i] = _block(_bins(macs, rate, dur), _bins(byt, rate, dur))
+        e_state = EN.tier_pj(n * B.B_IN + n * B.B_STATE + M * B.B_OUT, c)
+        e_w = EN.weight_pj(M * n * op["weight_bits"] / 8.0, op["resident"], c)
+        terms = {"mac": _bins(macs * c["e_mac_pj"], rate, dur), "state": _bins(other * e_state, rate, dur), "weight": _bins(wts * e_w, rate, dur)}
+        blocks["s%d" % i] = _block(zeros, _bins(frame, rate, dur))                      # the transducer is outside the model (C-0055)
+        fb = _bins(2 * frame, rate, dur)
+        blocks["f%d" % i] = _block(zeros, fb, fb * EN.tier_pj(n * B.B_IN, c), {"mac": zeros, "state": fb * EN.tier_pj(n * B.B_IN, c), "weight": zeros})
+        blocks["o%d" % i] = _block(_bins(macs, rate, dur), _bins(byt, rate, dur), sum(terms.values()), terms)
         flows["e_s%d_f%d" % (i, i)] = _flow(_bins(frame, rate, dur))
         flows["e_f%d_o%d" % (i, i)] = _flow(_bins(frame, rate, dur))
         flows["e_o%d_net" % i] = _flow(ones * tick * M * B.B_OUT)
@@ -200,18 +216,25 @@ def simulate(sc, overrides=None):
     k = len(sensors)
     w = op["weight_bits"] / 8.0
     head_macs = float(HEAD_OUT * M * k)
-    head_bytes = M * B.B_OUT * k + HEAD_OUT * B.B_OUT + (0.0 if op["resident"] else head_macs * w)
-    blocks["net"] = _block(ones * tick * head_macs, ones * tick * head_bytes)
-    blocks["app"] = _block(zeros, ones * tick * APPRAISAL_BYTES)
-    blocks["sup"] = _block(zeros, ones * tick * SUPERVISOR_BYTES)
-    blocks["act"] = _block(zeros, ones * tick * ACTUATOR_BYTES)
+    head_other = float(M * B.B_OUT * k + HEAD_OUT * B.B_OUT)
+    head_bytes = head_other + (0.0 if op["resident"] else head_macs * w)
+    hterms = {"mac": ones * tick * head_macs * c["e_mac_pj"], "state": ones * tick * head_other * EN.tier_pj(head_other, c),
+              "weight": ones * tick * head_macs * w * EN.weight_pj(head_macs * w, op["resident"], c)}
+    blocks["net"] = _block(ones * tick * head_macs, ones * tick * head_bytes, sum(hterms.values()), hterms)
+    for bid, nbytes in (("app", APPRAISAL_BYTES), ("sup", SUPERVISOR_BYTES), ("act", ACTUATOR_BYTES)):
+        pw = ones * tick * nbytes * e_buf
+        blocks[bid] = _block(zeros, ones * tick * nbytes, pw, {"mac": zeros, "state": pw, "weight": zeros})
     flows["e_net_app"] = _flow(ones * tick * HEAD_OUT * B.B_OUT)
     flows["e_app_sup"] = _flow(ones * tick * APPRAISAL_BYTES)
     flows["e_sup_act"] = _flow(ones * tick * ACTUATOR_BYTES)
     tm = sum(np.array(b["macs_per_s"]) for b in blocks.values())
     tb = sum(np.array(b["bytes_per_s"]) for b in blocks.values())
+    tp = sum(np.array(b["power_pw"]) for b in blocks.values())
+    terms = {k: round(sum(b["power_terms_pw"][k] for b in blocks.values()), 3) for k in ("mac", "state", "weight")}
     return {"scenario": sc["id"], "title": sc["title"], "description": sc["description"], "duration_s": dur, "bin_s": dur / NBINS, "nbins": NBINS,
             "design": dict(op), "graph": graph, "blocks": blocks, "flows": flows, "activity": activity,
             "totals": {"macs_per_s": _r(tm), "bytes_per_s": _r(tb), "avg_macs_per_s": round(float(tm.mean()), 3), "avg_bytes_per_s": round(float(tb.mean()), 3),
-                       "peak_macs_per_s": round(float(tm.max()), 3), "peak_bytes_per_s": round(float(tb.max()), 3)},
-            "power": None, "level": "L1 counted MACs and bytes; no energy, no timing"}
+                       "peak_macs_per_s": round(float(tm.max()), 3), "peak_bytes_per_s": round(float(tb.max()), 3),
+                       "power_pw": _r(tp), "avg_power_pw": round(float(tp.mean()), 3), "peak_power_pw": round(float(tp.max()), 3)},
+            "power": {"model": EN.MODEL, "label": EN.label(c), "coefficients": c, "unit": "pW (pJ per second), dynamic energy only", "avg_terms_pw": terms},
+            "level": "L1 counted MACs and bytes; modelled energy (assumed, not measured); no timing"}

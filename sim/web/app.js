@@ -10,6 +10,17 @@ function fmt(v) {
   if (v >= 1e3) return (v / 1e3).toFixed(2) + " k";
   return v.toFixed(v < 10 ? 2 : 0);
 }
+function fmtP(pw) {   // pW (= pJ per second) to a readable unit
+  if (pw >= 1e6) return (pw / 1e6).toFixed(2) + " \u00b5W";
+  if (pw >= 1e3) return (pw / 1e3).toFixed(2) + " nW";
+  return pw.toFixed(pw < 10 ? 2 : 0) + " pW";
+}
+const E_DEFAULT = { "e-mac": "0.3", "e-res": "0", "e-mem": "1" };
+function energyQuery() { return `&e_mac_pj=${$("e-mac").value || 0}&e_resident_pj_per_byte=${$("e-res").value || 0}&e_mem_scale=${$("e-mem").value || 1}`; }
+function modelLabel() {
+  const own = Object.keys(E_DEFAULT).some((k) => +$(k).value !== +E_DEFAULT[k]);
+  const l = $("model-label"); l.textContent = own ? "own assumption" : "assumed model"; l.className = "fid " + (own ? "synthetic" : "assumed");
+}
 function el(tag, attrs, parent, text) {
   const e = document.createElementNS(NS, tag);
   for (const k in attrs || {}) e.setAttribute(k, attrs[k]);
@@ -21,7 +32,7 @@ function design(p) {
   return `operator=${$(p + "-op").value}&weight_bits=${$(p + "-bits").value}&resident=${$(p + "-res").checked ? 1 : 0}`;
 }
 async function run(p) {
-  const r = await fetch(`/api/run?scenario=${$("scenario").value}&${design(p)}`);
+  const r = await fetch(`/api/run?scenario=${$("scenario").value}&${design(p)}${energyQuery()}`);
   if (!r.ok) throw new Error((await r.json()).error);
   return r.json();
 }
@@ -75,7 +86,7 @@ function buildDiagram() {
     el("title", {}, grp, `${n.label}\nfidelity: ${n.fidelity}\n${n.note}`);
     el("text", { class: "t", x: n.x + 12, y: n.y + 19 }, grp, n.label);
     dom.nodes[n.id] = { m: el("text", { x: n.x + 12, y: n.y + 36 }, grp), b: el("text", { x: n.x + 12, y: n.y + 50 }, grp),
-                        p: el("text", { class: "m", x: n.x + 12, y: n.y + 63 }, grp, `${n.fidelity} - power: n/a`) };
+                        p: el("text", { class: "m", x: n.x + 12, y: n.y + 63 }, grp, n.fidelity) };
   });
   fit(level);
 }
@@ -108,12 +119,13 @@ function update() {
     const b = A.blocks[id], d = dom.nodes[id], pb = B && B.blocks[id];
     d.m.textContent = `${fmt(b.macs_per_s[i])} MAC/s` + (pb ? `  (B ${fmt(pb.macs_per_s[i])})` : "");
     d.b.textContent = `${fmt(b.bytes_per_s[i])} B/s` + (pb ? `  (B ${fmt(pb.bytes_per_s[i])})` : "");
+    d.p.textContent = `${fmtP(b.power_pw[i])}` + (pb ? ` (B ${fmtP(pb.power_pw[i])})` : "") + " *";
   }
   for (const id in dom.edges) flowStyle(dom.edges[id], A.flows[id].bytes_per_s[i]);
   A.graph.groups.forEach((gr) => {
     const sum = (k) => gr.nodes.reduce((s, n) => s + A.blocks[n][k][i], 0);
-    dom.groups[gr.id].t1.textContent = `${fmt(sum("macs_per_s"))} MAC/s`;
-    dom.groups[gr.id].t2.textContent = `${fmt(sum("bytes_per_s"))} B/s in blocks`;
+    dom.groups[gr.id].t1.textContent = `${fmt(sum("macs_per_s"))} MAC/s, ${fmtP(sum("power_pw"))}`;
+    dom.groups[gr.id].t2.textContent = `${fmt(sum("bytes_per_s"))} B/s in blocks (power assumed)`;
   });
   dom.gedges.forEach((ge) => {
     const inGroup = new Set(ge.from.nodes);
@@ -128,8 +140,13 @@ function totals() {
   const rows = [["", "A", ...(B ? ["B"] : [])], ["avg MAC/s", fmt(A.totals.avg_macs_per_s), ...(B ? [fmt(B.totals.avg_macs_per_s)] : [])],
     ["peak MAC/s", fmt(A.totals.peak_macs_per_s), ...(B ? [fmt(B.totals.peak_macs_per_s)] : [])],
     ["avg bytes/s", fmt(A.totals.avg_bytes_per_s), ...(B ? [fmt(B.totals.avg_bytes_per_s)] : [])],
-    ["peak bytes/s", fmt(A.totals.peak_bytes_per_s), ...(B ? [fmt(B.totals.peak_bytes_per_s)] : [])]];
-  if (B) rows.push(["B / A MAC", "", (B.totals.avg_macs_per_s / A.totals.avg_macs_per_s).toFixed(2)], ["B / A bytes", "", (B.totals.avg_bytes_per_s / A.totals.avg_bytes_per_s).toFixed(2)]);
+    ["peak bytes/s", fmt(A.totals.peak_bytes_per_s), ...(B ? [fmt(B.totals.peak_bytes_per_s)] : [])],
+    ["avg power*", fmtP(A.totals.avg_power_pw), ...(B ? [fmtP(B.totals.avg_power_pw)] : [])],
+    ["peak power*", fmtP(A.totals.peak_power_pw), ...(B ? [fmtP(B.totals.peak_power_pw)] : [])],
+    ["- MAC", fmtP(A.power.avg_terms_pw.mac), ...(B ? [fmtP(B.power.avg_terms_pw.mac)] : [])],
+    ["- state memory", fmtP(A.power.avg_terms_pw.state), ...(B ? [fmtP(B.power.avg_terms_pw.state)] : [])],
+    ["- weights", fmtP(A.power.avg_terms_pw.weight), ...(B ? [fmtP(B.power.avg_terms_pw.weight)] : [])]];
+  if (B) rows.push(["B / A MAC", "", (B.totals.avg_macs_per_s / A.totals.avg_macs_per_s).toFixed(2)], ["B / A bytes", "", (B.totals.avg_bytes_per_s / A.totals.avg_bytes_per_s).toFixed(2)], ["B / A power*", "", (B.totals.avg_power_pw / A.totals.avg_power_pw).toFixed(2)]);
   $("totals").innerHTML = rows.map((r, i) => `<tr>${r.map((c) => (i === 0 ? `<th>${c}</th>` : `<td>${c}</td>`)).join("")}</tr>`).join("");
 }
 function drawChart() {
@@ -140,7 +157,7 @@ function drawChart() {
   el("polyline", { points: pts(sa), fill: "none", stroke: "#4cc2ff", "stroke-width": 1.6, "vector-effect": "non-scaling-stroke" }, svg);
   if (B) el("polyline", { points: pts(sb), fill: "none", stroke: "#ffb454", "stroke-width": 1.6, "stroke-dasharray": "5 4", "vector-effect": "non-scaling-stroke" }, svg);
   el("line", { id: "cursor", x1: 0, x2: 0, y1: 0, y2: 120, stroke: "#dbe3ee", "stroke-width": 1, "vector-effect": "non-scaling-stroke" }, svg);
-  $("ymax").textContent = `max ${fmt(mx)} ${m === "macs_per_s" ? "MAC/s" : "B/s"}`;
+  $("ymax").textContent = m === "power_pw" ? `max ${fmtP(mx)} (assumed model)` : `max ${fmt(mx)} ${m === "macs_per_s" ? "MAC/s" : "B/s"}`;
 }
 
 // ---- interaction ----
@@ -161,7 +178,8 @@ $("lvl0").onclick = () => setLevel(0); $("lvl1").onclick = () => setLevel(1);
 $("play").onclick = () => { playing = !playing; $("play").textContent = playing ? "Pause" : "Play"; last = performance.now(); };
 $("slider").oninput = (e) => { ti = +e.target.value; update(); };
 $("metric").onchange = drawChart;
-["scenario", "a-op", "a-bits", "a-res", "b-on", "b-op", "b-bits", "b-res"].forEach((id) => ($(id).onchange = refresh));
+["scenario", "a-op", "a-bits", "a-res", "b-on", "b-op", "b-bits", "b-res", "e-mac", "e-res", "e-mem"].forEach((id) => ($(id).onchange = () => { modelLabel(); refresh(); }));
+$("e-reset").onclick = () => { for (const k in E_DEFAULT) $(k).value = E_DEFAULT[k]; modelLabel(); refresh(); };
 window.addEventListener("resize", () => { if (A) fit(level); });   // keep the chosen level
 function frame(now) {
   const dt = Math.min(0.1, (now - last) / 1000); last = now; phase += dt;

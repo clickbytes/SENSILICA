@@ -89,8 +89,8 @@ class Costs(unittest.TestCase):
         self.assertEqual(len(macs), E.NBINS)
         quiet, burst = sum(macs[0:20]) / 20, sum(macs[27:33]) / 6
         self.assertGreater(burst, 5 * quiet)
-        self.assertIsNone(r["power"])
-        self.assertIn("no energy", r["level"])
+        self.assertEqual(r["power"]["label"], "assumed model")
+        self.assertIn("not measured", r["level"])
         self.assertTrue(all(n["fidelity"] in ("counted", "assumed", "synthetic") for n in r["graph"]["nodes"]))
 
 

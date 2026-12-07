@@ -61,3 +61,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0053](../claims/C-0053.md) | Assumed energy of one MAC is 0.3 pJ | assumption | assumed | unknown | not compared |
 | [C-0054](../claims/C-0054.md) | Assumed energy per byte by memory tier is the 45 nm cache and DRAM figures of one source | assumption | assumed | unknown | not compared |
 | [C-0055](../claims/C-0055.md) | Assumed weights held in the array cost nothing per use, and only dynamic energy is counted | assumption | assumed | unknown | not compared |
+| [C-0056](../claims/C-0056.md) | Under the assumed 45 nm model thresholded delta uses less modelled energy than dense on three of five scenarios and more on noisy audio; the sign follows the MAC-to-memory energy ratio | computation | computed | unknown | not compared |
