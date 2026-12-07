@@ -96,6 +96,6 @@ None.
 
 ## Latest released changes
 
-**0.25.0 (2026-12-07)**
+**0.26.0 (2026-12-07)**
 
-- [neutral] On real audio, touch and DIGIT, int4 weights and three dropped input bits stay within tolerance (audio is the tight task) and the exact accumulator needs 18 to 21 bits, against 32 in the RTL; Q-0008's arithmetic part answered for these tasks (C-0044, I-0025).
+- [for] A delta engine with block-RAM weights is bit-exact against numpy and the 64 by 1024 layer fits an ECP5-25F with 15 block RAMs and place-and-route completing, only with the multipliers in LUTs (16,703 of 24,288 LUT4), not with DSP blocks (64 against 28); no timing, no power (C-0045, C-0046, I-0026).
