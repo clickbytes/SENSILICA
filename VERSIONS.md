@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.32.0 | 2026-12-07 | [I-0032](iterations/I-0032.md) | Q-0004 Which compute families dominate under matched workloads? | C-0056 recorded as computed. | no | neutral | [v0.32.0](https://github.com/clickbytes/SENSILICA/tree/v0.32.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.32.0) |
 | 0.31.0 | 2026-12-07 | [I-0031](iterations/I-0031.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0052 recorded as computed. | no | neutral | [v0.31.0](https://github.com/clickbytes/SENSILICA/tree/v0.31.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.31.0) |
 | 0.30.0 | 2026-12-07 | [I-0030](iterations/I-0030.md) | Q-0004 Which compute families dominate under matched workloads? | C-0051 recorded as computed. | no | neutral | [v0.30.0](https://github.com/clickbytes/SENSILICA/tree/v0.30.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.30.0) |
 | 0.29.0 | 2026-12-07 | [I-0029](iterations/I-0029.md) | Q-0004 Which compute families dominate under matched workloads? | C-0050 recorded as computed. | no | for | [v0.29.0](https://github.com/clickbytes/SENSILICA/tree/v0.29.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.29.0) |
@@ -38,4 +39,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-06 | [I-0002](iterations/I-0002.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0009 to C-0012 are recorded, all `computed` at level L1. | no | neutral | [v0.2.0](https://github.com/clickbytes/SENSILICA/tree/v0.2.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-06 | [I-0001](iterations/I-0001.md) | Q-0001 What is the initial falsifiable hypothesis? | D-0002 adopts the initial formulation; D-0003 adopts the LIFE doctrine; D-0004 separates evidence fidelity. | yes | neutral | [v0.1.0](https://github.com/clickbytes/SENSILICA/tree/v0.1.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.1.0) |
 
-In progress: version 0.32.0, on the branch `version/0.32`; not released.
+No version is in progress.

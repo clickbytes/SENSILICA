@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.32.0 (2026-12-07)
+
 - [neutral] Under an assumed 45 nm dynamic-energy model, thresholded delta uses less modelled energy than dense on three of five scenarios and more on noisy audio; the ranking follows the MAC-to-memory energy ratio. The simulator shows power per block, labelled as an assumed model (C-0056, I-0032, D-0013).
 
 ## 0.31.0 (2026-12-07)
