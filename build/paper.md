@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.28.0** · a research programme, not peer reviewed
+**Version 0.29.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -84,6 +84,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0047](../claims/C-0047.md) | Fusing force and DIGIT does not beat force alone on open versus close, and loses 5 to 7 points at 4 to 10 times the counted MACs | computation | computed | unknown | not compared |
 | [C-0048](../claims/C-0048.md) | On touch the open-versus-close task needs far fewer values per second than the six channels at 100 Hz, with force alone enough and torque alone not | computation | computed | unknown | not compared |
 | [C-0049](../claims/C-0049.md) | On audio, 16 mel bands at a quarter of the frames stay within one point of 64 bands at full rate, and fewer bands raise accuracy of the random int4 operator | computation | computed | unknown | not compared |
+| [C-0050](../claims/C-0050.md) | With the weights resident no delta model moves fewer bytes than dense on touch, DIGIT or audio; delta lowers MAC slots only, and SIMD-16 padding costs 2.7 times on a 6-input stream | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
