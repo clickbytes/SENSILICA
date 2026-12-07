@@ -1,0 +1,3 @@
+variant,yosys_lut4,yosys_l6mux21,yosys_pfumx,flip_flops,dp16kd,mult18x18d,nextpnr_lut4,nextpnr_dp16kd,nextpnr_mult18x18d,nextpnr_io,pnr_completed,pnr_error,reported_mhz_unconstrained
+default_dsp,1895,21,168,2327,15,64,3441,15,64,85,0,"Unable to place cell 'acc_TRELLIS_FF_Q_143_DI_CCU2C_S0_A0_MULT18X18D_P0', no BELs remaining to implement cell type 'MULT",
+nodsp_posthoc,15157,3456,5164,2327,15,0,16703,15,0,85,1,,54.42

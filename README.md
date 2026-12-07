@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0025](iterations/I-0025.md) How narrow can the weights and the input be on real audio, touch and DIGIT
+- Last closed iteration: [I-0026](iterations/I-0026.md) A delta engine with block-RAM weights for the 64 by 1024 layer: bit-exactness and fit on the ECP5-25F
   - Question: [Q-0008](questions/Q-0008.md) Which integer arithmetic and memory architecture are sufficient?
-  - Decision: C-0044 recorded as computed.
-  - Direction of its changes: neutral
-- Under way: [I-0026](iterations/I-0026.md) A delta engine with block-RAM weights for the 64 by 1024 layer: bit-exactness and fit on the ECP5-25F · running · on the branch `version/0.26`
+  - Decision: C-0045 and C-0046 recorded as computed.
+  - Direction of its changes: for
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.27`
@@ -38,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-43 claims stand: 1 assumed, 35 computed, 7 open.
+45 claims stand: 1 assumed, 37 computed, 7 open.
 
 No claim is derived yet.
 
@@ -85,6 +84,8 @@ No claim is derived yet.
 - [C-0042](claims/C-0042.md) · computation, computed · The real inputs of the analyses of I-0007 to I-0023 are fixed in `data/inputs.tsv`: the Speech Commands v0.02 archive (2,428,923,189 bytes), whose SHA-256 recomputed on the local copy equals the value recorded in S-0017, and the 218 files…
 - [C-0043](claims/C-0043.md) · computation, computed · On the real recordings of I-0007 and I-0013, relative to the dense int4 operator (1.0), thresholded delta (threshold 2, refresh 64) executed 0.905, 0.438 and 0.156 of the MACs and moved 1.207, 1.302 and 0.411 of the bytes on audio (Speech…
 - [C-0044](claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi!
+- [C-0045](claims/C-0045.md) · computation, computed · `hardware/rtl/delta_engine_bram.sv` (int4 weight indices in a memory of N words of M x 4 bits read one column per update, M accumulators of 24 bits, one update per cycle, a result lane read through an index) produced accumulators equal to…
+- [C-0046](claims/C-0046.md) · computation, computed · With Yosys 0.52 `synth_ecp5` the 64 by 1024 `delta_engine_bram` synthesises in about four seconds, maps the 256 kbit weight memory to 15 DP16KD block RAMs and uses 2,327 flip-flops.
 
 ## What is open, and who has to move it
 

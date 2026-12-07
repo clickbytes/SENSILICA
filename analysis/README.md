@@ -36,6 +36,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | C-0041 | `analysis/i0023_fpga_fit.py` | the RTL of `hardware/rtl` | `python analysis/i0023_fpga_fit.py` (yosys, about fifteen minutes) writes `analysis/results/i0023_summary.csv`; `python -m unittest tests.test_i0023` | utilisation of the core and the delta engine on iCE40 and ECP5 (counts only) |
 | C-0042, C-0043 | `analysis/i0024_inputs.py` | `data/inputs.tsv`; the saved tables of I-0007 and I-0013 | `python analysis/i0024_inputs.py --register --hoi DIR --speech ARCHIVE` / `--verify` / `--verdicts`; `python -m unittest tests.test_i0024` | the real inputs by SHA-256; the real-data verdict on C-0009, C-0011, C-0012 |
 | C-0044 | `analysis/i0025_widths.py` | Speech Commands, Hoi! touch and DIGIT (outside the repository), seed-7 weights | `python analysis/i0025_widths.py --speech DIR --hoi DIR --cache DIR` writes `analysis/results/i0025_summary.csv`; `python -m unittest tests.test_i0025` | weight and input widths within tolerance, accumulator bits |
+| C-0046 | `analysis/i0026_bram_fit.py` | `hardware/rtl/delta_engine_bram.sv` | `python analysis/i0026_bram_fit.py` (yosys, nextpnr-ecp5, about two minutes) writes `analysis/results/i0026_summary.csv`; `python -m unittest tests.test_delta_engine_bram` | the 64 by 1024 engine: block RAM, DSP and LUT use, place-and-route completion |
 
 Prior conversation results remain unverified until their executable artifacts and inputs are available.
 

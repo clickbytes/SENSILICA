@@ -38,6 +38,12 @@ The formal run found a real fault in the first draft: a SystemVerilog size cast 
 
 **What it does not cover.** No clock or reset fault, no timing, no weight-update array, no physical attacker (D-0006); 509 generic cells in Yosys, no library, no area, no power.
 
+## The block-RAM delta engine (Q-0008, C-0045, C-0046)
+
+`rtl/delta_engine_bram.sv` keeps the int4 weight indices of an M by N operator in a memory read one column per update (a block RAM on ECP5), adds weight x delta into M 24-bit accumulators, one update per cycle with two cycles of latency, and reads a result through a lane index. `test/tb_delta_engine_bram.sv` and `python -m unittest tests.test_delta_engine_bram` compare it with numpy at 8 by 16 and 64 by 1024 (iverilog). `python analysis/i0026_bram_fit.py` runs `synth_ecp5` and `nextpnr-ecp5` (LFE5U-25F): 15 DP16KD, and place-and-route completes only with the multipliers in LUTs (`-nodsp`), 16,703 of 24,288 LUT4; the default mapping needs 64 DSP blocks against 28.
+
+**What it does not cover.** No timing constraint (the frequency nextpnr prints is not a result), no power, no second layer or change detector, no board, no ASIC memory.
+
 ## Synthesis smoke test (stage 14 preview, not a result)
 
 `yosys -p "read_verilog -sv rtl/safety_supervisor.sv; synth -top safety_supervisor; stat"` reads and synthesises the supervisor (110 generic cells in Yosys 0.52). `delta_engine` with `M=8, N=16` also synthesises (about 12 000 generic cells, mostly the weight register array that an SRAM would replace). These are generic-cell counts: no library, no timing, no area, no power.
