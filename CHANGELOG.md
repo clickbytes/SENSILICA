@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.31.0 (2026-12-07)
+
 - [neutral] On one CPU in numpy, exact delta beats dense in wall time only on wide sparse streams and loses at 6 inputs and at full activity; seeded synthetic streams with a SHA-256 manifest (C-0052, I-0031, T-0002 narrowed).
 
 ## 0.30.0 (2026-12-07)

@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.31.0**, in progress, draft: this is not a release. The last released version is 0.30.0, on 2026-12-07.
+**Version 0.31.0**, released 2026-12-07.
 
 ## What is happening now
 
@@ -104,13 +104,13 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.31.0 | 2026-12-07 | [I-0031](iterations/I-0031.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0052 recorded as computed. | no | neutral | [v0.31.0](https://github.com/clickbytes/SENSILICA/tree/v0.31.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.31.0) |
 | 0.30.0 | 2026-12-07 | [I-0030](iterations/I-0030.md) | Q-0004 Which compute families dominate under matched workloads? | C-0051 recorded as computed. | no | neutral | [v0.30.0](https://github.com/clickbytes/SENSILICA/tree/v0.30.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.30.0) |
 | 0.29.0 | 2026-12-07 | [I-0029](iterations/I-0029.md) | Q-0004 Which compute families dominate under matched workloads? | C-0050 recorded as computed. | no | for | [v0.29.0](https://github.com/clickbytes/SENSILICA/tree/v0.29.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.29.0) |
 | 0.28.0 | 2026-12-07 | [I-0028](iterations/I-0028.md) | Q-0003 What is the minimum useful sensory interface? | C-0048 and C-0049 recorded as computed. | no | for | [v0.28.0](https://github.com/clickbytes/SENSILICA/tree/v0.28.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.28.0) |
 | 0.27.0 | 2026-12-07 | [I-0027](iterations/I-0027.md) | Q-0005 Does cross-modal fusion beat independent pipelines? | C-0047 recorded as computed. | no | against | [v0.27.0](https://github.com/clickbytes/SENSILICA/tree/v0.27.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.27.0) |
-| 0.26.0 | 2026-12-07 | [I-0026](iterations/I-0026.md) | Q-0008 Which integer arithmetic and memory architecture are sufficient? | C-0045 and C-0046 recorded as computed. | no | for | [v0.26.0](https://github.com/clickbytes/SENSILICA/tree/v0.26.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.26.0) |
 
-The 5 newest of 30. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 31. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
