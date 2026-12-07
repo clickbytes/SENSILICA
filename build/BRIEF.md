@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 49: 1 assumed, 40 computed, 7 open, 1 refuted |
+| Claims | 50: 1 assumed, 41 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 29: 1 running, 28 closed |
+| Iterations | 29: 29 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 14 against, 9 for, 13 neutral |
+| Changes, by the way each cut | 14 against, 10 for, 13 neutral |
 
 ## What has been overturned
 
@@ -72,6 +72,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0047](../claims/C-0047.md) · computation, computed · On the 322 open-or-close windows of the Hoi! gripper that have both a force and torque recording and a left DIGIT recording (leave-locations-out five-fold over 17 locations), force and torque alone classified 0.898, DIGIT alone 0.547, early fusion (the two 96…
 - [C-0048](../claims/C-0048.md) · computation, computed · On Hoi! force and torque (322 open or close windows, 17 locations, leave-locations-out five-fold, the int4 operator of the earlier iterations restricted to the chosen channels), 23 of the 63 channel subsets were within the 3-point tolerance of all six channel…
 - [C-0049](../claims/C-0049.md) · computation, computed · On Speech Commands (35 words, 11,005 test clips, the int4 operator of the earlier iterations on the log-mel features of I-0007, bands and frames truncated by keeping every k-th), the 64-band, 98-frame baseline had 0.433. Keeping every second band (32) gave 0.…
+- [C-0050](../claims/C-0050.md) · computation, computed · For seven execution models counted on the real streams (Hoi! touch 6 inputs at 100 Hz, DIGIT 256 inputs at 20 Hz, 300 Speech Commands clips with 64 inputs at 98 Hz; operator y = W x, 32 outputs, int4), SIMD-16 raised the dense MAC slots 2.67 times on touch (p…
 
 ## Open questions
 
@@ -90,7 +91,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0029](../iterations/I-0029.md) · running · Counted work of execution models on the real streams: MAC slots and bytes, with the weights resident or not · on Q-0004
+None.
 
 ## What waits for a decision or for someone outside
 
