@@ -4,7 +4,7 @@
 
 clickbytes
 
-**Version 0.30.0** · a research programme, not peer reviewed
+**Version 0.31.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -86,6 +86,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0049](../claims/C-0049.md) | On audio, 16 mel bands at a quarter of the frames stay within one point of 64 bands at full rate, and fewer bands raise accuracy of the random int4 operator | computation | computed | unknown | not compared |
 | [C-0050](../claims/C-0050.md) | With the weights resident no delta model moves fewer bytes than dense on touch, DIGIT or audio; delta lowers MAC slots only, and SIMD-16 padding costs 2.7 times on a 6-input stream | computation | computed | unknown | not compared |
 | [C-0051](../claims/C-0051.md) | A 54-design genome with a resident-weight budget and a seeded Pareto search reproduces the I-0029 counts, but its cost model has no width or lane term for resident or delta designs | computation | computed | unknown | not compared |
+| [C-0052](../claims/C-0052.md) | On one CPU in numpy exact delta is faster than dense only for a wide, sparse stream: 0.29 to 0.5 times the time at 1024 inputs and at most 10 per cent changing, slower at 6 inputs and at full activity | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

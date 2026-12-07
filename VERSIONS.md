@@ -6,6 +6,7 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.31.0 | 2026-12-07 | [I-0031](iterations/I-0031.md) | Q-0002 Do incremental operators help on bounded sensory workloads? | C-0052 recorded as computed. | no | neutral | [v0.31.0](https://github.com/clickbytes/SENSILICA/tree/v0.31.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.31.0) |
 | 0.30.0 | 2026-12-07 | [I-0030](iterations/I-0030.md) | Q-0004 Which compute families dominate under matched workloads? | C-0051 recorded as computed. | no | neutral | [v0.30.0](https://github.com/clickbytes/SENSILICA/tree/v0.30.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.30.0) |
 | 0.29.0 | 2026-12-07 | [I-0029](iterations/I-0029.md) | Q-0004 Which compute families dominate under matched workloads? | C-0050 recorded as computed. | no | for | [v0.29.0](https://github.com/clickbytes/SENSILICA/tree/v0.29.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.29.0) |
 | 0.28.0 | 2026-12-07 | [I-0028](iterations/I-0028.md) | Q-0003 What is the minimum useful sensory interface? | C-0048 and C-0049 recorded as computed. | no | for | [v0.28.0](https://github.com/clickbytes/SENSILICA/tree/v0.28.0) | [notes](https://github.com/clickbytes/SENSILICA/releases/tag/v0.28.0) |
