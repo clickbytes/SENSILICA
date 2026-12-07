@@ -21,11 +21,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0026](iterations/I-0026.md) A delta engine with block-RAM weights for the 64 by 1024 layer: bit-exactness and fit on the ECP5-25F
-  - Question: [Q-0008](questions/Q-0008.md) Which integer arithmetic and memory architecture are sufficient?
-  - Decision: C-0045 and C-0046 recorded as computed.
-  - Direction of its changes: for
-- Under way: [I-0027](iterations/I-0027.md) Does fusing force and torque with DIGIT beat the better single modality, at what counted cost · running · on the branch `version/0.27`
+- Last closed iteration: [I-0027](iterations/I-0027.md) Does fusing force and torque with DIGIT beat the better single modality, at what counted cost
+  - Question: [Q-0005](questions/Q-0005.md) Does cross-modal fusion beat independent pipelines?
+  - Decision: C-0047 recorded as computed.
+  - Direction of its changes: against
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.28`
@@ -38,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-45 claims stand: 1 assumed, 37 computed, 7 open.
+46 claims stand: 1 assumed, 38 computed, 7 open.
 
 No claim is derived yet.
 
@@ -87,6 +86,7 @@ No claim is derived yet.
 - [C-0044](claims/C-0044.md) · computation, computed · For the dense integer operator y = W x of 32 outputs on three real tasks (Speech Commands, 35 words, 11,005 test clips; Hoi!
 - [C-0045](claims/C-0045.md) · computation, computed · `hardware/rtl/delta_engine_bram.sv` (int4 weight indices in a memory of N words of M x 4 bits read one column per update, M accumulators of 24 bits, one update per cycle, a result lane read through an index) produced accumulators equal to…
 - [C-0046](claims/C-0046.md) · computation, computed · With Yosys 0.52 `synth_ecp5` the 64 by 1024 `delta_engine_bram` synthesises in about four seconds, maps the 256 kbit weight memory to 15 DP16KD block RAMs and uses 2,327 flip-flops.
+- [C-0047](claims/C-0047.md) · computation, computed · On the 322 open-or-close windows of the Hoi!
 
 ## What is open, and who has to move it
 

@@ -52,3 +52,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0044](../claims/C-0044.md) | On real audio, touch and DIGIT int4 weights and three dropped input bits are enough, and an 18 to 21 bit accumulator holds the exact output | computation | computed | unknown | not compared |
 | [C-0045](../claims/C-0045.md) | A delta engine with block-RAM weights is bit-exact against numpy at 8 by 16 and 64 by 1024 with two cycles of latency | computation | computed | unknown | not compared |
 | [C-0046](../claims/C-0046.md) | The 64 by 1024 delta engine fits an ECP5-25F with 15 block RAMs only without DSP multipliers: 16,703 of 24,288 LUT4, place-and-route completes | computation | computed | unknown | not compared |
+| [C-0047](../claims/C-0047.md) | Fusing force and DIGIT does not beat force alone on open versus close, and loses 5 to 7 points at 4 to 10 times the counted MACs | computation | computed | unknown | not compared |

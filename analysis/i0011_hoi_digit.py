@@ -69,7 +69,7 @@ def windows(data):
                     excluded["outside"] += 1
                     continue
                 q = np.stack([small(z.read(names[int(s)])) for s in sel])
-                out.append(dict(loc=loc, label=1 if v["single_word_description"] == "open" else 0, q=q))
+                out.append(dict(loc=loc, label=1 if v["single_word_description"] == "open" else 0, q=q, key=(loc, idx, int(v["start_ns"]))))
     return locs, out, excluded
 
 

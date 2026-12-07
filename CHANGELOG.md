@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [against] Fusing Hoi! force and torque with the left DIGIT image does not beat force alone for open versus close: early and late fusion lose 7.5 and 5.3 points and cost 4.0 to 9.5 times the MACs; the second modality is near chance (C-0047, I-0027).
+
 ## 0.26.0 (2026-12-07)
 
 - [for] A delta engine with block-RAM weights is bit-exact against numpy and the 64 by 1024 layer fits an ECP5-25F with 15 block RAMs and place-and-route completing, only with the multipliers in LUTs (16,703 of 24,288 LUT4), not with DSP blocks (64 against 28); no timing, no power (C-0045, C-0046, I-0026).
