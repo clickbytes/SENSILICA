@@ -101,6 +101,6 @@ None.
 
 ## Latest released changes
 
-**0.29.0 (2026-12-07)**
+**0.30.0 (2026-12-07)**
 
-- [for] Counted work of seven execution models on the real streams: delta lowers MAC slots but, with weights resident, never bytes; frontier is stationary dense plus stationary thresholded delta; no energy or speed (C-0050, I-0029).
+- [neutral] A bounded architecture genome with a resident-weight budget and a seeded Pareto search over counted cost reproduces the I-0029 counts; its cost model has ties that make width and lanes free in some designs (C-0051, I-0030, T-0003 narrowed).
