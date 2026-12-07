@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 47: 1 assumed, 38 computed, 7 open, 1 refuted |
+| Claims | 49: 1 assumed, 40 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 28: 1 running, 27 closed |
+| Iterations | 28: 28 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 14 against, 8 for, 13 neutral |
+| Changes, by the way each cut | 14 against, 9 for, 13 neutral |
 
 ## What has been overturned
 
@@ -70,6 +70,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0045](../claims/C-0045.md) · computation, computed · `hardware/rtl/delta_engine_bram.sv` (int4 weight indices in a memory of N words of M x 4 bits read one column per update, M accumulators of 24 bits, one update per cycle, a result lane read through an index) produced accumulators equal to the numpy reference…
 - [C-0046](../claims/C-0046.md) · computation, computed · With Yosys 0.52 `synth_ecp5` the 64 by 1024 `delta_engine_bram` synthesises in about four seconds, maps the 256 kbit weight memory to 15 DP16KD block RAMs and uses 2,327 flip-flops. With the default multiplier mapping it uses 1,895 LUT4 and 64 MULT18X18D bloc…
 - [C-0047](../claims/C-0047.md) · computation, computed · On the 322 open-or-close windows of the Hoi! gripper that have both a force and torque recording and a left DIGIT recording (leave-locations-out five-fold over 17 locations), force and torque alone classified 0.898, DIGIT alone 0.547, early fusion (the two 96…
+- [C-0048](../claims/C-0048.md) · computation, computed · On Hoi! force and torque (322 open or close windows, 17 locations, leave-locations-out five-fold, the int4 operator of the earlier iterations restricted to the chosen channels), 23 of the 63 channel subsets were within the 3-point tolerance of all six channel…
+- [C-0049](../claims/C-0049.md) · computation, computed · On Speech Commands (35 words, 11,005 test clips, the int4 operator of the earlier iterations on the log-mel features of I-0007, bands and frames truncated by keeping every k-th), the 64-band, 98-frame baseline had 0.433. Keeping every second band (32) gave 0.…
 
 ## Open questions
 
@@ -88,7 +90,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0028](../iterations/I-0028.md) · running · The smallest useful sensory interface for touch and audio: channels, rate, bands · on Q-0003
+None.
 
 ## What waits for a decision or for someone outside
 

@@ -38,6 +38,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | C-0044 | `analysis/i0025_widths.py` | Speech Commands, Hoi! touch and DIGIT (outside the repository), seed-7 weights | `python analysis/i0025_widths.py --speech DIR --hoi DIR --cache DIR` writes `analysis/results/i0025_summary.csv`; `python -m unittest tests.test_i0025` | weight and input widths within tolerance, accumulator bits |
 | C-0046 | `analysis/i0026_bram_fit.py` | `hardware/rtl/delta_engine_bram.sv` | `python analysis/i0026_bram_fit.py` (yosys, nextpnr-ecp5, about two minutes) writes `analysis/results/i0026_summary.csv`; `python -m unittest tests.test_delta_engine_bram` | the 64 by 1024 engine: block RAM, DSP and LUT use, place-and-route completion |
 | C-0047 | `analysis/i0027_fusion.py` | Hoi! force and torque and DIGIT (outside the repository), seed-7 weights, torch seed 0 | `python analysis/i0027_fusion.py --data DIR` writes `analysis/results/i0027_summary.csv`; `python -m unittest tests.test_i0027` | fusion accuracy against the better single modality, counted MACs per second |
+| C-0048, C-0049 | `analysis/i0028_interface.py` | Hoi! force and torque and Speech Commands (outside the repository), seed-7 weights | `python analysis/i0028_interface.py --speech DIR --hoi DIR --cache DIR` writes `analysis/results/i0028_summary.csv`; `python -m unittest tests.test_i0028` | smallest interface within tolerance: touch channels and rate, audio bands and frames |
 
 Prior conversation results remain unverified until their executable artifacts and inputs are available.
 
