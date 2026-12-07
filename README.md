@@ -21,12 +21,11 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0030](iterations/I-0030.md) A bounded architecture genome with a reproducible Pareto search over counted cost, checked against the counts of I-0029
-  - Question: [Q-0004](questions/Q-0004.md) Which compute families dominate under matched workloads?
-  - Decision: C-0051 recorded as computed.
+- Last closed iteration: [I-0031](iterations/I-0031.md) A reproducible synthetic-stream harness with a manifest and a single-thread CPU baseline: dense against delta wall time
+  - Question: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
+  - Decision: C-0052 recorded as computed.
   - Direction of its changes: neutral
-- Under way: [I-0031](iterations/I-0031.md) A reproducible synthetic-stream harness with a manifest and a single-thread CPU baseline: dense against delta wall time · running · on the branch `version/0.31`
-- Recommended next: [Q-0003](questions/Q-0003.md) What is the minimum useful sensory interface?
+- Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
   - To be worked on the branch `version/0.32`
 
@@ -38,7 +37,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-50 claims stand: 1 assumed, 42 computed, 7 open.
+51 claims stand: 1 assumed, 43 computed, 7 open.
 
 No claim is derived yet.
 
@@ -92,6 +91,7 @@ No claim is derived yet.
 - [C-0049](claims/C-0049.md) · computation, computed · On Speech Commands (35 words, 11,005 test clips, the int4 operator of the earlier iterations on the log-mel features of I-0007, bands and frames truncated by keeping every k-th), the 64-band, 98-frame baseline had 0.433.
 - [C-0050](claims/C-0050.md) · computation, computed · For seven execution models counted on the real streams (Hoi!
 - [C-0051](claims/C-0051.md) · computation, computed · `analysis/i0030_genome.py` defines a genome of four fields (operator, SIMD lanes, weight width, weights resident or streamed; 54 designs per stream), validates it (an unknown value raises), applies a resource bound (resident weights must f…
+- [C-0052](claims/C-0052.md) · computation, computed · Sixteen seeded synthetic integer streams (n = 6, 64, 256, 1024 inputs; activity 0.01, 0.1, 0.5, 1.0; 2,000 steps; seed 0) reproduce byte for byte (SHA-256 manifest, `analysis/results/i0031_manifest.csv`) and differ for seed 1.
 
 ## What is open, and who has to move it
 
