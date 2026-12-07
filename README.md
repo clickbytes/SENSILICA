@@ -17,7 +17,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.28.0**, released 2026-12-07.
+**Version 0.29.0**, in progress, draft: this is not a release. The last released version is 0.28.0, on 2026-12-07.
 
 ## What is happening now
 
@@ -25,9 +25,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0003](questions/Q-0003.md) What is the minimum useful sensory interface?
   - Decision: C-0048 and C-0049 recorded as computed.
   - Direction of its changes: for
+- Under way: [I-0029](iterations/I-0029.md) Counted work of execution models on the real streams: MAC slots and bytes, with the weights resident or not · running · on the branch `version/0.29`
 - Recommended next: [Q-0002](questions/Q-0002.md) Do incremental operators help on bounded sensory workloads?
   - Needs: data
-  - To be worked on the branch `version/0.29`
+  - To be worked on the branch `version/0.30`
 
 ## What has been overturned
 
