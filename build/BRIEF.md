@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 50: 1 assumed, 41 computed, 7 open, 1 refuted |
+| Claims | 51: 1 assumed, 42 computed, 7 open, 1 refuted |
 | Questions | 10 open or proposed, of 26 |
 | Decisions | 10 in force, 2 superseded |
-| Iterations | 30: 1 running, 29 closed |
+| Iterations | 30: 30 closed |
 | Sources | 26: 1 abstract, 14 extract, 3 secondary, 8 not read |
 | Open tasks | 7, of which 2 wait for a decision or for someone outside |
-| Changes, by the way each cut | 14 against, 10 for, 13 neutral |
+| Changes, by the way each cut | 14 against, 10 for, 14 neutral |
 
 ## What has been overturned
 
@@ -73,6 +73,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0048](../claims/C-0048.md) · computation, computed · On Hoi! force and torque (322 open or close windows, 17 locations, leave-locations-out five-fold, the int4 operator of the earlier iterations restricted to the chosen channels), 23 of the 63 channel subsets were within the 3-point tolerance of all six channel…
 - [C-0049](../claims/C-0049.md) · computation, computed · On Speech Commands (35 words, 11,005 test clips, the int4 operator of the earlier iterations on the log-mel features of I-0007, bands and frames truncated by keeping every k-th), the 64-band, 98-frame baseline had 0.433. Keeping every second band (32) gave 0.…
 - [C-0050](../claims/C-0050.md) · computation, computed · For seven execution models counted on the real streams (Hoi! touch 6 inputs at 100 Hz, DIGIT 256 inputs at 20 Hz, 300 Speech Commands clips with 64 inputs at 98 Hz; operator y = W x, 32 outputs, int4), SIMD-16 raised the dense MAC slots 2.67 times on touch (p…
+- [C-0051](../claims/C-0051.md) · computation, computed · `analysis/i0030_genome.py` defines a genome of four fields (operator, SIMD lanes, weight width, weights resident or streamed; 54 designs per stream), validates it (an unknown value raises), applies a resource bound (resident weights must fit in 4,096 bytes; 9…
 
 ## Open questions
 
@@ -91,7 +92,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0030](../iterations/I-0030.md) · running · A bounded architecture genome with a reproducible Pareto search over counted cost, checked against the counts of I-0029 · on Q-0004
+None.
 
 ## What waits for a decision or for someone outside
 

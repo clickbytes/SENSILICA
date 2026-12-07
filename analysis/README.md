@@ -40,6 +40,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 | C-0047 | `analysis/i0027_fusion.py` | Hoi! force and torque and DIGIT (outside the repository), seed-7 weights, torch seed 0 | `python analysis/i0027_fusion.py --data DIR` writes `analysis/results/i0027_summary.csv`; `python -m unittest tests.test_i0027` | fusion accuracy against the better single modality, counted MACs per second |
 | C-0048, C-0049 | `analysis/i0028_interface.py` | Hoi! force and torque and Speech Commands (outside the repository), seed-7 weights | `python analysis/i0028_interface.py --speech DIR --hoi DIR --cache DIR` writes `analysis/results/i0028_summary.csv`; `python -m unittest tests.test_i0028` | smallest interface within tolerance: touch channels and rate, audio bands and frames |
 | C-0050 | `analysis/i0029_families.py` | Hoi! and Speech Commands (outside the repository), seed-7 weights | `python analysis/i0029_families.py --speech DIR --hoi DIR --cache DIR` writes `analysis/results/i0029_summary.csv`; `python -m unittest tests.test_i0029` | counted MAC slots and bytes of seven execution models and their frontier |
+| C-0051 | `analysis/i0030_genome.py` | `analysis/results/i0030_base.csv` (from Hoi! and Speech Commands) | `python analysis/i0030_genome.py --from-base` writes `analysis/results/i0030_summary.csv`; `python -m unittest tests.test_i0030` | genome, resource bound and Pareto search over counted cost |
 
 Prior conversation results remain unverified until their executable artifacts and inputs are available.
 
