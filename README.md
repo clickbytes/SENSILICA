@@ -150,6 +150,12 @@ python build.py --test      # before a version
 
 Nothing needs installing to read, record or validate: the framework runs on the Python standard library and `git`. Simulation, synthesis and physical-design tools are needed only from the roadmap stage that uses them; `python tools/doctor.py` shows what this machine has and what each missing tool blocks, and [`docs/TOOLCHAIN.md`](docs/TOOLCHAIN.md) says what is planned. Where only `python3` exists, read `python` as `python3`. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
-## Citing and licence
+## Citing
 
-[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch. Text and code are under open licences; both texts are in [`LICENSES/`](LICENSES/).
+[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
